@@ -20,17 +20,17 @@ th { background: #efece0; }
 </head>
 <body>
 <h1>Lichforge WoW guild — Studio operations guide</h1>
-<p class="sub">Built from <code>web/build_guide.py</code> (T3216), with T3267 corrections only from the verified documentation in the lichforge-wow repository listed in the source manifest below. Standalone: no scripts, no external resources. Deterministic: the same repo state builds this file byte for byte. The T3267 correction builder is required to reproduce this version. Private machine paths were removed for publication (T3268).</p>
+<p class="sub">Built from <code>web/build_guide.py</code> (T3216), with T3267 corrections only from the verified documentation in <code>~/lichforge-wow</code> listed in the source manifest below. Standalone: no scripts, no external resources. Deterministic: the same repo state builds this file byte for byte. The T3267 correction builder is required to reproduce this version.</p>
 <p>Job descriptions have editorial corrections for the schedules in the repository job files. These files describe configured schedules, not a live launchd inspection. The ledger job file specifies the save sync entry point; its ledger import documentation is included below.</p>
 <h2>The four scheduled jobs</h2>
 <div class="job">
 <h3>com.gcs.lichforge-guild-weekly</h3>
-<p>Program: <code>/usr/bin/python3 -I guild_weekly/weekly.py</code><br>Run at load: no</p>
+<p>Program: <code>/usr/bin/python3 -I /Users/kmacstudio/lichforge-wow/guild_weekly/weekly.py</code><br>Run at load: no</p>
 <table><tr><th>Day</th><th>Time</th></tr><tr><td>Friday</td><td>11:31 AM</td></tr><tr><td>Friday</td><td>12:00 PM</td></tr><tr><td>Friday</td><td>2:00 PM</td></tr><tr><td>Friday</td><td>4:00 PM</td></tr><tr><td>Friday</td><td>6:00 PM</td></tr><tr><td>Friday</td><td>8:00 PM</td></tr><tr><td>Friday</td><td>10:00 PM</td></tr><tr><td>Saturday</td><td>10:00 AM</td></tr><tr><td>Saturday</td><td>2:00 PM</td></tr><tr><td>Saturday</td><td>6:00 PM</td></tr><tr><td>Saturday</td><td>9:00 PM</td></tr></table>
 <p>What it does, based on its documentation (guild_weekly/weekly.py):</p>
 <pre>T2227 (11/27): Kyle&#x27;s weekly Lichforge promote and purge list, from the tool, every Friday starting at 11:31 AM local time.
 
-Kyle&#x27;s ruling KYLE-1127-1424-CHAT-f6489152 ([private path] on the Mac Studio): &quot;It&#x27;s a guild list of
+Kyle&#x27;s ruling KYLE-1127-1424-CHAT-f6489152 (~/.traycer/decisions on the Mac Studio): &quot;It&#x27;s a guild list of
 who should be promoted. It should be a deterministic list. ... Then the CEO is just fetching that
 information.&quot; So no model and no worker reads the guild here: this job only runs the tool and passes on
 what it prints, word for word.
@@ -50,27 +50,27 @@ job file. The job file does not run it at load. Each run:
      is handed over the first time the tool gives one in the window.
   4. Hands the printed text to the hostess (named probe-guild-list-..., a prefix V8&#x27;s notice gate passes; checked with
      v8.py&#x27;s own to_line() before each hand-over), the only voice on Kyle&#x27;s Telegram line, as a notice file in
-     [private path] (written under a hidden name, then renamed to .txt: the intake never reads a half
+     ~/ceo-v8/notices (written under a hidden name, then renamed to .txt: the intake never reads a half
      file). A refusal is handed over once per week too, so Kyle knows no list came.
   5. Records the slot, the outcome and the list&#x27;s fingerprint in the journal and the log.
 
-Journal: [private path]. Log (stdout):
-[private path]. Standard library only; python3 -I.
+Journal: ~/Library/Application Support/gcs-lichforge-guild-weekly/journal.json. Log (stdout):
+~/Library/Logs/gcs-lichforge-guild-weekly.log. Standard library only; python3 -I.
   weekly.py            the scheduled run
   weekly.py --dry      run the tool and print the notice it would hand over; no notice, no journal</pre>
 </div>
 <div class="job">
 <h3>com.gcs.guild-week-picture</h3>
-<p>Program: <code>/usr/bin/python3 -I guild_week_picture/week_card.py</code><br>Run at load: no</p>
+<p>Program: <code>/usr/bin/python3 -I /Users/kmacstudio/lichforge-wow/guild_week_picture/week_card.py</code><br>Run at load: no</p>
 <table><tr><th>Day</th><th>Time</th></tr><tr><td>Sunday</td><td>5:10 AM</td></tr><tr><td>Sunday</td><td>9:00 AM</td></tr><tr><td>Sunday</td><td>1:00 PM</td></tr><tr><td>Sunday</td><td>5:00 PM</td></tr><tr><td>Sunday</td><td>9:00 PM</td></tr><tr><td>Monday</td><td>5:10 AM</td></tr><tr><td>Monday</td><td>9:00 AM</td></tr><tr><td>Monday</td><td>1:00 PM</td></tr><tr><td>Saturday</td><td>5:10 AM</td></tr><tr><td>Saturday</td><td>9:00 AM</td></tr><tr><td>Saturday</td><td>1:00 PM</td></tr><tr><td>Saturday</td><td>5:00 PM</td></tr><tr><td>Saturday</td><td>9:00 PM</td></tr></table>
 <p>What it does, based on its documentation (guild_week_picture/week_card.py):</p>
 <pre>T2368 (11/28), T2813 (11/29): Kyle&#x27;s weekly Lichforge week-in-review picture, made every week on its own, on the Mac Studio.
 
-Kyle, Fri 11/27 about 23:15 (ruling KYLE-1127-2317-CHAT-f6489152, [private path] on the Mac Studio):
+Kyle, Fri 11/27 about 23:15 (ruling KYLE-1127-2317-CHAT-f6489152, ~/.traycer/decisions on the Mac Studio):
 the weekly guild week-in-review card (the visual) &quot;runs every week on its own. Sample to Kyle first; Discord
 only after he approves.&quot; This job only makes the picture and leaves it for Kyle; it posts nothing.
 
-Live install: guild_week_picture/ on the Mac Studio (launchctl print, T3250
+Live install: /Users/kmacstudio/lichforge-wow/guild_week_picture/ on the Mac Studio (launchctl print, T3250
 2026-12-04), started by launchd com.gcs.guild-week-picture (/usr/bin/python3 -I week_card.py) on Saturday
 morning and at the retry times in its job file (through Monday). The job file does not run it at load.
 
@@ -103,19 +103,19 @@ Each run:
      records and files (sha256) it came from. Exit 3 (no honest card) is logged with its line; a refusal
      that says a save could not be read gets one more fresh copy; exit 1 is a fault and fails the run.
      The picture is checked (PNG, under 1.5 MB) and kept in cards/ (a --dry run writes dry-&lt;name&gt;).
-  5. Hands it to Kyle once per week: [private path] gets the picture and caption.txt
+  5. Hands it to Kyle once per week: ~/ceo-v8/show/in/.week-card-E/ gets the picture and caption.txt
      (one line, real dates, no link), each written whole, and the folder is renamed to week-card-E.
   6. Records the slot in the journal. Only the newest KEEP_COPIES copy folders are kept.
 One run at a time (a lock in the state folder); no new try starts RUN_LIMIT after the run began.
 
-State: [private path] (journal.json, copies/, cards/). Log (stdout):
-[private path]. Standard library only; /usr/bin/python3 -I (3.9).
+State: ~/Library/Application Support/gcs-guild-week-picture/ (journal.json, copies/, cards/). Log (stdout):
+~/Library/Logs/gcs-guild-week-picture.log. Standard library only; /usr/bin/python3 -I (3.9).
   week_card.py              the scheduled run
   week_card.py --dry        copy and draw; hand nothing over, no journal</pre>
 </div>
 <div class="job">
 <h3>com.gcs.guild-ledger-import</h3>
-<p>Program: <code>/usr/bin/python3 -I -B sync/wow_wtf_sync.py</code><br>Run at load: no</p>
+<p>Program: <code>/usr/bin/python3 -I -B /Users/kmacstudio/lichforge-wow/sync/wow_wtf_sync.py</code><br>Run at load: no</p>
 <table><tr><th>Day</th><th>Time</th></tr><tr><td>Every day</td><td>4:40 AM</td></tr><tr><td>Every day</td><td>8:00 AM</td></tr><tr><td>Every day</td><td>11:25 AM</td></tr><tr><td>Every day</td><td>12:00 PM</td></tr><tr><td>Every day</td><td>4:00 PM</td></tr><tr><td>Every day</td><td>8:00 PM</td></tr><tr><td>Every day</td><td>11:30 PM</td></tr></table>
 <p>What it does, based on its documentation (sync/wow_wtf_sync.py):</p>
 <pre>T3248 (Dec 4): the scheduled WoW save sync, run by launchd com.gcs.guild-ledger-import on the Mac Studio.
@@ -146,7 +146,7 @@ snapshot, the new manifest is refused when any of:
 `--accept-truncation` takes one copy anyway (by hand, after Kyle&#x27;s word that the shrink is real).
 
 Nothing is ever written to any WoW folder, on either machine. Vault and state live in
-[private path] (outside git; private guild chat stays private).
+~/Library/Application Support/lichforge-wow (outside git; private guild chat stays private).
 Standard library only; /usr/bin/python3 -I -B (3.9).
   wow_wtf_sync.py                       the scheduled run (save snapshot, then ledger import)
   wow_wtf_sync.py --saves-only          only the save snapshot
@@ -154,12 +154,12 @@ Standard library only; /usr/bin/python3 -I -B (3.9).
 </div>
 <div class="job">
 <h3>com.gcs.wow-daily-cards</h3>
-<p>Program: <code>python (GCS Python) -I -B wow_daily_cards/daily_cards.py</code><br>Run at load: no</p>
+<p>Program: <code>/Users/kmacstudio/.venvs/gcs-py312/bin/python -I -B /Users/kmacstudio/lichforge-wow/wow_daily_cards/daily_cards.py</code><br>Run at load: no</p>
 <table><tr><th>Day</th><th>Time</th></tr><tr><td>Every day</td><td>12:15 AM</td></tr><tr><td>Every day</td><td>2:15 AM</td></tr><tr><td>Every day</td><td>3:45 AM</td></tr><tr><td>Every day</td><td>8:00 AM</td></tr><tr><td>Every day</td><td>12:00 PM</td></tr><tr><td>Every day</td><td>4:00 PM</td></tr><tr><td>Every day</td><td>8:00 PM</td></tr><tr><td>Every day</td><td>10:15 PM</td></tr></table>
 <p>What it does, based on its documentation (wow_daily_cards/daily_cards.py):</p>
 <pre>Kyle&#x27;s daily Arnold and Tyranus recap cards, made every day on their own on the Mac Studio.
 
-Kyle, Fri 11/27 about 23:15 (ruling KYLE-1127-2317-CHAT-f6489152, [private path] on the Mac Studio):
+Kyle, Fri 11/27 about 23:15 (ruling KYLE-1127-2317-CHAT-f6489152, ~/.traycer/decisions on the Mac Studio):
 &quot;the daily character recaps for my dude to put in the Discord server&quot;. This job only makes the cards; it posts nothing.
 
 The card maker is recap.py beside this file (with its data/daily_report.py reader and its assets). It reads a
@@ -175,8 +175,8 @@ launchd com.gcs.wow-daily-cards starts this file at the times in its job file; t
        python recap.py --archive &lt;copy&gt; --date &lt;day&gt; --character &lt;Name&gt; --output cards/&lt;day&gt;/&lt;Name&gt;-recap-&lt;day&gt;.png
      into a temporary folder, then moves the PNG and its .json in whole. A card already made from that same copy
      and the same recap.py version is left as it is. No activity inside the day: no card, one log line.
-State: [private path] (saves/, cards/&lt;day&gt;/). Log (stdout):
-[private path]. Run with the GCS Python (Pillow): [private path] -I daily_cards.py</pre>
+State: ~/Library/Application Support/gcs-wow-daily-cards/ (saves/, cards/&lt;day&gt;/). Log (stdout):
+~/Library/Logs/gcs-wow-daily-cards.log. Run with the GCS Python (Pillow): ~/.venvs/gcs-py312/bin/python -I daily_cards.py</pre>
 </div>
 <h2>Verified documentation</h2>
 <h3>guild_weekly/promotion/README.md</h3>
@@ -193,7 +193,7 @@ One command writes the whole cross-check record (schema 1) into the job folder i
 - `tool/` : the primary method `guild-tool-v1` (promotion_list.py runs ingest_guild_lists.py twice and crosscheck.py).
 - `evidence.py` : the independent method `raw-roster-events-v1` (its own reader and rules); record.py also has it judge every Initiate (`independent.not_listed`).
 - Saved game history (it holds private chat) and the away notes never go into git. They live in one fixed folder
-  outside git, named in `tool/promotion_list.py` as `DATA`: [private folder]
+  outside git, named in `tool/promotion_list.py` as `DATA`: `~/Kyles_Vault/Claudes_Corner/runtime/guild-promotion`
   (`archive/`, `away.json`, `runs/`). A run without them is refused, and the refused record is still written.
 - Join dating (T2883): a LevelMates joined-list time earlier than the roster-log &quot;join&quot; line dates the stay only when
   no saved record shows a leave, removal or rejoin after it, and it lies inside the roster log&#x27;s saved record; otherwise
@@ -205,19 +205,19 @@ One command writes the whole cross-check record (schema 1) into the job folder i
 
 Deliverable: A weekly Lichforge guild week-in-review card (a PNG) made each week on the Mac Studio for Kyle to see; it posts nothing by design. This README describes that job and is not the card.
 
-Live install (checked T3250, 2026-12-04 02:0x ET, `launchctl print com.gcs.guild-week-picture`): launchd runs
-`/usr/bin/python3 -I guild_week_picture/week_card.py` on the Mac Studio (not the old
+Live install (checked T3250, 2026-12-04 02:0x ET, `launchctl print gui/501/com.gcs.guild-week-picture`): launchd runs
+`/usr/bin/python3 -I /Users/kmacstudio/lichforge-wow/guild_week_picture/week_card.py` on the Mac Studio (not the old
 auto_blogger copy). `week_card.py` copies the MacBook Pro&#x27;s saves, guild archive, settings and the guild promotion
 tool (`Command Center/guild_lists.py`) over the door with read-only `cat`, checks every copy, and runs
 `card_maker.py` (this folder, art in `assets/`) on the copies. The card reads the guild with the promotion tool&#x27;s
 own code, so its numbers agree with the tool&#x27;s. It writes nothing on the MacBook Pro and posts nothing.
 
-Output: `[private path]/week-review-&lt;S&gt;-to-&lt;E&gt;.png`, and beside it
+Output: `~/Library/Application Support/gcs-guild-week-picture/cards/week-review-&lt;S&gt;-to-&lt;E&gt;.png`, and beside it
 `week-review-&lt;S&gt;-to-&lt;E&gt;.sources.json` (every number on the card, the records behind it, and the sha256 of each
 input file). Docstrings have the whole run.
 
 Tests (GCS Python, Pillow):
-`PYTHONDONTWRITEBYTECODE=1 [private path] -m unittest -v test_week_card test_card_maker`
+`PYTHONDONTWRITEBYTECODE=1 ~/.venvs/gcs-py312/bin/python -m unittest -v test_week_card test_card_maker`
 
 Art: `assets/shadowfang-keep.jpg` is a WoW Forever screenshot of the Shadowfang Keep entrance
 (wowforever.be Shadowfang Keep guide; credited on the card). A dungeon with no art in `card_maker.ART` gets a plain
@@ -225,7 +225,7 @@ banner, never another place&#x27;s picture.</pre>
 <h3>guild_week_picture/card_maker.py</h3>
 <pre>T2813 (11/29): the Lichforge week-in-review card, drawn on the Mac Studio from real guild data.
 
-Kyle, Fri 11/27 about 23:15 (KYLE-1127-2317-CHAT-f6489152, [private path] on the Mac Studio): &quot;the weekly
+Kyle, Fri 11/27 about 23:15 (KYLE-1127-2317-CHAT-f6489152, ~/.traycer/decisions on the Mac Studio): &quot;the weekly
 recaps on the guild. That&#x27;s a visual.&quot; Sample to Kyle first; Discord only after he approves. This file only draws
 the picture and writes where each number came from; it posts nothing and sends nothing.
 
@@ -258,7 +258,7 @@ The sources file is PNG with .sources.json in place of .png.</pre>
 
 ledger_import.py on the Mac Studio sends this file over the MacBook door as the program of
   cd &quot;&lt;Command Center&gt;&quot; &amp;&amp; python3 -I - &lt;started_by&gt; &lt;label&gt; [--dry]
-so it runs in the Command Center folder beside guild_ledger.py (PR 86 of the private Command Center repository).
+so it runs in the Command Center folder beside guild_ledger.py (PR 86 of kyledempster7/cc-projects).
 
 One run:
   1. Reads the process list. When World of Warcraft is running, or the list cannot be read, it
@@ -274,7 +274,7 @@ Standard library only (the MacBook&#x27;s python3).</pre>
 <pre>T2232 (11/27): Kyle&#x27;s guild archive import, daily, so no play session is lost.
 
 Goal in Kyle&#x27;s terms: his WoW guild archive keeps his alt links for good, with no gaps. The LichforgeLedger
-add-on drops play sessions after 35 days; guild_ledger.py (PR 86 of the private Command Center repository, in Command
+add-on drops play sessions after 35 days; guild_ledger.py (PR 86 of kyledempster7/cc-projects, in Command
 Center on the MacBook Pro) copies them into an add-only ledger. This job runs it on a schedule.
 
 launchd com.gcs.guild-ledger-import on the Mac Studio starts this file every day at 04:40, when WoW is
@@ -288,14 +288,14 @@ A day&#x27;s later retries do nothing once that day&#x27;s import went through (
 the MacBook is asked once. A run that cannot reach the MacBook (asleep, off the network) is logged here and
 tried at the next retry time.
 
-Journal: [private path]. Log (stdout):
-[private path]. Standard library only; /usr/bin/python3 -I (3.9).
+Journal: ~/Library/Application Support/gcs-guild-ledger-import/journal.json. Log (stdout):
+~/Library/Logs/gcs-guild-ledger-import.log. Standard library only; /usr/bin/python3 -I (3.9).
   ledger_import.py          the scheduled run
   ledger_import.py --dry    check WoW and the ledger&#x27;s duplicates on the MacBook; no import, no log line there
   ledger_import.py --force  import even when today&#x27;s import already went through</pre>
 <h2>Source verification (T2857)</h2>
 <p>Role of the pinned verifier source: historical offline verifier source; never wired into a launch agent</p>
-<p>Archive: <code>[private backup archive]</code><br>Archive sha256: <span class="hash">f9c30fe9586f58a24a95c2345b47935d68b4325c80f6e4251f5e7fe5a3f21076</span></p>
+<p>Archive: <code>gdrive:KyleBackups/NightlyEstate/hosts/Kyles-Mac-Studio/cold-worker-scratch/2026-12-02/worker-scratch-221413-b0d0ee38.tar.zst</code><br>Archive sha256: <span class="hash">f9c30fe9586f58a24a95c2345b47935d68b4325c80f6e4251f5e7fe5a3f21076</span></p>
 <table><tr><th>Pinned source</th><th>sha256</th></tr><tr><td><code>evidence.py</code></td><td class="hash">c0b8d68982460dd3bec9b13d8ae5cadffd0ef61f6818d1d01a932293599876e9</td></tr><tr><td><code>run_all.py</code></td><td class="hash">b1c18bbdcb2b48e64c16a9307c88ddfd3cd419274810951cc5a69699bcf4563a</td></tr><tr><td><code>tool/crosscheck.py</code></td><td class="hash">ae4916ff2f68ec93e5b16ac3850c0f8c268b3ab4c996b39fae0fa59325edc4b4</td></tr><tr><td><code>tool/ingest_guild_lists.py</code></td><td class="hash">042938d5cf35f898b89b95e1156d17d1c62530d290f1cbd7b53ee11a1ed8b189</td></tr><tr><td><code>tool/promotion_list.py</code></td><td class="hash">304ff3b57db0e2c81f021e522238c155c3f196b1133ce4f24ab5be54cd35163f</td></tr><tr><td><code>tool/rawlua.py</code></td><td class="hash">d1f9968757f56b6532464da29fc335d9b738bfe658f8fd2b82f8e38383a481a6</td></tr><tr><td><code>tool/tests/test_promotion_list.py</code></td><td class="hash">7e136b334e5dc02757b5bb7aecfe0c222f4aeff279a8d6911eca49f1f4728062</td></tr><tr><td><code>tool/tests/tool/test_current_saves.py</code></td><td class="hash">c58bd98b0b88fac0d21a2bf063bc3d6dba13bfb2a4332a2f14cd114eaee54840</td></tr><tr><td><code>tool/tests/tool/test_guild_lists.py</code></td><td class="hash">25aeae49d60f93dbcf76400ba1e9eb362b31b7a7cb03ef5e25c9271833160907</td></tr></table>
 <h2>Source manifest</h2>
 <p>Every file this guide was built from, with its sha256 at build time. A changed source means the guide must be rebuilt.</p>
