@@ -75,7 +75,7 @@ Live install: guild_week_picture/ on the Mac Studio (launchctl print, T3250
 morning and at the retry times in its job file (through Monday). The job file does not run it at load.
 
 T2296 ran the card maker ON the MacBook Pro and skipped whenever WoW was open, so no week got its card. This
-version copies what the daily Arnold/Tyranus job (com.gcs.wow-daily-cards) does: it reads the MacBook&#x27;s files
+version copies what the daily two-character job (com.gcs.wow-daily-cards) does: it reads the MacBook&#x27;s files
 over the door with one read-only `cat` each, checks every copy, and draws the card on the Studio. Reading a
 save does not need WoW closed (WoW only rewrites a save at logout or /reload; a copy cut short by that is
 caught by the checks and fetched again). Nothing is written on the MacBook Pro.
@@ -157,7 +157,7 @@ Standard library only; /usr/bin/python3 -I -B (3.9).
 <p>Program: <code>python (GCS Python) -I -B wow_daily_cards/daily_cards.py</code><br>Run at load: no</p>
 <table><tr><th>Day</th><th>Time</th></tr><tr><td>Every day</td><td>12:15 AM</td></tr><tr><td>Every day</td><td>2:15 AM</td></tr><tr><td>Every day</td><td>3:45 AM</td></tr><tr><td>Every day</td><td>8:00 AM</td></tr><tr><td>Every day</td><td>12:00 PM</td></tr><tr><td>Every day</td><td>4:00 PM</td></tr><tr><td>Every day</td><td>8:00 PM</td></tr><tr><td>Every day</td><td>10:15 PM</td></tr></table>
 <p>What it does, based on its documentation (wow_daily_cards/daily_cards.py):</p>
-<pre>Kyle&#x27;s daily Arnold and Tyranus recap cards, made every day on their own on the Mac Studio.
+<pre>Kyle&#x27;s daily recap cards for two characters, made every day on their own on the Mac Studio.
 
 Kyle, Fri 11/27 about 23:15 (ruling KYLE-1127-2317-CHAT-f6489152, [private path] on the Mac Studio):
 &quot;the daily character recaps for my dude to put in the Discord server&quot;. This job only makes the cards; it posts nothing.
@@ -169,7 +169,7 @@ launchd com.gcs.wow-daily-cards starts this file at the times in its job file; t
   1. Copies the live LevelMates.lua from the MacBook Pro, read only, over its door (one `cat`; the game is not
      touched, and WoW only rewrites the file at logout or /reload). A copy that is empty, cut short or not readable
      is dropped. A new copy is kept as saves/&lt;sha16&gt;-LevelMates.lua; copies older than KEEP_DAYS are removed.
-  2. For the game day now running and the one before it, for Arnold and Tyranus: picks the kept copy with the most
+  2. For the game day now running and the one before it, for each of the two characters: picks the kept copy with the most
      complete coverage of that character for that day (across all realm keys, both character observations and
      journal events, including post-day saves that closed out the day), and runs
        python recap.py --archive &lt;copy&gt; --date &lt;day&gt; --character &lt;Name&gt; --output cards/&lt;day&gt;/&lt;Name&gt;-recap-&lt;day&gt;.png
