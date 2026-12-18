@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""Offline checks for the static pages: every local link and asset resolves, and /guild loads nothing remote.
+
+Run: python3 -B -m unittest discover -s scripts -p 'test_site.py'   (standard library only)
+"""
+import hashlib
+import re
+import subprocess
+import unittest
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parent.parent
+PAGES = sorted(ROOT.glob("*.html"))
+BASE = "f3735b6"  # the live main this branch starts from
+# Kyle's per-page ruling (2026-12-18): the home page invites to the general hub (no WoW rank);
+# the guild pages use the guild invite, which grants the WoW guild role.
+HUB = "https://discord.gg/7vEH8VWEWU"
+GUILD = "https://discord.gg/MRqhZrdRw6"
+INVITES = {"index.html": HUB, "guild.html": GUILD, "guide.html": GUILD}
+# Words that must never be published (private names), kept only as salted SHA-256 prefixes so this
+# public file does not print them. To add a word: hashlib.sha256(SALT + word.lower().encode()).hexdigest()[:24].
+SALT = b"lichforge-landing/private-terms/v1:"
+PRIVATE = {"05db127153fb85140fe1a460",
+           "137e58883774e8da4f9fddff",
+           "13e58a00a221921cde30decc",
+           "2b2ee2cf8bc077633f263970",
+           "458ff473939712d09299eb6a",
+           "5c3bf0500b190efe209ef7d1",
+           "8926e563bd6cad902fd2c56f",
+           "89457577c24bbb3882e08afc",
+           "e975aebcc105f5c737530859"}
+# The live ops guide predates this branch and is published as it is.
+LIVE = {"guide.html", "styles.css", "particles.js", "CNAME", "index.html"}
+UNPUBLISHED = re.compile(r"DEPLOY_READY_MANIFEST_[0-9-]+\.md")  # kept out of the deploy commit
+
+
+class Page(HTMLParser):
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.refs, self.ids, self.tags, self.loads = [], set(), [], []
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        self.tags.append((tag, a))
+        if a.get("id"):
+            self.ids.add(a["id"])
+        for key in ("href", "src"):
+            if a.get(key) and not (tag == "meta"):
+                self.refs.append(a[key])
+        for part in (a.get("srcset") or "").split(","):
+            if part.strip():
+                self.refs.append(part.split()[0])
+        if tag in ("script", "img", "iframe", "source", "audio", "video") and a.get("src"):
+            self.loads.append(a["src"])
+        if tag == "link" and a.get("href") and a.get("rel") != "canonical":
+            self.loads.append(a["href"])
+
+
+def remote(ref):
+    return ref.startswith("//") or urlsplit(ref).scheme not in ("", "file")
+
+
+def resolve(page, ref):
+    """The file GitHub Pages would serve for a local ref, or None."""
+    path = unquote(urlsplit(ref).path)
+    if not path:
+        return page
+    target = (ROOT / path.lstrip("/")) if path.startswith("/") else (page.parent / path)
+    for candidate in (target, target.with_name(target.name + ".html"), target / "index.html"):
+        if candidate.is_file() and ROOT in candidate.resolve().parents:
+            return candidate
+    return None
+
+
+def css_urls(css):
+    return re.findall(r"""url\(\s*['"]?([^'")]+)""", css) + re.findall(r"""@import\s+['"]([^'"]+)""", css)
+
+
+def at_base(name):
+    try:
+        return subprocess.run(["git", "show", f"{BASE}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+class Links(unittest.TestCase):
+    def test_every_local_link_and_asset_resolves(self):
+        self.assertIn(ROOT / "guild.html", PAGES)
+        for page in PAGES:
+            parsed = Page(page.read_text(encoding="utf-8"))
+            for ref in parsed.refs:
+                if remote(ref) or ref.startswith(("mailto:", "tel:")):
+                    continue
+                with self.subTest(page=page.name, ref=ref):
+                    target = resolve(page, ref)
+                    self.assertIsNotNone(target, f"{ref} does not resolve")
+                    fragment = urlsplit(ref).fragment
+                    if fragment and target.suffix == ".html":
+                        self.assertIn(fragment, Page(target.read_text(encoding="utf-8")).ids)
+
+    def test_stylesheet_urls_resolve(self):
+        for sheet in ROOT.glob("*.css"):
+            for ref in css_urls(sheet.read_text(encoding="utf-8")):
+                if not ref.startswith("data:"):
+                    with self.subTest(sheet=sheet.name, ref=ref):
+                        self.assertFalse(remote(ref), "stylesheets load nothing remote")
+                        self.assertIsNotNone(resolve(sheet, ref))
+
+    def test_the_resolver_refuses_missing_and_escaping_paths(self):
+        page = ROOT / "index.html"
+        for ref in ("missing.png", "../outside.html", "/nope", "assets/projects/none.jpg"):
+            with self.subTest(ref=ref):
+                self.assertIsNone(resolve(page, ref))
+        self.assertEqual(resolve(page, "guild"), ROOT / "guild.html")
+        self.assertEqual(resolve(page, "/guild"), ROOT / "guild.html")
+
+
+class Guild(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.text = (ROOT / "guild.html").read_text(encoding="utf-8")
+        cls.page = Page(cls.text)
+        cls.words = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cls.text))
+
+    def test_loads_nothing_remote(self):
+        self.assertTrue(self.page.loads)
+        for ref in self.page.loads:
+            with self.subTest(ref=ref):
+                self.assertFalse(remote(ref), f"{ref} is an external load")
+        self.assertNotRegex(self.text, r"@import|fonts\.googleapis|cdn\.|unpkg|jsdelivr")
+        for tag, a in self.page.tags:
+            if tag == "a" and remote(a.get("href", "")):
+                with self.subTest(href=a["href"]):
+                    self.assertEqual(a["href"], GUILD)
+                    self.assertIn("noopener", a.get("rel", ""))
+
+    def test_matches_the_site_and_is_responsive(self):
+        self.assertIn('<html lang="en">', self.text)
+        self.assertRegex(self.text, r'<meta name="viewport" content="width=device-width, initial-scale=1(\.0)?"')
+        sheets = [a["href"] for t, a in self.page.tags if t == "link" and a.get("rel") == "stylesheet"]
+        self.assertEqual(sheets, ["styles.css", "guild.css"])
+        self.assertRegex((ROOT / "guild.css").read_text(encoding="utf-8"), r"@media \(max-width: \d+px\)")
+        self.assertEqual(sum(1 for t, _ in self.page.tags if t == "h1"), 1)
+
+    def test_covers_raids_promotions_and_add_ons(self):
+        self.assertTrue({"raids", "promotions", "add-ons", "discord"} <= self.page.ids)
+        for anchor in ("#raids", "#promotions", "#add-ons"):
+            self.assertIn(f'href="{anchor}"', self.text)
+
+    def test_promotion_rules_are_the_guild_spec(self):
+        for fact in ("Guild Master", "Officer", "Veteran", "Member", "Initiate", "7 days", "14 days",
+                     "28 days", "Friday", "7 PM ET", "two different weekly recaps", "Only guild chat in game counts"):
+            with self.subTest(fact=fact):
+                self.assertIn(fact, self.words)
+
+    def test_add_ons_are_the_ones_in_the_recommend_post(self):
+        for name in ("OneForAll", "QuestTogether", "Social Diary", "Spoken"):
+            with self.subTest(name=name):
+                self.assertIn(name, self.words)
+
+    def test_raids_claim_no_schedule_that_was_never_set(self):
+        section = self.text[self.text.index('id="raids"'):self.text.index('id="promotions"')]
+        self.assertNotRegex(section, r"\b\d{1,2}(:\d{2})?\s?(AM|PM)\b")
+        self.assertIn("no fixed raid night", re.sub(r"\s+", " ", section))
+
+
+class Invites(unittest.TestCase):
+    def test_each_page_links_its_own_invite_and_never_the_other(self):
+        self.assertEqual(sorted(p.name for p in PAGES), sorted(INVITES))
+        for name, mine in INVITES.items():
+            text = (ROOT / name).read_text(encoding="utf-8")
+            links = [a["href"] for t, a in Page(text).tags if t == "a" and "discord.gg/" in a.get("href", "")]
+            other = ({HUB, GUILD} - {mine}).pop()
+            with self.subTest(page=name):
+                self.assertEqual(links, [mine])
+                self.assertNotIn(other.rsplit("/", 1)[1], text)
+
+
+def mark(word):
+    return hashlib.sha256(SALT + word.lower().encode()).hexdigest()[:24]
+
+
+def private_words(text, hashes=PRIVATE):
+    words = {w.lower() for w in re.findall(r"[A-Za-z0-9]+", text)}
+    return sorted(w for w in words if mark(w) in hashes)
+
+
+class NothingPrivate(unittest.TestCase):
+    def files(self):
+        return [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts
+                and p.relative_to(ROOT).as_posix() not in LIVE and not UNPUBLISHED.fullmatch(p.name) and p.suffix not in (".png", ".jpg", ".webp", ".ico")]
+
+    def test_no_new_file_holds_a_private_name_path_or_id(self):
+        self.assertIn(ROOT / "guild.html", self.files())
+        for path in self.files():
+            text = path.read_text(encoding="utf-8")
+            with self.subTest(path=path.relative_to(ROOT).as_posix()):
+                self.assertEqual(private_words(text), [])
+                if path != Path(__file__).resolve():  # this file spells out the pattern itself
+                    self.assertNotRegex(text, r"/Users/|/home/|WTF/Account|\b\d{17,20}\b")
+
+    def test_the_word_check_catches_its_words(self):
+        # A made-up sentinel stands in for a private word, so this public file names none.
+        self.assertEqual(mark("Zorvexquill"), "34a4ea5d73cee28205c189e2")  # salted, as PRIVATE is
+        hashes = PRIVATE | {mark("Zorvexquill")}
+        self.assertEqual(private_words("Raid lead: ZORVEXQUILL.", hashes), ["zorvexquill"])
+        self.assertEqual(private_words("Raid lead: Zorvexquill.", PRIVATE), [])
+        self.assertEqual(private_words("Initiate Member Veteran Officer", hashes), [])
+        self.assertTrue(all(re.fullmatch(r"[0-9a-f]{24}", h) for h in PRIVATE) and len(PRIVATE) == 9)
+
+
+@unittest.skipIf(at_base("index.html") is None, "needs git and the base commit")
+class ExistingPages(unittest.TestCase):
+    def diff(self, name):
+        before = at_base(name).decode("utf-8").splitlines()
+        after = (ROOT / name).read_text(encoding="utf-8").splitlines()
+        return [l for l in before if l not in after], [l for l in after if l not in before], len(after) - len(before)
+
+    def test_index_gains_the_guild_link_and_swaps_only_its_invite(self):
+        removed, added, grew = self.diff("index.html")
+        self.assertEqual([l.strip() for l in removed], [f'href="{GUILD}"'])
+        self.assertEqual(grew, 1)
+        self.assertEqual(len(added), 2)
+        self.assertEqual(added[0].strip(), f'href="{HUB}"')
+        self.assertIn('href="guild.html"', added[1])
+
+    def test_guide_gains_one_line_the_guild_invite(self):
+        removed, added, grew = self.diff("guide.html")
+        self.assertEqual((removed, grew, len(added)), ([], 1, 1))
+        self.assertIn(f'href="{GUILD}"', added[0])
+
+    def test_styles_only_drop_the_logo_blend_mode(self):
+        removed, added, grew = self.diff("styles.css")
+        self.assertEqual(added, ["/* Cropped logo: real alpha, drawn plainly (no blend mode, BL-16) */"])
+        self.assertEqual(grew, -3)
+        for line in removed:
+            with self.subTest(line=line):
+                self.assertRegex(line, r"blend|stacking context")
+
+    def test_scripts_and_cname_are_untouched(self):
+        for name in ("particles.js", "CNAME"):
+            with self.subTest(name=name):
+                self.assertEqual((ROOT / name).read_bytes(), at_base(name))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -73,8 +73,6 @@ html, body {
 
 /* Main centered tight vertical lockup */
 main {
-  /* No z-index: main must not form a stacking context, or the logo's
-     mix-blend-mode: screen could not blend with the backdrop behind it. */
   position: relative;
   min-height: 100dvh;
   display: flex;
@@ -85,12 +83,11 @@ main {
   padding: 2rem 1.25rem;
 }
 
-/* Cropped logo blends seamlessly into backdrop via screen mode */
+/* Cropped logo: real alpha, drawn plainly (no blend mode, BL-16) */
 .logo {
   width: min(76vw, 440px);
   height: auto;
   display: block;
-  mix-blend-mode: screen;
   user-select: none;
   -webkit-user-drag: none;
 }

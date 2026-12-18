@@ -1,0 +1,58 @@
+/* The guild portal, on top of styles.css. No remote fonts or images. */
+main.guild {
+  display: block;
+  min-height: 0;
+  width: min(880px, 100%);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 7vw, 5rem) clamp(1rem, 5vw, 2.5rem) 2.5rem;
+}
+.guild-head { text-align: center; margin-bottom: clamp(2.5rem, 6vw, 4rem); }
+.home { display: inline-block; }
+.guild-logo { width: min(56vw, 260px); height: auto; display: block; }
+.home:focus-visible { outline: 2px solid #8ee6eb; outline-offset: 6px; }
+.guild h1, .guild h2 { font-family: Georgia, serif; font-weight: 400; color: #e1f7f7; }
+.guild h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.05; margin: .7rem 0; }
+.guild h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: .5rem 0 1rem; }
+.lede, .panel p, .panel li, .panel td, .panel dd { color: #b4cfd2; line-height: 1.65; }
+.lede { max-width: 34rem; margin: 0 auto; }
+.guild-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.4rem; margin-top: 1.8rem; }
+.guild-nav a, .join-link {
+  color: #b8e8eb;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: .72rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #31535a;
+  padding-bottom: .25rem;
+}
+.guild-nav a:hover, .guild-nav a:focus-visible, .join-link:hover, .join-link:focus-visible {
+  color: #e2fbff; border-color: #8ee6eb; outline: none;
+}
+.panel {
+  scroll-margin-top: 1.5rem;
+  background: rgba(6, 22, 28, .72);
+  border: 1px solid #31535a;
+  padding: clamp(1.3rem, 4vw, 2.2rem);
+  margin-bottom: clamp(1.5rem, 4vw, 2.2rem);
+}
+.panel p + p { margin-top: .8rem; }
+.panel strong { color: #e1f7f7; font-weight: 600; }
+.table-wrap { overflow-x: auto; margin: 1.2rem 0; }
+.panel table { width: 100%; border-collapse: collapse; }
+.panel th, .panel td { text-align: left; vertical-align: top; padding: .7rem .8rem; border-top: 1px solid #23434a; }
+.panel thead th { color: #78c8d0; text-transform: uppercase; letter-spacing: .14em; font-size: .68rem; border-top: 0; }
+.panel tbody th { color: #e1f7f7; font-weight: 600; white-space: nowrap; }
+.rules { padding-left: 1.2rem; display: grid; gap: .5rem; }
+.addons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+.addons div { border: 1px solid #23434a; padding: 1rem; }
+.addons dt { color: #e1f7f7; font-family: Georgia, serif; font-size: 1.2rem; }
+.addons dt span { display: block; margin-top: .2rem; color: #78c8d0; font: 700 .65rem system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.addons dd { margin-top: .5rem; }
+.join { text-align: center; }
+.join-link { display: inline-block; margin-top: 1.2rem; font-size: .8rem; }
+.guild footer { margin-top: clamp(3rem, 8vw, 5rem); }
+@media (max-width: 640px) {
+  .addons { grid-template-columns: 1fr; }
+  .panel tbody th { white-space: normal; }
+}

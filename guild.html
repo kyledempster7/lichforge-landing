@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lichforge guild portal</title>
+  <meta name="description" content="Joining the Lichforge guild in WoW Forever: group runs, how promotions work, and the add-ons we recommend." />
+  <meta property="og:title" content="Lichforge guild portal" />
+  <meta property="og:image" content="https://lichforge.studio/assets/lichforge-og.png" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="guild.css" />
+</head>
+<body>
+  <div class="backdrop"></div>
+  <div class="mist"></div>
+  <div class="mist mist--two"></div>
+  <canvas id="atmosphere" aria-hidden="true"></canvas>
+
+  <main class="guild">
+    <header class="guild-head">
+      <a class="home" href="index.html"><img src="assets/lichforge-logo.png" alt="Lichforge Studio home" class="guild-logo" /></a>
+      <p class="eyebrow">Lichforge guild <span aria-hidden="true">✦</span> WoW Forever</p>
+      <h1>Guild portal</h1>
+      <p class="lede">New to Lichforge? This page covers group runs, how promotions work, and the add-ons we recommend.</p>
+      <nav class="guild-nav" aria-label="On this page">
+        <a href="#raids">Raids &amp; groups</a>
+        <a href="#promotions">Promotions</a>
+        <a href="#add-ons">Add-ons</a>
+        <a href="#discord">Discord</a>
+      </nav>
+    </header>
+
+    <section id="raids" class="panel" aria-labelledby="raids-title">
+      <p class="eyebrow">Group up</p>
+      <h2 id="raids-title">Raids &amp; groups</h2>
+      <p>Dungeon and raid groups come together in our Discord, in the WoW lounge and the Group&nbsp;1 and Group&nbsp;2 rooms. Post what you want to run and who you need.</p>
+      <p>There is no fixed raid night yet. When the guild sets one, it goes up in <strong>#guild-info</strong> on Discord.</p>
+      <p>Turning up for runs counts. It is one of the ways officers see you helping the guild, and help is what Veteran asks for.</p>
+    </section>
+
+    <section id="promotions" class="panel" aria-labelledby="promotions-title">
+      <p class="eyebrow">Ranks</p>
+      <h2 id="promotions-title">Promotions</h2>
+      <p>Lichforge uses the five default WoW ranks. Everyone starts as an Initiate.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Rank</th><th scope="col">How you get there</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Initiate</th><td>Where everyone starts.</td></tr>
+            <tr><th scope="row">Member</th><td>After 7 days in the guild with at least one line in guild chat since you joined, or after 14 days even if you stay quiet.</td></tr>
+            <tr><th scope="row">Veteran</th><td>After 28 days in Lichforge, with your help seen in two different weekly recaps: welcoming people, answering questions, organizing groups, turning up for runs.</td></tr>
+            <tr><th scope="row">Officer</th><td>Appointed by the Guild Master.</td></tr>
+            <tr><th scope="row">Guild Master</th><td>Leads the guild.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="rules">
+        <li>Promotions happen once a week, on Friday night. Anything earned after Friday 7 PM ET counts the next Friday.</li>
+        <li>Only guild chat in game counts toward the wait. Dungeon runs, groups, whispers, officer chat and Discord do not shorten it.</li>
+        <li>A weekly report recommends; a person makes every rank change in game. One rank step per person per Friday.</li>
+      </ul>
+    </section>
+
+    <section id="add-ons" class="panel" aria-labelledby="add-ons-title">
+      <p class="eyebrow">Get set up</p>
+      <h2 id="add-ons-title">Add-ons we recommend</h2>
+      <p>These come from the guild's <em>Addons We Recommend</em> post on Discord, which stays the full, current list.</p>
+      <dl class="addons">
+        <div><dt>OneForAll <span>All-in-one</span></dt><dd>A Forever companion for dungeons, quests, loot, item sets, reputation rewards, professions and talent planning.</dd></div>
+        <div><dt>QuestTogether <span>Functionality</span></dt><dd>Quest progress as chat bubbles and logs for your party and nearby players.</dd></div>
+        <div><dt>Spoken <span>Immersion</span></dt><dd>Reads the game aloud with one narrator: quests, gossip, places, books and bosses.</dd></div>
+        <div><dt>Social Diary</dt><dd>Remembers the people you meet in the open world, and keeps your character's own journey.</dd></div>
+      </dl>
+      <p>Stuck installing one? Ask in the WoW lounge.</p>
+    </section>
+
+    <section id="discord" class="panel join" aria-labelledby="discord-title">
+      <p class="eyebrow">Lichforge Explorer League</p>
+      <h2 id="discord-title">Join the Discord</h2>
+      <p>The invite drops you into the welcome channel. Groups, #guild-info and the add-on post all live there.</p>
+      <a class="join-link" href="https://discord.gg/MRqhZrdRw6" target="_blank" rel="noopener noreferrer">Join the Lichforge Explorer League <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <footer>LICHFORGE <span aria-hidden="true">✦</span> STUDIO</footer>
+  </main>
+
+  <script src="particles.js" defer></script>
+</body>
+</html>
