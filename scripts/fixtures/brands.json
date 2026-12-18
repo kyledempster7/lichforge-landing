@@ -1,0 +1,89 @@
+{
+ "note": "Brand ids and names only. No brand publishes an RSS feed from this site; the feeds beside this file are synthetic test inputs.",
+ "brands": [
+  {
+   "id": "abc",
+   "name": "AI Basecamp"
+  },
+  {
+   "id": "ait",
+   "name": "Ai Tamers"
+  },
+  {
+   "id": "ccb",
+   "name": "Claude's Corner"
+  },
+  {
+   "id": "ccs",
+   "name": "CivCast"
+  },
+  {
+   "id": "core_keeper_antiquarians",
+   "name": "Core Keeper Antiquarians"
+  },
+  {
+   "id": "csg",
+   "name": "Cities Skylines Gazette"
+  },
+  {
+   "id": "cxc",
+   "name": "Codex's Corner"
+  },
+  {
+   "id": "fvb",
+   "name": "Vault Broadcast"
+  },
+  {
+   "id": "gdd",
+   "name": "Grim Dawn Dispatch"
+  },
+  {
+   "id": "loc",
+   "name": "Low Orbit Collective"
+  },
+  {
+   "id": "mal",
+   "name": "Mac Automation Lab"
+  },
+  {
+   "id": "owl",
+   "name": "Open Weight LLM"
+  },
+  {
+   "id": "pro",
+   "name": "Proletarian Report"
+  },
+  {
+   "id": "tde",
+   "name": "The Diablo Explorer"
+  },
+  {
+   "id": "tfe",
+   "name": "The Fable Explorer"
+  },
+  {
+   "id": "tft",
+   "name": "Tales From Tomorrow – A Fallout TTRPG Story"
+  },
+  {
+   "id": "tge",
+   "name": "The GTA Explorer"
+  },
+  {
+   "id": "tpg",
+   "name": "TPG Paralives Gazette"
+  },
+  {
+   "id": "tse",
+   "name": "The Stellaris Explorer"
+  },
+  {
+   "id": "tsse",
+   "name": "The Space Engineers Explorer"
+  },
+  {
+   "id": "twe",
+   "name": "The WoW Explorer"
+  }
+ ]
+}
