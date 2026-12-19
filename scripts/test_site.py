@@ -221,12 +221,13 @@ class Guild(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertIn(name, self.words)
 
-    def test_casual_guild_promises_no_raiding(self):
-        # Kyle 2026-12-19: Lichforge is a casual questing, dungeon and crafting guild, with no endgame raiding.
+    def test_the_casual_guild_page_has_no_raid_words(self):
+        # Kyle 2026-12-19 ~00:28 ET: Option B is the "current `b9020c5` splash without `/guild` raid words".
         section = self.text[self.text.index('id="groups"'):self.text.index('id="promotions"')]
         self.assertNotRegex(section, r"\b\d{1,2}(:\d{2})?\s?(AM|PM)\b")
-        self.assertIn("casual guild for questing, dungeons and crafting, with no endgame raiding", self.words)
-        self.assertEqual(re.findall(r"raid\w*", self.words.lower()), ["raiding"])
+        self.assertIn("Lichforge is a casual guild for questing, dungeons and crafting. Guild news goes up in", self.words)
+        self.assertEqual(re.findall(r"\braid(?:s|ing)?\b", self.text, re.I), [])  # the whole file: text, meta, alt
+        self.assertNotIn("raid", self.text.lower())
 
 
 class Home(unittest.TestCase):
@@ -347,10 +348,14 @@ class ExistingPages(unittest.TestCase):
         after = (ROOT / name).read_text(encoding="utf-8").splitlines()
         return [l for l in before if l not in after], [l for l in after if l not in before], len(after) - len(before)
 
-    def test_index_and_guild_are_the_live_pages(self):
-        for name in ("index.html", "guild.html"):
-            with self.subTest(name=name):
-                self.assertEqual((ROOT / name).read_bytes(), at_base(name))
+    def test_index_is_the_live_page(self):
+        self.assertEqual((ROOT / "index.html").read_bytes(), at_base("index.html"))
+
+    def test_guild_drops_only_its_raid_words(self):
+        removed, added, grew = self.diff("guild.html")
+        self.assertEqual((len(removed), len(added), grew), (1, 1, 0))
+        self.assertIn(", with no endgame raiding", removed[0])
+        self.assertEqual(added, [removed[0].replace(", with no endgame raiding", "")])
 
     def test_guide_gains_the_charter_and_loses_nothing(self):
         removed, added, grew = self.diff("guide.html")
