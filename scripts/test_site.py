@@ -145,9 +145,9 @@ class Guild(unittest.TestCase):
         self.assertRegex((ROOT / "guild.css").read_text(encoding="utf-8"), r"@media \(max-width: \d+px\)")
         self.assertEqual(sum(1 for t, _ in self.page.tags if t == "h1"), 1)
 
-    def test_covers_raids_promotions_and_add_ons(self):
-        self.assertTrue({"raids", "promotions", "add-ons", "discord"} <= self.page.ids)
-        for anchor in ("#raids", "#promotions", "#add-ons"):
+    def test_covers_groups_promotions_and_add_ons(self):
+        self.assertTrue({"groups", "promotions", "add-ons", "discord"} <= self.page.ids)
+        for anchor in ("#groups", "#promotions", "#add-ons"):
             self.assertIn(f'href="{anchor}"', self.text)
 
     def test_promotion_rules_are_the_guild_spec(self):
@@ -161,10 +161,33 @@ class Guild(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertIn(name, self.words)
 
-    def test_raids_claim_no_schedule_that_was_never_set(self):
-        section = self.text[self.text.index('id="raids"'):self.text.index('id="promotions"')]
+    def test_casual_guild_promises_no_raiding(self):
+        # Kyle 2026-12-19: Lichforge is a casual questing, dungeon and crafting guild, with no endgame raiding.
+        section = self.text[self.text.index('id="groups"'):self.text.index('id="promotions"')]
         self.assertNotRegex(section, r"\b\d{1,2}(:\d{2})?\s?(AM|PM)\b")
-        self.assertIn("no fixed raid night", re.sub(r"\s+", " ", section))
+        self.assertIn("casual guild for questing, dungeons and crafting, with no endgame raiding", self.words)
+        self.assertEqual(re.findall(r"raid\w*", self.words.lower()), ["raiding"])
+
+
+class Home(unittest.TestCase):
+    """Kyle 2026-12-19: the guild link promises no raiding; the suspended LOC card is swapped for a live flagship."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.text = (ROOT / "index.html").read_text(encoding="utf-8")
+        cls.page = Page(cls.text)
+
+    def test_guild_link_names_the_casual_guild(self):
+        link = re.search(r'<a class="project-link" href="guild.html">(.*?)<span', self.text).group(1)
+        self.assertEqual(link.strip(), "Join the Lichforge guild: questing, dungeons, crafting &amp; add-ons")
+        self.assertNotIn("\u2014", self.text)
+        self.assertNotIn("raid", self.text.lower())
+
+    def test_three_cards_and_none_is_the_suspended_publication(self):
+        cards = [a["href"] for t, a in self.page.tags if t == "a" and a.get("class") == "project"]
+        self.assertEqual(cards, ["https://wowforever.substack.com/", "https://wowexplorer.substack.com/",
+                                 "https://elderscrollsexplorer.substack.com/"])
+        self.assertNotIn("loworbitcollective", self.text)
 
 
 class Invites(unittest.TestCase):
@@ -221,11 +244,15 @@ class ExistingPages(unittest.TestCase):
 
     def test_index_gains_the_guild_link_and_swaps_only_its_invite(self):
         removed, added, grew = self.diff("index.html")
-        self.assertEqual([l.strip() for l in removed], [f'href="{GUILD}"'])
+        loc = [l for l in removed if re.search(r"loworbit|low-orbit|Low Orbit", l)]  # suspended card, Kyle 2026-12-19
+        self.assertEqual(len(loc), 3)
+        self.assertEqual([l.strip() for l in removed if l not in loc], [f'href="{GUILD}"'])
         self.assertEqual(grew, 1)
-        self.assertEqual(len(added), 2)
+        self.assertEqual(len(added), 5)
         self.assertEqual(added[0].strip(), f'href="{HUB}"')
-        self.assertIn('href="guild.html"', added[1])
+        for line in added[1:4]:
+            self.assertRegex(line, r"elderscrollsexplorer\.substack\.com|elder-scrolls-explorer\.jpg|Elder Scrolls Explorer")
+        self.assertIn('href="guild.html"', added[4])
 
     def test_guide_gains_one_line_the_guild_invite(self):
         removed, added, grew = self.diff("guide.html")
