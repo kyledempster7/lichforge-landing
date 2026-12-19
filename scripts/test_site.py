@@ -421,6 +421,23 @@ class NoSuspendedBrand(unittest.TestCase):
         self.assertTrue(all(re.fullmatch(r"[0-9a-f]{24}", h) for h in SUSPENDED) and len(SUSPENDED) == 6)
 
 
+class NoStudio(unittest.TestCase):
+    """Kyle 2026-12-19 ~01:09 ET: "On Option A (restored Nov 23 two-element snow-and-smoke splash), keep the logo and
+    footer reading `LICHFORGE` (without `STUDIO`); keep Option B alongside it for visual comparison in the morning." """
+
+    def test_option_a_reads_lichforge_with_no_studio(self):
+        for page in PAGES:
+            text = page.read_text(encoding="utf-8")
+            with self.subTest(page=page.name):
+                self.assertEqual(re.findall(r"\bstudio\b", Visible(text).text, re.I), [])  # the domain is not text
+                alts = [a.get("alt", "") for t, a in Page(text).tags if t == "img"]
+                self.assertEqual([alt for alt in alts if "studio" in alt.lower()], [])
+        guild = (ROOT / "guild.html").read_text(encoding="utf-8")
+        self.assertEqual([Visible(f).text for f in re.findall(r"<footer>(.*?)</footer>", guild, re.S)], ["LICHFORGE"])
+        logo = [a["alt"] for t, a in Page(guild).tags if t == "img" and a.get("class") == "guild-logo"]
+        self.assertEqual(logo, ["Lichforge home"])  # the logo links home
+
+
 @unittest.skipIf(at_base("index.html") is None, "needs git and the base commit")
 class ExistingPages(unittest.TestCase):
     def diff(self, name):
@@ -446,16 +463,20 @@ class ExistingPages(unittest.TestCase):
             (f'      href="{GUILD}"', f'      href="{HUB}"')])
         self.assertEqual((ROOT / "particles.js").read_bytes(), at(NOV23, "particles.js"))
 
-    def test_guild_drops_its_raid_words_and_its_day_count_promotions(self):
+    def test_guild_drops_its_raid_words_its_day_count_promotions_and_studio(self):
         base = at_base("guild.html").decode("utf-8").splitlines()
         removed, added, grew = self.diff("guild.html")
         start = base.index('      <div class="table-wrap">')
         table = base[start:base.index("      </div>", start) + 1]  # the rank table and its 7, 14 and 28 days
         raid = [line for line in base if ", with no endgame raiding" in line]
         wait = [line for line in base if "counts toward the wait" in line]
-        self.assertEqual((len(raid), len(table), len(wait)), (1, 12, 1))
-        self.assertEqual(removed, raid + table + wait)
-        self.assertEqual(added, [raid[0].replace(", with no endgame raiding", ""), f"      <p>{RULE_2_BODY}</p>"])
+        logo = [line for line in base if 'alt="Lichforge Studio home"' in line]
+        footer = [line for line in base if line.strip().startswith("<footer>")]
+        self.assertEqual((len(raid), len(table), len(wait), len(logo), len(footer)), (1, 12, 1, 1, 1))
+        self.assertEqual(removed, logo + raid + table + wait + footer)
+        self.assertEqual(added, [logo[0].replace("Lichforge Studio home", "Lichforge home"),
+                                 raid[0].replace(", with no endgame raiding", ""), f"      <p>{RULE_2_BODY}</p>",
+                                 "    <footer>LICHFORGE</footer>"])
         self.assertEqual(grew, len(added) - len(removed))
 
     def test_guide_keeps_only_its_frame_and_discord_line_and_adds_only_the_charter(self):
