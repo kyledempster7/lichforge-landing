@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = sorted(ROOT.glob("*.html"))
-BASE = "f3735b6"  # the live main this branch starts from
+BASE = "3125ee8"  # the live main this branch starts from
 # Kyle's per-page ruling (2026-12-18): the home page invites to the general hub (no WoW rank);
 # the guild pages use the guild invite, which grants the WoW guild role.
 HUB = "https://discord.gg/7vEH8VWEWU"
