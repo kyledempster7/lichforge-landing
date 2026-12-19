@@ -44,6 +44,9 @@ CHARTER_OPEN = '<section id="charter" class="charter" aria-labelledby="charter-t
 GUIDE_TITLE = "Lichforge WoW guild"  # the old title and heading, less the dash and "Studio operations guide"
 VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
 GUIDE_DISCORD = f'<p class="sub">Guild Discord: <a href="{GUILD}" target="_blank" rel="noopener noreferrer">discord.gg/MRqhZrdRw6</a></p>'
+# Kyle 2026-12-19 ~01:09 ET: /guild's promotions must match Charter Rule 2. Its body is taken from the charter file.
+RULE_2 = next(line.strip() for line in CHARTER.read_text(encoding="utf-8").splitlines() if line.startswith("2. "))
+RULE_2_BODY = RULE_2.split(". ", 2)[2]  # the words after "2. Respect the ranks. "
 SCRUB = "3125ee8"  # guide.html: the daily recap job described without naming its two characters
 NOV23 = "efcd156"  # "Lichforge landing page (built from 3cfaf55)", 2026-11-23 16:38 ET: the one Nov 23 commit
 DASHES = re.compile(r"[–—]|&[mn]dash;|&#(8211|8212|x201[34]);", re.I)
@@ -221,9 +224,13 @@ class Guild(unittest.TestCase):
         for anchor in ("#groups", "#promotions", "#add-ons"):
             self.assertIn(f'href="{anchor}"', self.text)
 
-    def test_promotion_rules_are_the_guild_spec(self):
-        for fact in ("Guild Master", "Officer", "Veteran", "Member", "Initiate", "7 days", "14 days",
-                     "28 days", "Friday", "7 PM ET", "two different weekly recaps", "Only guild chat in game counts"):
+    def test_promotions_are_charter_rule_two_and_promise_no_day_count(self):
+        # Kyle 2026-12-19 ~01:09 ET: replace the "7, 14 and 28 days" promotion promise so it matches Charter Rule 2.
+        self.assertTrue(RULE_2_BODY.startswith("Promotion to Member requires genuine, visible participation"))
+        self.assertEqual(Visible(self.text).text.count(RULE_2_BODY), 1)
+        self.assertEqual(re.findall(r"\b\d+\s*(?:days?|weeks?)\b", self.text, re.I), [])  # text, meta and alt
+        self.assertNotIn("toward the wait", self.words)
+        for fact in ("Initiate", "Member", "Veteran", "Officer", "Friday", "7 PM ET"):
             with self.subTest(fact=fact):
                 self.assertIn(fact, self.words)
 
@@ -398,11 +405,17 @@ class ExistingPages(unittest.TestCase):
             (f'      href="{GUILD}"', f'      href="{HUB}"')])
         self.assertEqual((ROOT / "particles.js").read_bytes(), at(NOV23, "particles.js"))
 
-    def test_guild_drops_only_its_raid_words(self):
+    def test_guild_drops_its_raid_words_and_its_day_count_promotions(self):
+        base = at_base("guild.html").decode("utf-8").splitlines()
         removed, added, grew = self.diff("guild.html")
-        self.assertEqual((len(removed), len(added), grew), (1, 1, 0))
-        self.assertIn(", with no endgame raiding", removed[0])
-        self.assertEqual(added, [removed[0].replace(", with no endgame raiding", "")])
+        start = base.index('      <div class="table-wrap">')
+        table = base[start:base.index("      </div>", start) + 1]  # the rank table and its 7, 14 and 28 days
+        raid = [line for line in base if ", with no endgame raiding" in line]
+        wait = [line for line in base if "counts toward the wait" in line]
+        self.assertEqual((len(raid), len(table), len(wait)), (1, 12, 1))
+        self.assertEqual(removed, raid + table + wait)
+        self.assertEqual(added, [raid[0].replace(", with no endgame raiding", ""), f"      <p>{RULE_2_BODY}</p>"])
+        self.assertEqual(grew, len(added) - len(removed))
 
     def test_guide_keeps_only_its_frame_and_discord_line_and_adds_only_the_charter(self):
         base = at_base("guide.html").decode("utf-8").splitlines()
