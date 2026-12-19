@@ -39,6 +39,7 @@ CHARTER = ROOT / "scripts" / "fixtures" / "CHARTER-VERBATIM.txt"
 CHARTER_SHA256 = "0d642a1100ae53776cd58f269decb32f54b94bda3a1b44cb292fdc859a522fe2"
 CHARTER_OPEN = '<section id="charter" class="charter" aria-labelledby="charter-title">'
 SCRUB = "3125ee8"  # guide.html: the daily recap job described without naming its two characters
+NOV23 = "efcd156"  # "Lichforge landing page (built from 3cfaf55)", 2026-11-23 16:38 ET: the one Nov 23 commit
 DASHES = re.compile(r"[–—]|&[mn]dash;|&#(8211|8212|x201[34]);", re.I)
 UNPUBLISHED = re.compile(r"DEPLOY_READY_MANIFEST_[0-9-]+\.md")  # kept out of the deploy commit
 
@@ -139,11 +140,15 @@ def css_urls(css):
     return re.findall(r"""url\(\s*['"]?([^'")]+)""", css) + re.findall(r"""@import\s+['"]([^'"]+)""", css)
 
 
-def at_base(name):
+def at(rev, name):
     try:
-        return subprocess.run(["git", "show", f"{BASE}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
+        return subprocess.run(["git", "show", f"{rev}:{name}"], cwd=ROOT, capture_output=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError):
         return None
+
+
+def at_base(name):
+    return at(BASE, name)
 
 
 class Links(unittest.TestCase):
@@ -231,24 +236,32 @@ class Guild(unittest.TestCase):
 
 
 class Home(unittest.TestCase):
-    """Kyle 2026-12-19: the guild link promises no raiding; the suspended LOC card is swapped for a live flagship."""
+    """Kyle 2026-12-19 ~00:28 ET: Option A is the "restored Nov 23 two-element snow-and-smoke splash"."""
 
     @classmethod
     def setUpClass(cls):
         cls.text = (ROOT / "index.html").read_text(encoding="utf-8")
         cls.page = Page(cls.text)
 
-    def test_guild_link_names_the_casual_guild(self):
-        link = re.search(r'<a class="project-link" href="guild.html">(.*?)<span', self.text).group(1)
-        self.assertEqual(link.strip(), "Join the Lichforge guild: questing, dungeons, crafting &amp; add-ons")
+    def test_two_elements_the_logo_and_join_our_discord(self):
+        tags = self.page.tags
+        self.assertEqual([a["href"] for t, a in tags if t == "a"], [HUB])
+        self.assertEqual([(a["src"], a.get("alt")) for t, a in tags if t == "img"],
+                         [("assets/lichforge-logo.png", "Lichforge")])
+        self.assertEqual(Visible(self.text).text, "JOIN OUR DISCORD")
+        self.assertFalse({t for t, _ in tags} & {"section", "footer", "nav", "header", "h1", "h2", "h3", "p", "ul", "ol"})
+
+    def test_the_snow_and_smoke_layers_and_their_script(self):
+        tags = self.page.tags
+        self.assertEqual([a.get("class") for t, a in tags if t == "div"], ["backdrop", "mist", "mist mist--two"])
+        self.assertEqual([a.get("id") for t, a in tags if t == "canvas"], ["atmosphere"])
+        self.assertEqual([a.get("src") for t, a in tags if t == "script"], ["particles.js"])
+
+    def test_keeps_the_link_preview_logo_and_names_no_raid_dash_or_inactive_brand(self):
+        self.assertIn('<meta property="og:image" content="https://lichforge.studio/assets/lichforge-og.png" />', self.text)
         self.assertNotIn("\u2014", self.text)
         self.assertNotIn("raid", self.text.lower())
-
-    def test_three_cards_and_none_is_the_suspended_publication(self):
-        cards = [a["href"] for t, a in self.page.tags if t == "a" and a.get("class") == "project"]
-        self.assertEqual(cards, ["https://wowforever.substack.com/", "https://wowexplorer.substack.com/",
-                                 "https://elderscrollsexplorer.substack.com/"])
-        self.assertNotIn("loworbitcollective", self.text)
+        self.assertNotRegex(self.text.lower(), r"loworbit|low-orbit|aibasecamp|worlds|project")
 
 
 class Invites(unittest.TestCase):
@@ -348,8 +361,23 @@ class ExistingPages(unittest.TestCase):
         after = (ROOT / name).read_text(encoding="utf-8").splitlines()
         return [l for l in before if l not in after], [l for l in after if l not in before], len(after) - len(before)
 
-    def test_index_is_the_live_page(self):
-        self.assertEqual((ROOT / "index.html").read_bytes(), at_base("index.html"))
+    def test_index_drops_only_the_hub_section(self):
+        removed, added, grew = self.diff("index.html")
+        base = at_base("index.html").decode("utf-8").splitlines()
+        start = base.index('  <section class="worlds" aria-labelledby="worlds-title">')
+        end = base.index("  </section>", start) + 1
+        self.assertEqual((added, removed), ([], base[start:end]))
+        self.assertEqual(grew, start - end - 1)  # the section and the blank line after it
+
+    def test_index_is_nov_23s_but_for_the_hub_invite_and_the_link_preview_logo(self):
+        nov23 = at(NOV23, "index.html").decode("utf-8").splitlines()
+        now = (ROOT / "index.html").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(now), len(nov23))
+        self.assertEqual([(old, new) for old, new in zip(nov23, now) if old != new], [
+            ('  <meta property="og:image" content="https://lichforge.studio/assets/lichforge-logo.png" />',
+             '  <meta property="og:image" content="https://lichforge.studio/assets/lichforge-og.png" />'),
+            (f'      href="{GUILD}"', f'      href="{HUB}"')])
+        self.assertEqual((ROOT / "particles.js").read_bytes(), at(NOV23, "particles.js"))
 
     def test_guild_drops_only_its_raid_words(self):
         removed, added, grew = self.diff("guild.html")
