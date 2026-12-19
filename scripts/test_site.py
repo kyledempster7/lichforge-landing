@@ -31,6 +31,15 @@ PRIVATE = {"05db127153fb85140fe1a460",
            "8926e563bd6cad902fd2c56f",
            "89457577c24bbb3882e08afc",
            "e975aebcc105f5c737530859"}
+# Kyle 2026-12-19 ~01:09 ET: the two suspended brands (active=false in ForgeCast's brand registry) are named nowhere
+# in the tree. Their codes, names and hosts, lower-cased and run together, are kept only as salted prefixes, as
+# PRIVATE is, so this file names neither brand.
+SUSPENDED = {"039523b82bd5fe44963d1a1a",
+             "215e293a114dacd553e7618b",
+             "6495fefbdf0ab9307de386a2",
+             "73a6fc584f16809709322eb7",
+             "7a2f6ce30052a8a9610ddd39",
+             "db471a0f366a40ffed243c8c"}
 # Files that predate these branches and are published as they are. r2 rewrites guide.html, so it is checked like a
 # new file.
 LIVE = {"styles.css", "particles.js", "CNAME", "index.html"}
@@ -274,7 +283,8 @@ class Home(unittest.TestCase):
         self.assertIn('<meta property="og:image" content="https://lichforge.studio/assets/lichforge-og.png" />', self.text)
         self.assertNotIn("\u2014", self.text)
         self.assertNotIn("raid", self.text.lower())
-        self.assertNotRegex(self.text.lower(), r"loworbit|low-orbit|aibasecamp|worlds|project")
+        self.assertNotRegex(self.text.lower(), r"worlds|project")
+        self.assertEqual(suspended_names(self.text), [])
 
 
 class Invites(unittest.TestCase):
@@ -348,6 +358,13 @@ def private_words(text, hashes=PRIVATE):
     return sorted(w for w in words if mark(w) in hashes)
 
 
+def suspended_names(text, hashes=SUSPENDED):
+    """Each word, or run of two or three words written together, that is a suspended brand's code, name or host."""
+    words = [w.lower() for w in re.findall(r"[A-Za-z0-9]+", text)]
+    runs = set(words) | {"".join(words[i:i + n]) for n in (2, 3) for i in range(len(words) - n + 1)}
+    return sorted(run for run in runs if mark(run) in hashes)
+
+
 class NothingPrivate(unittest.TestCase):
     def files(self):
         return [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts
@@ -378,6 +395,30 @@ class NothingPrivate(unittest.TestCase):
         self.assertEqual(private_words("Raid lead: Zorvexquill.", PRIVATE), [])
         self.assertEqual(private_words("Initiate Member Veteran Officer", hashes), [])
         self.assertTrue(all(re.fullmatch(r"[0-9a-f]{24}", h) for h in PRIVATE) and len(PRIVATE) == 9)
+
+
+class NoSuspendedBrand(unittest.TestCase):
+    """Kyle 2026-12-19 ~01:09 ET: delete the unused card art and give the test fixtures active brands."""
+
+    def test_no_file_name_or_text_in_the_tree_names_a_suspended_brand(self):
+        files = [p for p in ROOT.rglob("*") if p.is_file() and not {".git", "__pycache__"} & set(p.parts)]
+        self.assertIn(ROOT / "scripts" / "fixtures" / "brands.json", files)
+        for path in files:
+            rel = path.relative_to(ROOT).as_posix()
+            with self.subTest(path=rel):
+                self.assertEqual(suspended_names(rel), [], "in the file's path")
+                if path.suffix not in (".png", ".jpg", ".webp", ".ico"):
+                    self.assertEqual(suspended_names(path.read_text(encoding="utf-8")), [], "in the file's text")
+
+    def test_the_name_check_catches_codes_names_and_hosts(self):
+        # A made-up brand stands in, so this file names neither suspended one.
+        self.assertEqual(mark("zorvexquillgazette"), "d022676f76f754dd974ad54e")  # salted, as SUSPENDED is
+        hashes = {mark("zqg"), mark("zorvexquillgazette")}
+        self.assertEqual(suspended_names("The Zorvex Quill Gazette (ZQG): zorvex-quill-gazette.example", hashes),
+                         ["zorvexquillgazette", "zqg"])
+        self.assertEqual(suspended_names("assets/projects/zorvex-quill-gazette.png", hashes), ["zorvexquillgazette"])
+        self.assertEqual(suspended_names("Zorvex alone, a quill, zqgx", hashes), [])
+        self.assertTrue(all(re.fullmatch(r"[0-9a-f]{24}", h) for h in SUSPENDED) and len(SUSPENDED) == 6)
 
 
 @unittest.skipIf(at_base("index.html") is None, "needs git and the base commit")
