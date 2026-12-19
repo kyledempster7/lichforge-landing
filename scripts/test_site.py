@@ -243,6 +243,16 @@ class Guild(unittest.TestCase):
             with self.subTest(fact=fact):
                 self.assertIn(fact, self.words)
 
+    def test_the_friday_list_keeps_a_gap_under_rule_two(self):
+        # The rank table used to space the Friday list from the words above it. With the table gone, a list right
+        # after a paragraph is spaced the way a paragraph after a paragraph is.
+        promotions = self.text[self.text.index('id="promotions"'):self.text.index('id="add-ons"')]
+        self.assertRegex(promotions, rf'<p>{re.escape(RULE_2_BODY)}</p>\s*<ul class="rules">')
+        sheet = (ROOT / "guild.css").read_text(encoding="utf-8")
+        css = dict(re.findall(r"(?m)^([.\w][^{}\n]*?) \{ ([^{}\n]*) \}$", sheet))  # one-line rules outside @media
+        self.assertEqual(css[".panel p + p"], "margin-top: .8rem;")
+        self.assertEqual(css.get(".panel p + .rules"), css[".panel p + p"])
+
     def test_add_ons_are_the_ones_in_the_recommend_post(self):
         for name in ("OneForAll", "QuestTogether", "Social Diary", "Spoken"):
             with self.subTest(name=name):
@@ -506,9 +516,16 @@ class ExistingPages(unittest.TestCase):
         self.assertFalse(any(line in lines for line in dropped), "a line the scrub removed is back (never printed)")
 
     def test_styles_scripts_and_cname_are_untouched(self):
-        for name in ("styles.css", "guild.css", "particles.js", "CNAME"):
+        for name in ("styles.css", "particles.js", "CNAME"):
             with self.subTest(name=name):
                 self.assertEqual((ROOT / name).read_bytes(), at_base(name))
+
+    def test_guild_css_gains_only_the_gap_under_rule_two(self):
+        now = (ROOT / "guild.css").read_text(encoding="utf-8")
+        gap = ".panel p + .rules { margin-top: .8rem; }\n"
+        self.assertEqual(now.count(gap), 1)
+        self.assertIn(".rules { padding-left: 1.2rem; display: grid; gap: .5rem; }\n" + gap, now)
+        self.assertEqual(now.replace(gap, "").encode("utf-8"), at_base("guild.css"))
 
 
 if __name__ == "__main__":
