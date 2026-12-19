@@ -44,6 +44,7 @@ main.guild {
 .panel thead th { color: #78c8d0; text-transform: uppercase; letter-spacing: .14em; font-size: .68rem; border-top: 0; }
 .panel tbody th { color: #e1f7f7; font-weight: 600; white-space: nowrap; }
 .rules { padding-left: 1.2rem; display: grid; gap: .5rem; }
+.panel p + .rules { margin-top: .8rem; }
 .addons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0; }
 .addons div { border: 1px solid #23434a; padding: 1rem; }
 .addons dt { color: #e1f7f7; font-family: Georgia, serif; font-size: 1.2rem; }
