@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = sorted(ROOT.glob("*.html"))
-BASE = "3125ee8"  # the live main this branch starts from
+BASE = "b9020c5"  # the live main these preview branches start from (frozen 2026-12-19)
 # Kyle's per-page ruling (2026-12-18): the home page invites to the general hub (no WoW rank);
 # the guild pages use the guild invite, which grants the WoW guild role.
 HUB = "https://discord.gg/7vEH8VWEWU"
@@ -33,6 +33,13 @@ PRIVATE = {"05db127153fb85140fe1a460",
            "e975aebcc105f5c737530859"}
 # The live ops guide predates this branch and is published as it is.
 LIVE = {"guide.html", "styles.css", "particles.js", "CNAME", "index.html"}
+# Kyle 2026-12-19 ~00:28 ET: "update `/guide` (preserving the `3125ee8` private-name scrub) with the verbatim 9-Rule
+# Lichforge Charter below." CHARTER is his charter text, byte for byte.
+CHARTER = ROOT / "scripts" / "fixtures" / "CHARTER-VERBATIM.txt"
+CHARTER_SHA256 = "0d642a1100ae53776cd58f269decb32f54b94bda3a1b44cb292fdc859a522fe2"
+CHARTER_OPEN = '<section id="charter" class="charter" aria-labelledby="charter-title">'
+SCRUB = "3125ee8"  # guide.html: the daily recap job described without naming its two characters
+DASHES = re.compile(r"[–—]|&[mn]dash;|&#(8211|8212|x201[34]);", re.I)
 UNPUBLISHED = re.compile(r"DEPLOY_READY_MANIFEST_[0-9-]+\.md")  # kept out of the deploy commit
 
 
@@ -57,6 +64,59 @@ class Page(HTMLParser):
             self.loads.append(a["src"])
         if tag == "link" and a.get("href") and a.get("rel") != "canonical":
             self.loads.append(a["href"])
+
+
+def norm(text):
+    return re.sub(r"\s+", " ", text).strip()
+
+
+class Visible(HTMLParser):
+    """A page's visible text, whitespace-normalised: everything outside head, script, style and template."""
+    SKIP = {"head", "script", "style", "template", "noscript"}
+
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.depth, self.parts = 0, []
+        self.feed(text)
+        self.close()
+        self.text = norm(" ".join(self.parts))
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.depth:
+            self.depth -= 1
+
+    def handle_data(self, data):
+        if not self.depth:
+            self.parts.append(data)
+
+
+class Lists(HTMLParser):
+    """Every <ol> on a page, each as the whitespace-normalised text of its <li> items."""
+
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.ols, self.item = [], None
+        self.feed(text)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "ol":
+            self.ols.append([])
+        elif tag == "li" and self.ols:
+            self.item = []
+
+    def handle_endtag(self, tag):
+        if tag == "li" and self.item is not None:
+            self.ols[-1].append(norm("".join(self.item)))
+            self.item = None
+
+    def handle_data(self, data):
+        if self.item is not None:
+            self.item.append(data)
 
 
 def remote(ref):
@@ -202,6 +262,43 @@ class Invites(unittest.TestCase):
                 self.assertNotIn(other.rsplit("/", 1)[1], text)
 
 
+class Charter(unittest.TestCase):
+    """Kyle 2026-12-19 ~00:28 ET: /guide carries the verbatim 9-Rule Lichforge Charter."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.raw = CHARTER.read_bytes()
+        cls.lines = [norm(line) for line in cls.raw.decode("utf-8").splitlines() if line.strip()]
+        cls.rules = [line for line in cls.lines if re.match(r"[1-9]\. ", line)]
+        cls.html = (ROOT / "guide.html").read_text(encoding="utf-8")
+        cls.seen = Visible(cls.html).text
+
+    def test_the_copy_is_kyles_text_byte_for_byte(self):
+        self.assertEqual(hashlib.sha256(self.raw).hexdigest(), CHARTER_SHA256)
+        self.assertEqual([rule.split(".")[0] for rule in self.rules], [str(n) for n in range(1, 10)])
+        self.assertEqual(len(self.lines), 14)  # the title, two lines, the heading, nine rules, the closing line
+        self.assertIsNone(DASHES.search(self.raw.decode("utf-8")))
+
+    def test_guide_shows_every_charter_line_verbatim_in_order(self):
+        at = -1
+        for line in self.lines:
+            with self.subTest(line=line[:48]):
+                self.assertIn(line, self.seen)
+                found = self.seen.find(line, at + 1)
+                self.assertGreater(found, at, "out of order")
+                at = found
+
+    def test_the_nine_rules_are_the_pages_one_ordered_list(self):
+        self.assertEqual(Lists(self.html).ols, [self.rules])
+
+    def test_the_charter_is_one_section_holding_only_the_charter(self):
+        self.assertEqual(self.html.count(CHARTER_OPEN), 1)
+        block = self.html[self.html.index(CHARTER_OPEN):]
+        block = block[:block.index("</section>") + len("</section>")]
+        self.assertEqual(Visible(block).text, " ".join(self.lines))  # Kyle's words and no others
+        self.assertIsNone(DASHES.search(block), "no em or en dash in the new copy")
+
+
 def mark(word):
     return hashlib.sha256(SALT + word.lower().encode()).hexdigest()[:24]
 
@@ -221,9 +318,17 @@ class NothingPrivate(unittest.TestCase):
         for path in self.files():
             text = path.read_text(encoding="utf-8")
             with self.subTest(path=path.relative_to(ROOT).as_posix()):
-                self.assertEqual(private_words(text), [])
+                self.assertEqual(len(private_words(text)), 0, "private words (a count; the words are never printed)")
                 if path != Path(__file__).resolve():  # this file spells out the pattern itself
                     self.assertNotRegex(text, r"/Users/|/home/|WTF/Account|\b\d{17,20}\b")
+
+    def test_no_page_holds_a_private_word(self):
+        # LIVE spares the published pages the path and id check above, never this one.
+        self.assertIn(ROOT / "guide.html", PAGES)
+        for page in PAGES:
+            with self.subTest(page=page.name):
+                text = page.read_text(encoding="utf-8")
+                self.assertEqual(len(private_words(text)), 0, "private words (a count; the words are never printed)")
 
     def test_the_word_check_catches_its_words(self):
         # A made-up sentinel stands in for a private word, so this public file names none.
@@ -242,33 +347,35 @@ class ExistingPages(unittest.TestCase):
         after = (ROOT / name).read_text(encoding="utf-8").splitlines()
         return [l for l in before if l not in after], [l for l in after if l not in before], len(after) - len(before)
 
-    def test_index_gains_the_guild_link_and_swaps_only_its_invite(self):
-        removed, added, grew = self.diff("index.html")
-        loc = [l for l in removed if re.search(r"loworbit|low-orbit|Low Orbit", l)]  # suspended card, Kyle 2026-12-19
-        self.assertEqual(len(loc), 3)
-        self.assertEqual([l.strip() for l in removed if l not in loc], [f'href="{GUILD}"'])
-        self.assertEqual(grew, 1)
-        self.assertEqual(len(added), 5)
-        self.assertEqual(added[0].strip(), f'href="{HUB}"')
-        for line in added[1:4]:
-            self.assertRegex(line, r"elderscrollsexplorer\.substack\.com|elder-scrolls-explorer\.jpg|Elder Scrolls Explorer")
-        self.assertIn('href="guild.html"', added[4])
+    def test_index_and_guild_are_the_live_pages(self):
+        for name in ("index.html", "guild.html"):
+            with self.subTest(name=name):
+                self.assertEqual((ROOT / name).read_bytes(), at_base(name))
 
-    def test_guide_gains_one_line_the_guild_invite(self):
+    def test_guide_gains_the_charter_and_loses_nothing(self):
         removed, added, grew = self.diff("guide.html")
-        self.assertEqual((removed, grew, len(added)), ([], 1, 1))
-        self.assertIn(f'href="{GUILD}"', added[0])
+        self.assertEqual(removed, [])
+        lines = (ROOT / "guide.html").read_text(encoding="utf-8").splitlines()
+        self.assertIn(CHARTER_OPEN, lines)
+        start = lines.index(CHARTER_OPEN)
+        block = lines[start:lines.index("</section>", start) + 1]
+        css = [line for line in added if line.startswith(".charter")]
+        self.assertEqual(len(css), 3)
+        self.assertEqual(sorted(added), sorted(block + css))
+        self.assertEqual(grew, len(block) + len(css))
 
-    def test_styles_only_drop_the_logo_blend_mode(self):
-        removed, added, grew = self.diff("styles.css")
-        self.assertEqual(added, ["/* Cropped logo: real alpha, drawn plainly (no blend mode, BL-16) */"])
-        self.assertEqual(grew, -3)
-        for line in removed:
-            with self.subTest(line=line):
-                self.assertRegex(line, r"blend|stacking context")
+    def test_the_3125ee8_private_name_scrub_stands(self):
+        diff = subprocess.run(["git", "diff", "--unified=0", f"{SCRUB}^", SCRUB, "--", "guide.html"], cwd=ROOT,
+                              capture_output=True, text=True, check=True).stdout.splitlines()
+        wrote = [line[1:] for line in diff if line.startswith("+") and not line.startswith("+++")]
+        dropped = [line[1:] for line in diff if line.startswith("-") and not line.startswith("---")]
+        self.assertEqual((len(wrote), len(dropped)), (3, 3))
+        lines = (ROOT / "guide.html").read_text(encoding="utf-8").splitlines()
+        self.assertTrue(all(line in lines for line in wrote), "a line the scrub wrote is gone")
+        self.assertFalse(any(line in lines for line in dropped), "a line the scrub removed is back (never printed)")
 
-    def test_scripts_and_cname_are_untouched(self):
-        for name in ("particles.js", "CNAME"):
+    def test_styles_scripts_and_cname_are_untouched(self):
+        for name in ("styles.css", "guild.css", "particles.js", "CNAME"):
             with self.subTest(name=name):
                 self.assertEqual((ROOT / name).read_bytes(), at_base(name))
 
