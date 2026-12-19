@@ -31,13 +31,19 @@ PRIVATE = {"05db127153fb85140fe1a460",
            "8926e563bd6cad902fd2c56f",
            "89457577c24bbb3882e08afc",
            "e975aebcc105f5c737530859"}
-# The live ops guide predates this branch and is published as it is.
-LIVE = {"guide.html", "styles.css", "particles.js", "CNAME", "index.html"}
+# Files that predate these branches and are published as they are. r2 rewrites guide.html, so it is checked like a
+# new file.
+LIVE = {"styles.css", "particles.js", "CNAME", "index.html"}
 # Kyle 2026-12-19 ~00:28 ET: "update `/guide` (preserving the `3125ee8` private-name scrub) with the verbatim 9-Rule
 # Lichforge Charter below." CHARTER is his charter text, byte for byte.
 CHARTER = ROOT / "scripts" / "fixtures" / "CHARTER-VERBATIM.txt"
 CHARTER_SHA256 = "0d642a1100ae53776cd58f269decb32f54b94bda3a1b44cb292fdc859a522fe2"
 CHARTER_OPEN = '<section id="charter" class="charter" aria-labelledby="charter-title">'
+# Kyle 2026-12-19 ~01:09 ET: "/guide = Charter-Only Public Guild Guide (remove Studio ops dump)". The page shows only
+# the charter, with a viewport meta tag and no em dash in its title and heading.
+GUIDE_TITLE = "Lichforge WoW guild"  # the old title and heading, less the dash and "Studio operations guide"
+VIEWPORT = '<meta name="viewport" content="width=device-width, initial-scale=1">'
+GUIDE_DISCORD = f'<p class="sub">Guild Discord: <a href="{GUILD}" target="_blank" rel="noopener noreferrer">discord.gg/MRqhZrdRw6</a></p>'
 SCRUB = "3125ee8"  # guide.html: the daily recap job described without naming its two characters
 NOV23 = "efcd156"  # "Lichforge landing page (built from 3cfaf55)", 2026-11-23 16:38 ET: the one Nov 23 commit
 DASHES = re.compile(r"[–—]|&[mn]dash;|&#(8211|8212|x201[34]);", re.I)
@@ -277,7 +283,7 @@ class Invites(unittest.TestCase):
 
 
 class Charter(unittest.TestCase):
-    """Kyle 2026-12-19 ~00:28 ET: /guide carries the verbatim 9-Rule Lichforge Charter."""
+    """Kyle 2026-12-19 ~00:28 ET: /guide carries the verbatim 9-Rule Lichforge Charter. ~01:09 ET: and nothing else."""
 
     @classmethod
     def setUpClass(cls):
@@ -311,6 +317,19 @@ class Charter(unittest.TestCase):
         block = block[:block.index("</section>") + len("</section>")]
         self.assertEqual(Visible(block).text, " ".join(self.lines))  # Kyle's words and no others
         self.assertIsNone(DASHES.search(block), "no em or en dash in the new copy")
+
+    def test_guide_shows_the_charter_and_its_chrome_and_nothing_else(self):
+        # Kyle 2026-12-19 ~01:09 ET: "/guide displays ONLY the 9-Rule Lichforge Charter cleanly."
+        self.assertEqual(self.seen, " ".join([GUIDE_TITLE, "Guild Discord: discord.gg/MRqhZrdRw6"] + self.lines))
+        for old in ("build_guide", "scheduled jobs", "Verified documentation", "Source verification", "Source manifest"):
+            with self.subTest(old=old):
+                self.assertNotIn(old, self.html)  # the Studio operations guide is gone, markup and all
+
+    def test_guide_has_a_viewport_and_no_dash_in_its_title_or_heading(self):
+        self.assertIn(VIEWPORT, self.html)
+        self.assertEqual(re.findall(r"<title>(.*?)</title>", self.html), [GUIDE_TITLE])
+        self.assertEqual(re.findall(r"<h1>(.*?)</h1>", self.html), [GUIDE_TITLE])
+        self.assertIsNone(DASHES.search(self.html), "no em or en dash anywhere on /guide")
 
 
 def mark(word):
@@ -385,26 +404,30 @@ class ExistingPages(unittest.TestCase):
         self.assertIn(", with no endgame raiding", removed[0])
         self.assertEqual(added, [removed[0].replace(", with no endgame raiding", "")])
 
-    def test_guide_gains_the_charter_and_loses_nothing(self):
-        removed, added, grew = self.diff("guide.html")
-        self.assertEqual(removed, [])
-        lines = (ROOT / "guide.html").read_text(encoding="utf-8").splitlines()
-        self.assertIn(CHARTER_OPEN, lines)
-        start = lines.index(CHARTER_OPEN)
-        block = lines[start:lines.index("</section>", start) + 1]
-        css = [line for line in added if line.startswith(".charter")]
+    def test_guide_keeps_only_its_frame_and_discord_line_and_adds_only_the_charter(self):
+        base = at_base("guide.html").decode("utf-8").splitlines()
+        now = (ROOT / "guide.html").read_text(encoding="utf-8").splitlines()
+        start = now.index(CHARTER_OPEN)
+        block = now[start:now.index("</section>", start) + 1]
+        css = [line for line in now if line.startswith(".charter")]
         self.assertEqual(len(css), 3)
-        self.assertEqual(sorted(added), sorted(block + css))
-        self.assertEqual(grew, len(block) + len(css))
+        self.assertEqual([line for line in now if line not in base],
+                         [VIEWPORT, f"<title>{GUIDE_TITLE}</title>"] + css + [f"<h1>{GUIDE_TITLE}</h1>"] + block)
+        kept_css = [line for line in base if line.startswith(("body {", "h1 {", "h2 {", "h3 {", ".sub {"))]
+        self.assertEqual(len(kept_css), 5)
+        self.assertEqual([line for line in now if line in base],
+                         ["<!DOCTYPE html>", '<html lang="en">', "<head>", '<meta charset="utf-8">', "<style>"]
+                         + kept_css + ["</style>", "</head>", "<body>", GUIDE_DISCORD, "</body>", "</html>"])
 
     def test_the_3125ee8_private_name_scrub_stands(self):
+        # Kyle 2026-12-19 ~01:09 ET took the Studio operations guide off /guide, and with it the 3 lines 3125ee8 wrote
+        # there. The 3 lines it removed must stay gone.
         diff = subprocess.run(["git", "diff", "--unified=0", f"{SCRUB}^", SCRUB, "--", "guide.html"], cwd=ROOT,
                               capture_output=True, text=True, check=True).stdout.splitlines()
         wrote = [line[1:] for line in diff if line.startswith("+") and not line.startswith("+++")]
         dropped = [line[1:] for line in diff if line.startswith("-") and not line.startswith("---")]
         self.assertEqual((len(wrote), len(dropped)), (3, 3))
         lines = (ROOT / "guide.html").read_text(encoding="utf-8").splitlines()
-        self.assertTrue(all(line in lines for line in wrote), "a line the scrub wrote is gone")
         self.assertFalse(any(line in lines for line in dropped), "a line the scrub removed is back (never printed)")
 
     def test_styles_scripts_and_cname_are_untouched(self):
