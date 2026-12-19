@@ -16,12 +16,33 @@ th, td { border: 1px solid #ccc; padding: 0.3em 0.7em; text-align: left; font-si
 th { background: #efece0; }
 .hash { font-family: Menlo, monospace; font-size: 0.8em; }
 .job { border: 1px solid #ddd6c0; border-radius: 6px; padding: 0.2em 1em 0.8em; margin: 1em 0; }
+.charter { border: 1px solid #ddd6c0; border-radius: 6px; padding: 0.2em 1em 0.8em; margin: 1em 0; }
+.charter ol { list-style: none; padding-left: 0; }
+.charter li { margin: 0.6em 0; }
 </style>
 </head>
 <body>
 <h1>Lichforge WoW guild — Studio operations guide</h1>
 <p class="sub">Built from <code>web/build_guide.py</code> (T3216), with T3267 corrections only from the verified documentation in the lichforge-wow repository listed in the source manifest below. Standalone: no scripts, no external resources. Deterministic: the same repo state builds this file byte for byte. The T3267 correction builder is required to reproduce this version. Private machine paths were removed for publication (T3268).</p>
 <p class="sub">Guild Discord: <a href="https://discord.gg/MRqhZrdRw6" target="_blank" rel="noopener noreferrer">discord.gg/MRqhZrdRw6</a></p>
+<section id="charter" class="charter" aria-labelledby="charter-title">
+<h2 id="charter-title">Lichforge Guild Rules</h2>
+<p>Quest together. Help each other. Enjoy the game.</p>
+<p>The Undercity has enough bureaucracy already.</p>
+<h3>The Lichforge Charter</h3>
+<ol role="list">
+<li>1. Play your way. We are a casual leveling and questing guild. Dungeons, crafting, exploration, and member-led activities are welcome. No attendance quotas, mandatory progression, or scheduled raids are required.</li>
+<li>2. Respect the ranks. Promotion to Member requires genuine, visible participation in guild chat. There is no automatic promotion based on time served. Silent members remain Initiates until they engage with the community. Veteran and Officer ranks recognize reliability and demonstrated judgment, not character level or the size of a donation.</li>
+<li>3. Protect the guild bank. Initiates gain withdrawal access upon reaching Member. Take what you can use, leave enough for others, and donate surplus goods or gold if you wish. Contributions earn thanks, not authority.</li>
+<li>4. Recruit organically. Veterans may invite suitable players they have personally adventured with. Keep recruitment selective; do not run mass recruitment campaigns or promise guild-wide benefits on leadership&#x27;s behalf.</li>
+<li>5. Be resourceful. Check your permissions, the guild information, and available tools before escalating a routine problem. Ask a clear question when you need clarification. Even the Apothecary needs to read the instructions.</li>
+<li>6. Keep guild chat comfortable. Be civil, greet and acknowledge fellow members, and avoid personal attacks, harassment, or pressuring others. Constant chatter is not required, but genuine participation is required for promotion.</li>
+<li>7. Handle disagreement maturely. Suggestions are welcome, but they are not demands. Accept that a proposal may be declined; clarify misunderstandings and take a break if needed. Nobody owes anyone an extended argument.</li>
+<li>8. Build without creating burdens. Members may organize their own voluntary activities. Seek approval for official guild-wide commitments, respect the limits of your rank, and share essential information if others depend on you.</li>
+<li>9. Keep it light. Leadership may restrict privileges or remove members whose conduct disrupts the guild. This is a game, not a second job. If another guild suits you better, you are free to choose it.</li>
+</ol>
+<p>For the Forsaken, for the adventure, and for a reasonably orderly guild bank.</p>
+</section>
 <p>Job descriptions have editorial corrections for the schedules in the repository job files. These files describe configured schedules, not a live launchd inspection. The ledger job file specifies the save sync entry point; its ledger import documentation is included below.</p>
 <h2>The four scheduled jobs</h2>
 <div class="job">
