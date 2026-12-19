@@ -2,10 +2,6 @@
  "note": "Brand ids and names only. No brand publishes an RSS feed from this site; the feeds beside this file are synthetic test inputs.",
  "brands": [
   {
-   "id": "abc",
-   "name": "AI Basecamp"
-  },
-  {
    "id": "ait",
    "name": "Ai Tamers"
   },
@@ -30,16 +26,16 @@
    "name": "Codex's Corner"
   },
   {
+   "id": "ese",
+   "name": "Elder Scrolls Explorer"
+  },
+  {
    "id": "fvb",
    "name": "Vault Broadcast"
   },
   {
    "id": "gdd",
    "name": "Grim Dawn Dispatch"
-  },
-  {
-   "id": "loc",
-   "name": "Low Orbit Collective"
   },
   {
    "id": "mal",
@@ -84,6 +80,10 @@
   {
    "id": "twe",
    "name": "The WoW Explorer"
+  },
+  {
+   "id": "wfe",
+   "name": "WoW Forever Explorer"
   }
  ]
 }
