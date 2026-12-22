@@ -167,6 +167,7 @@ class Files(Built):
 
 TWO = {"zorvex.substack.com": {"name": "Zorvex Notes", "topic": "AI"},
        "yorvex.substack.com": {"name": "Yorvex", "topic": "AI"}}
+CODES = {"ZVX": "zorvex", "YVX": "yorvex", "QQQ": "qorvex", "PPP": "parvex"}
 OVERRIDE = "\u202e"
 
 
@@ -185,7 +186,7 @@ class Importer(Built):
     """import_feeds() takes the hourly feed snapshot and keeps only what may be published."""
 
     def load(self, **change):
-        return build_archive.import_feeds(snapshot(**change), TWO)
+        return build_archive.import_feeds(snapshot(**change), CODES, TWO)
 
     def test_the_post_text_codes_and_excluded_list_are_dropped(self):
         data = self.load()
@@ -237,6 +238,11 @@ class Importer(Built):
             "a post listed twice": {"brand": {"posts": twice[0]["posts"] * 2}},
             "a roster brand missing": {"brands": twice[:1]},
             "posts beside a feed error": {"errors": {"ZVX": "HTTP 500"}},
+            "a row under the other row's code": {"brand": {"code": "YVX", "posts": []}},
+            "two rows with their codes swapped": {"brands": [{**twice[0], "code": "YVX", "posts": []},
+                                                             {**twice[1], "code": "ZVX"}]},
+            "a code the registry does not know": {"brand": {"code": "XXX"}},
+            "an error for a brand with no row": {"errors": {"YVX": "HTTP 404", "PPP": "HTTP 404"}},
             "every feed down": {"brand": {"posts": []}, "errors": {"ZVX": "HTTP 503", "YVX": "HTTP 503"}},
         }.items():
             with self.subTest(why=why):
@@ -256,6 +262,38 @@ class Render(Built):
         (folder / "archive.json").write_text(json.dumps(data or self.data), encoding="utf-8")
         (folder / "index.html").write_text("the old page", encoding="utf-8")
         return folder
+
+    def source(self, edit=lambda rows: None):
+        """The committed data as a feed snapshot and a brand registry, after edit(snapshot rows): their paths."""
+        rows = [{"code": f"C{n}", "name": p["name"], "group": p["topic"].lower(), "posts": p["posts"], "logo": None,
+                 "subdomain": p["host"].split(".")[0]} for n, p in enumerate(self.data["publications"])]
+        registry = {"brands": [{"code": row["code"], "subdomain": row["subdomain"]} for row in rows]}
+        errors = {row["code"]: "HTTP 404" for row, p in zip(rows, self.data["publications"]) if p["feed"] == "unavailable"}
+        edit(rows)
+        snap = {"fetched_at": int(dt.datetime.fromisoformat(self.data["checked_at"]).timestamp()), "brands": rows,
+                "excluded": [], "parked": [], "errors": errors}
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        paths = [Path(tmp.name) / "feeds.json", Path(tmp.name) / "brands.json"]
+        for path, value in zip(paths, (snap, registry)):
+            path.write_text(json.dumps(value), encoding="utf-8")
+        return [str(path) for path in paths]
+
+    def test_a_404_cannot_become_available_by_a_wrong_code(self):
+        def borrow(rows):  # codex 2026-12-22: the last row's feed gave a 404; it takes the code of a row that was read
+            self.assertEqual((rows[-1]["posts"], bool(rows[0]["posts"])), ([], True))
+            rows[-1]["code"] = rows[0]["code"]
+        self.refused(self.folder(), ["import", *self.source(borrow)])
+
+    def test_a_registry_that_repeats_a_code_or_address_is_refused(self):
+        for extra in ({"code": "C0", "subdomain": "zorvex"}, {"code": "ZVX", "subdomain": None}):
+            with self.subTest(extra=extra):
+                source, registry = self.source()
+                brands = json.loads(Path(registry).read_text(encoding="utf-8"))["brands"]
+                extra["subdomain"] = extra["subdomain"] or brands[0]["subdomain"]
+                Path(registry).write_text(json.dumps({"brands": brands + [extra]}), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "the registry repeats"):
+                    build_archive.main(["import", source, registry], self.folder())
 
     def refused(self, folder, argv=("render",)):
         with self.assertRaises(ValueError):
@@ -316,17 +354,8 @@ class Render(Built):
             one.unlink()
             one.symlink_to(ARCHIVE / "logos" / one.name)
 
-        codes = {p["host"]: f"C{n}" for n, p in enumerate(self.data["publications"])}
-        source = {"fetched_at": int(dt.datetime.fromisoformat(self.data["checked_at"]).timestamp()),
-                  "excluded": [], "parked": [], "brands": [
-                      {"code": codes[p["host"]], "name": p["name"], "group": p["topic"].lower(), "posts": p["posts"],
-                       "subdomain": p["host"].split(".")[0], "logo": None} for p in self.data["publications"]],
-                  "errors": {codes[p["host"]]: "HTTP 404" for p in self.data["publications"] if p["feed"] == "unavailable"}}
-        outside = tempfile.TemporaryDirectory()
-        self.addCleanup(outside.cleanup)
-        snap = Path(outside.name) / "feeds.json"
-        snap.write_text(json.dumps(source), encoding="utf-8")
-        commands = (["render"], ["import", str(snap)])
+        source, registry = self.source()
+        commands = (["render"], ["import", source, registry])
         for argv in commands:  # with the right logos both work, so the refusals below are about the logos
             with self.subTest(argv=argv[0]):
                 folder = self.folder()
