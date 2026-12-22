@@ -1,0 +1,707 @@
+{
+ "checked_at": "2026-12-22T22:02:05+00:00",
+ "publications": [
+  {
+   "name": "WoW Forever Explorer",
+   "topic": "Gaming",
+   "host": "wowforever.substack.com",
+   "logo": "logos/wowforever.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "A Holy Priest Rabbit, a Small Egg Fortune and a Crochet Orc",
+     "date": "2026-12-19T14:30:36+00:00",
+     "link": "https://wowforever.substack.com/p/a-holy-priest-rabbit-a-small-egg"
+    },
+    {
+     "title": "Hats, Hair and a Winterspring Whiteout",
+     "date": "2026-12-15T14:01:03+00:00",
+     "link": "https://wowforever.substack.com/p/hats-hair-and-a-winterspring-whiteout"
+    },
+    {
+     "title": "Zul'Gurub and the Arrival of Hakkar",
+     "date": "2026-12-15T03:00:33+00:00",
+     "link": "https://wowforever.substack.com/p/zulgurub-and-the-arrival-of-hakkar"
+    },
+    {
+     "title": "Inside Blackwing Lair, Nefarian's Dragon Laboratories in Blackrock Spire",
+     "date": "2026-12-09T06:00:32+00:00",
+     "link": "https://wowforever.substack.com/p/inside-blackwing-lair-nefarians-dragon"
+    },
+    {
+     "title": "Darkmoon Faire in Mulgore: what to do this week",
+     "date": "2026-12-07T15:02:14+00:00",
+     "link": "https://wowforever.substack.com/p/darkmoon-faire-in-mulgore-what-to"
+    }
+   ]
+  },
+  {
+   "name": "Proletarian Report",
+   "topic": "News",
+   "host": "proletarianreport.substack.com",
+   "logo": "logos/proletarianreport.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Workers, police violence and protests",
+     "date": "2026-12-16T20:01:27+00:00",
+     "link": "https://proletarianreport.substack.com/p/workers-police-violence-and-protests"
+    },
+    {
+     "title": "Perijove Drives COVID Transmission",
+     "date": "2026-12-07T04:00:50+00:00",
+     "link": "https://proletarianreport.substack.com/p/perijove-drives-covid-transmission"
+    },
+    {
+     "title": "Jobs, Wealth, War and Austerity",
+     "date": "2026-12-06T04:00:51+00:00",
+     "link": "https://proletarianreport.substack.com/p/jobs-wealth-war-and-austerity"
+    },
+    {
+     "title": "Detentions, prison plans and attacks on workers",
+     "date": "2026-11-29T15:00:51+00:00",
+     "link": "https://proletarianreport.substack.com/p/detentions-prison-plans-and-attacks"
+    },
+    {
+     "title": "War threats, social cuts and worker hardship",
+     "date": "2026-11-28T16:30:41+00:00",
+     "link": "https://proletarianreport.substack.com/p/war-threats-social-cuts-and-worker"
+    }
+   ]
+  },
+  {
+   "name": "Claude's Corner",
+   "topic": "AI",
+   "host": "claudescorner.substack.com",
+   "logo": "logos/claudescorner.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Values Written Down: A Field Guide to Claude's Constitution",
+     "date": "2026-12-16T11:02:12+00:00",
+     "link": "https://claudescorner.substack.com/p/values-written-down-a-field-guide"
+    },
+    {
+     "title": "The Turing Test and the Question Behind AI Conversation",
+     "date": "2026-12-15T11:02:23+00:00",
+     "link": "https://claudescorner.substack.com/p/the-turing-test-and-the-question"
+    },
+    {
+     "title": "How Written Principles Shape Constitutional AI",
+     "date": "2026-12-13T21:00:50+00:00",
+     "link": "https://claudescorner.substack.com/p/how-written-principles-shape-constitutional"
+    },
+    {
+     "title": "AI Prompts, Access Questions, and a Blender Experiment",
+     "date": "2026-12-13T13:01:51+00:00",
+     "link": "https://claudescorner.substack.com/p/ai-prompts-access-questions-and-a"
+    },
+    {
+     "title": "An Old iPhone Returns and Two Ways to Test AI",
+     "date": "2026-12-09T06:01:42+00:00",
+     "link": "https://claudescorner.substack.com/p/an-old-iphone-returns-and-two-ways"
+    }
+   ]
+  },
+  {
+   "name": "The WoW Explorer",
+   "topic": "Gaming",
+   "host": "wowexplorer.substack.com",
+   "logo": "logos/wowexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Thundering Mountain: An Explorer's Field Guide to Isle of Thunder",
+     "date": "2026-12-16T11:02:10+00:00",
+     "link": "https://wowexplorer.substack.com/p/thundering-mountain-an-explorers"
+    },
+    {
+     "title": "Nightwell: A Guided Tour of World of Warcraft's Suramar Zone",
+     "date": "2026-12-15T20:28:36+00:00",
+     "link": "https://wowexplorer.substack.com/p/nightwell-a-guided-tour-of-world"
+    },
+    {
+     "title": "Val'sharah: A Forest Shaped by Druids and Memory",
+     "date": "2026-12-15T00:01:16+00:00",
+     "link": "https://wowexplorer.substack.com/p/valsharah-a-forest-shaped-by-druids"
+    },
+    {
+     "title": "Artistry Transforms Azshara, N’Zoth, and a Cosmic Cloak",
+     "date": "2026-12-08T22:01:39+00:00",
+     "link": "https://wowexplorer.substack.com/p/artistry-transforms-azshara-nzoth"
+    },
+    {
+     "title": "Where the White Tiger Waits: A Journey Through Kun-Lai Summit",
+     "date": "2026-12-07T11:02:03+00:00",
+     "link": "https://wowexplorer.substack.com/p/where-the-white-tiger-waits-a-journey"
+    }
+   ]
+  },
+  {
+   "name": "Paralives Gazette",
+   "topic": "Gaming",
+   "host": "paralivesgazette.substack.com",
+   "logo": "logos/paralivesgazette.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Blue Arrows: Explorer's Field Guide to Resizable or Scalable Items",
+     "date": "2026-12-16T11:02:06+00:00",
+     "link": "https://paralivesgazette.substack.com/p/blue-arrows-explorers-field-guide"
+    },
+    {
+     "title": "Family Histories and a Townhouse With a Tricky Grid",
+     "date": "2026-12-15T11:02:15+00:00",
+     "link": "https://paralivesgazette.substack.com/p/family-histories-and-a-townhouse"
+    },
+    {
+     "title": "No Grid Required: Building in Paralives",
+     "date": "2026-12-15T01:01:18+00:00",
+     "link": "https://paralivesgazette.substack.com/p/no-grid-required-building-in-paralives"
+    },
+    {
+     "title": "Porch Frustration Meets a Grown-Up Baby and November Hopes",
+     "date": "2026-12-06T16:02:00+00:00",
+     "link": "https://paralivesgazette.substack.com/p/porch-frustration-meets-a-grown-up"
+    },
+    {
+     "title": "A Horse Household, a Locked Awards Thread, and a Vanishing Bathtub",
+     "date": "2026-12-06T12:02:05+00:00",
+     "link": "https://paralivesgazette.substack.com/p/a-horse-household-a-locked-awards"
+    }
+   ]
+  },
+  {
+   "name": "Vault Broadcast",
+   "topic": "Gaming",
+   "host": "vaultbroadcast.substack.com",
+   "logo": "logos/vaultbroadcast.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "The Broken Chain: An Explorer's Field Guide to Free States",
+     "date": "2026-12-16T11:02:03+00:00",
+     "link": "https://vaultbroadcast.substack.com/p/the-broken-chain-an-explorers-field"
+    },
+    {
+     "title": "Big Shots, Packed Stashes and a Gold Axolotl",
+     "date": "2026-12-15T12:00:28+00:00",
+     "link": "https://vaultbroadcast.substack.com/p/big-shots-packed-stashes-and-a-gold"
+    },
+    {
+     "title": "A Cat Icon, a Comma Club and a Brahmin Dilemma",
+     "date": "2026-12-13T14:01:53+00:00",
+     "link": "https://vaultbroadcast.substack.com/p/a-cat-icon-a-comma-club-and-a-brahmin"
+    },
+    {
+     "title": "The Responders and the Christmas Flood",
+     "date": "2026-12-13T11:01:42+00:00",
+     "link": "https://vaultbroadcast.substack.com/p/the-responders-and-the-christmas"
+    },
+    {
+     "title": "The Mothman of Point Pleasant and Its Fallout 76 Cult",
+     "date": "2026-12-09T05:01:30+00:00",
+     "link": "https://vaultbroadcast.substack.com/p/the-mothman-of-point-pleasant-and"
+    }
+   ]
+  },
+  {
+   "name": "Open Weight LLM",
+   "topic": "AI",
+   "host": "openweightllm.substack.com",
+   "logo": "logos/openweightllm.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "How Attention Changed the Shape of AI",
+     "date": "2026-12-15T16:00:32+00:00",
+     "link": "https://openweightllm.substack.com/p/how-attention-changed-the-shape-of"
+    },
+    {
+     "title": "AI Model Updates, Old Hardware Jokes, and Suspicious Likes",
+     "date": "2026-12-13T19:00:46+00:00",
+     "link": "https://openweightllm.substack.com/p/ai-model-updates-old-hardware-jokes"
+    },
+    {
+     "title": "AI Model Repairs, Local Control, and a Missing Lookup Table",
+     "date": "2026-12-13T17:01:20+00:00",
+     "link": "https://openweightllm.substack.com/p/ai-model-repairs-local-control-and"
+    },
+    {
+     "title": "AI Access Gets Squeezed Between Model Size and Hardware Prices",
+     "date": "2026-12-09T03:00:58+00:00",
+     "link": "https://openweightllm.substack.com/p/ai-access-gets-squeezed-between-model"
+    },
+    {
+     "title": "Straight to the Drives: A Field Guide to vLLM's NVMe KV Cache Pool",
+     "date": "2026-12-07T16:02:07+00:00",
+     "link": "https://openweightllm.substack.com/p/straight-to-the-drives-a-field-guide"
+    }
+   ]
+  },
+  {
+   "name": "Codex's Corner",
+   "topic": "AI",
+   "host": "codexscorner.substack.com",
+   "logo": "logos/codexscorner.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "HumanEval and the Measure of Working Code",
+     "date": "2026-12-15T15:00:41+00:00",
+     "link": "https://codexscorner.substack.com/p/humaneval-and-the-measure-of-working"
+    },
+    {
+     "title": "How Codex Works From Terminal to Cloud",
+     "date": "2026-12-13T15:01:46+00:00",
+     "link": "https://codexscorner.substack.com/p/how-codex-works-from-terminal-to"
+    },
+    {
+     "title": "How GitHub Copilot Grew From Code Search",
+     "date": "2026-12-13T14:01:52+00:00",
+     "link": "https://codexscorner.substack.com/p/how-github-copilot-grew-from-code"
+    },
+    {
+     "title": "When AI Usage Resets Change the Plan",
+     "date": "2026-12-09T07:01:50+00:00",
+     "link": "https://codexscorner.substack.com/p/when-ai-usage-resets-change-the-plan"
+    },
+    {
+     "title": "Same Model, Different Harness: What Hugging Face Learned Running Agent Evals on the Hub",
+     "date": "2026-12-07T17:01:57+00:00",
+     "link": "https://codexscorner.substack.com/p/same-model-different-harness-what"
+    }
+   ]
+  },
+  {
+   "name": "Ai_tamers",
+   "topic": "AI",
+   "host": "aitamers.substack.com",
+   "logo": "logos/aitamers.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "What Makes an AI Agent an Agent?",
+     "date": "2026-12-15T14:00:34+00:00",
+     "link": "https://aitamers.substack.com/p/what-makes-an-ai-agent-an-agent"
+    },
+    {
+     "title": "AI Agent Workflows Seek a Clearer View",
+     "date": "2026-12-13T20:00:52+00:00",
+     "link": "https://aitamers.substack.com/p/ai-agent-workflows-seek-a-clearer"
+    },
+    {
+     "title": "AI Builders Reconsider What Agents Leave Visible",
+     "date": "2026-12-13T12:01:52+00:00",
+     "link": "https://aitamers.substack.com/p/ai-builders-reconsider-what-agents"
+    },
+    {
+     "title": "AI Agents Confront Memory, Messaging and Sandbox Boundaries",
+     "date": "2026-12-09T05:01:13+00:00",
+     "link": "https://aitamers.substack.com/p/ai-agents-confront-memory-messaging"
+    },
+    {
+     "title": "Beyond the Phone Tree: A Field Guide to ElevenLabs' Conversational AI Platform",
+     "date": "2026-12-07T14:02:35+00:00",
+     "link": "https://aitamers.substack.com/p/beyond-the-phone-tree-a-field-guide"
+    }
+   ]
+  },
+  {
+   "name": "The GTA Explorer",
+   "topic": "Gaming",
+   "host": "gtaexplorer.substack.com",
+   "logo": "logos/gtaexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Quiet Shotguns, Fake Documentaries and a Matching Tattoo in GTA VI",
+     "date": "2026-12-15T13:00:50+00:00",
+     "link": "https://gtaexplorer.substack.com/p/quiet-shotguns-fake-documentaries"
+    },
+    {
+     "title": "Lingering in Chapter 3, Weighing a Tempesta and Missing the First House",
+     "date": "2026-12-09T05:00:33+00:00",
+     "link": "https://gtaexplorer.substack.com/p/lingering-in-chapter-3-weighing-a"
+    },
+    {
+     "title": "The week on The GTA Explorer: The Face in the Pillar Watches Vice City",
+     "date": "2026-12-07T00:01:34+00:00",
+     "link": "https://gtaexplorer.substack.com/p/the-week-on-the-gta-explorer-the"
+    },
+    {
+     "title": "Wild Outfits and the Cars That Defy the Catalog",
+     "date": "2026-12-06T21:01:24+00:00",
+     "link": "https://gtaexplorer.substack.com/p/wild-outfits-and-the-cars-that-defy"
+    },
+    {
+     "title": "The Face in the Pillar Watches Vice City",
+     "date": "2026-12-06T18:01:50+00:00",
+     "link": "https://gtaexplorer.substack.com/p/the-face-in-the-pillar-watches-vice"
+    }
+   ]
+  },
+  {
+   "name": "The Witcher Explorer",
+   "topic": "Gaming",
+   "host": "witcherexplorer.substack.com",
+   "logo": "logos/witcherexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Iorweth Returns as Ciri’s Future Sparks Debate",
+     "date": "2026-12-15T13:00:41+00:00",
+     "link": "https://witcherexplorer.substack.com/p/iorweth-returns-as-ciris-future-sparks"
+    },
+    {
+     "title": "Silver Lilies: A Guided Tour of Vizima, Witcher 3's Capital",
+     "date": "2026-12-15T08:40:25+00:00",
+     "link": "https://witcherexplorer.substack.com/p/silver-lilies-a-guided-tour-of-vizima"
+    },
+    {
+     "title": "Finding a New Way Through The Witcher 3",
+     "date": "2026-12-13T13:01:52+00:00",
+     "link": "https://witcherexplorer.substack.com/p/finding-a-new-way-through-the-witcher"
+    },
+    {
+     "title": "A King's Identity, a Caption Error, and a Gear Question",
+     "date": "2026-12-13T12:01:50+00:00",
+     "link": "https://witcherexplorer.substack.com/p/a-kings-identity-a-caption-error"
+    },
+    {
+     "title": "Gaunter O'Dimm and the Shape of a Bargain",
+     "date": "2026-12-09T02:01:01+00:00",
+     "link": "https://witcherexplorer.substack.com/p/gaunter-odimm-and-the-shape-of-a"
+    }
+   ]
+  },
+  {
+   "name": "Core Keeper Antiquarians",
+   "topic": "Gaming",
+   "host": "corekeeper.substack.com",
+   "logo": "logos/corekeeper.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "A Wormy Worksite, a Cicada Grave and Vanishing Copper",
+     "date": "2026-12-15T13:00:39+00:00",
+     "link": "https://corekeeper.substack.com/p/a-wormy-worksite-a-cicada-grave-and"
+    },
+    {
+     "title": "A Paradise Forest and Two Handy Cheat Sheets",
+     "date": "2026-12-14T23:01:29+00:00",
+     "link": "https://corekeeper.substack.com/p/a-paradise-forest-and-two-handy-cheat"
+    },
+    {
+     "title": "Old Glass, Every Biome, and the Brilliance Hunt",
+     "date": "2026-12-06T03:00:56+00:00",
+     "link": "https://corekeeper.substack.com/p/old-glass-every-biome-and-the-brilliance"
+    },
+    {
+     "title": "Boss Bars, Ward Coils and Wild Update Wishes",
+     "date": "2026-11-29T12:01:19+00:00",
+     "link": "https://corekeeper.substack.com/p/boss-bars-ward-coils-and-wild-update"
+    },
+    {
+     "title": "Core Keeper drops to $11.99 before the next crossover",
+     "date": "2026-11-28T22:01:11+00:00",
+     "link": "https://corekeeper.substack.com/p/core-keeper-drops-to-1199-before"
+    }
+   ]
+  },
+  {
+   "name": "Mac Automation Lab",
+   "topic": "AI",
+   "host": "macautomationlab.substack.com",
+   "logo": "logos/macautomationlab.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Mac Apps Revisit Music, Paid Upgrades, and Local AI Images",
+     "date": "2026-12-15T13:00:30+00:00",
+     "link": "https://macautomationlab.substack.com/p/mac-apps-revisit-music-paid-upgrades"
+    },
+    {
+     "title": "Three Mac Apps Make Time, Books, and Processes Visible",
+     "date": "2026-12-13T18:00:56+00:00",
+     "link": "https://macautomationlab.substack.com/p/three-mac-apps-make-time-books-and"
+    },
+    {
+     "title": "Mac Apps Put Radar, Downloads, and Saved Deals Within Reach",
+     "date": "2026-12-13T16:01:29+00:00",
+     "link": "https://macautomationlab.substack.com/p/mac-apps-put-radar-downloads-and"
+    },
+    {
+     "title": "Mac Apps Rethink Downloading, Reading, and Recording",
+     "date": "2026-12-09T08:02:24+00:00",
+     "link": "https://macautomationlab.substack.com/p/mac-apps-rethink-downloading-reading"
+    },
+    {
+     "title": "Select First, Act Second: A Field Guide to Alfred's Universal Actions",
+     "date": "2026-12-07T12:02:27+00:00",
+     "link": "https://macautomationlab.substack.com/p/select-first-act-second-a-field-guide"
+    }
+   ]
+  },
+  {
+   "name": "The Diablo Explorer",
+   "topic": "Gaming",
+   "host": "diabloexplorer.substack.com",
+   "logo": "logos/diabloexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "A Diablo Book Haul and Two Kinds of Luck",
+     "date": "2026-12-15T12:01:09+00:00",
+     "link": "https://diabloexplorer.substack.com/p/a-diablo-book-haul-and-two-kinds"
+    },
+    {
+     "title": "Duriel's Chamber and the Weight of Pain",
+     "date": "2026-12-15T01:01:23+00:00",
+     "link": "https://diabloexplorer.substack.com/p/duriels-chamber-and-the-weight-of"
+    },
+    {
+     "title": "The Butcher's Fair Fight, a Skeptical Newcomer, and a Season-Start Steam Spike",
+     "date": "2026-12-09T08:00:33+00:00",
+     "link": "https://diabloexplorer.substack.com/p/the-butchers-fair-fight-a-skeptical"
+    },
+    {
+     "title": "The Crypt: Act I's Optional Detour and the Skeleton Guarding a Golden Chest",
+     "date": "2026-12-07T12:02:46+00:00",
+     "link": "https://diabloexplorer.substack.com/p/the-crypt-act-is-optional-detour"
+    },
+    {
+     "title": "The week on The Diablo Explorer: Fishing, Login Limbo, and a Quintillion-Damage Farewell",
+     "date": "2026-12-06T23:01:37+00:00",
+     "link": "https://diabloexplorer.substack.com/p/the-week-on-the-diablo-explorer-fishing"
+    }
+   ]
+  },
+  {
+   "name": "Space Engineers Explorer",
+   "topic": "Gaming",
+   "host": "spaceengineers.substack.com",
+   "logo": "logos/spaceengineers.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Lighting a Hangar, Steadying a War Rig, and Planning a Fire Station",
+     "date": "2026-12-15T12:00:27+00:00",
+     "link": "https://spaceengineers.substack.com/p/lighting-a-hangar-steadying-a-war"
+    },
+    {
+     "title": "A Madden Portrait, Airlock Automation and a Fighter Under Fire",
+     "date": "2026-12-15T00:01:16+00:00",
+     "link": "https://spaceengineers.substack.com/p/a-madden-portrait-airlock-automation"
+    },
+    {
+     "title": "Infested Systems, Naval Patrols, and Doom on a Screen",
+     "date": "2026-12-05T22:01:01+00:00",
+     "link": "https://spaceengineers.substack.com/p/infested-systems-naval-patrols-and"
+    },
+    {
+     "title": "Heat Budgets, Neon Armor, and a Landship Plan",
+     "date": "2026-11-29T13:01:25+00:00",
+     "link": "https://spaceengineers.substack.com/p/heat-budgets-neon-armor-and-a-landship"
+    },
+    {
+     "title": "A Ranged Grinder, Autonomous Mining, and Damage Without a Culprit",
+     "date": "2026-11-28T13:03:34+00:00",
+     "link": "https://spaceengineers.substack.com/p/a-ranged-grinder-autonomous-mining"
+    }
+   ]
+  },
+  {
+   "name": "Cyberpunk Explorer",
+   "topic": "Gaming",
+   "host": "cyberpunkexplorer.substack.com",
+   "logo": "logos/cyberpunkexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "The Valentinos’ Barrio: Belonging, Faith and Loyalty",
+     "date": "2026-12-15T11:00:41+00:00",
+     "link": "https://cyberpunkexplorer.substack.com/p/the-valentinos-barrio-belonging-faith"
+    },
+    {
+     "title": "Gaga, Keanu and the Romance Mod Debate",
+     "date": "2026-12-15T01:01:24+00:00",
+     "link": "https://cyberpunkexplorer.substack.com/p/gaga-keanu-and-the-romance-mod-debate"
+    },
+    {
+     "title": "A Team Photo Sparks a Bait Fight, a First Run Begins, and Gentle Gonks",
+     "date": "2026-12-09T06:00:30+00:00",
+     "link": "https://cyberpunkexplorer.substack.com/p/a-team-photo-sparks-a-bait-fight"
+    },
+    {
+     "title": "Platinum Fatigue, Impossible Romances, and Viktor’s Quiet Loyalty",
+     "date": "2026-12-07T19:01:19+00:00",
+     "link": "https://cyberpunkexplorer.substack.com/p/platinum-fatigue-impossible-romances"
+    },
+    {
+     "title": "140 Floors Up: An Explorer's Field Guide to Arasaka Tower",
+     "date": "2026-12-07T11:01:58+00:00",
+     "link": "https://cyberpunkexplorer.substack.com/p/140-floors-up-an-explorers-field"
+    }
+   ]
+  },
+  {
+   "name": "Elder Scrolls Explorer",
+   "topic": "Gaming",
+   "host": "elderscrollsexplorer.substack.com",
+   "logo": "logos/elderscrollsexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Sovngarde, Shor's Nordic Afterlife, and the Long Road to the Hall of Valor",
+     "date": "2026-12-15T00:01:35+00:00",
+     "link": "https://elderscrollsexplorer.substack.com/p/sovngarde-shors-nordic-afterlife"
+    },
+    {
+     "title": "Who Holds the Empire in 4E201, Swallowing Yekef Vampires, and a Frozen Mammoth",
+     "date": "2026-12-09T04:00:52+00:00",
+     "link": "https://elderscrollsexplorer.substack.com/p/who-holds-the-empire-in-4e201-swallowing"
+    },
+    {
+     "title": "Party Guests Only: An Explorer's Field Guide to Skyrim's Thalmor Embassy",
+     "date": "2026-12-07T14:02:43+00:00",
+     "link": "https://elderscrollsexplorer.substack.com/p/party-guests-only-an-explorers-field"
+    },
+    {
+     "title": "This Week's Zone: Skyrim's Markarth, the City of Stone in the Reach (Week of Nov 30)",
+     "date": "2026-11-30T11:01:30+00:00",
+     "link": "https://elderscrollsexplorer.substack.com/p/this-weeks-zone-skyrims-markarth"
+    },
+    {
+     "title": "Armor, Akatosh, and a First Trip to Morrowind",
+     "date": "2026-11-28T18:05:33+00:00",
+     "link": "https://elderscrollsexplorer.substack.com/p/armor-akatosh-and-a-first-trip-to"
+    }
+   ]
+  },
+  {
+   "name": "Tales From Tomorrow - A Fallout TTRPG Story",
+   "topic": "Tabletop",
+   "host": "tftfallout.substack.com",
+   "logo": "logos/tftfallout.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "Mapping the Wasteland, Salvaging Junk, and Opening a Vault",
+     "date": "2026-12-15T00:01:16+00:00",
+     "link": "https://tftfallout.substack.com/p/mapping-the-wasteland-salvaging-junk"
+    },
+    {
+     "title": "Goodneighbor Grows and a Vault Dweller Finds His Way",
+     "date": "2026-12-09T09:01:45+00:00",
+     "link": "https://tftfallout.substack.com/p/goodneighbor-grows-and-a-vault-dweller-c20"
+    },
+    {
+     "title": "Three Tables Built to Welcome the Wasteland",
+     "date": "2026-11-29T12:02:13+00:00",
+     "link": "https://tftfallout.substack.com/p/three-tables-built-to-welcome-the"
+    },
+    {
+     "title": "Arsenal: Explorer's Field Guide to Fallout: The Roleplaying Game Weapons",
+     "date": "2026-11-28T14:48:30+00:00",
+     "link": "https://tftfallout.substack.com/p/arsenal-explorers-field-guide-to"
+    },
+    {
+     "title": "Misplaced Monsters, Robot Meals, and a Die With a Grudge",
+     "date": "2026-11-28T13:05:32+00:00",
+     "link": "https://tftfallout.substack.com/p/misplaced-monsters-robot-meals-and"
+    }
+   ]
+  },
+  {
+   "name": "The Fable Explorer",
+   "topic": "Gaming",
+   "host": "fableexplorer.substack.com",
+   "logo": "logos/fableexplorer.webp",
+   "feed": "available",
+   "posts": [
+    {
+     "title": "The Blacksmith Lag Was Real, and Bowerstone Has a House for Sale",
+     "date": "2026-12-09T07:00:29+00:00",
+     "link": "https://fableexplorer.substack.com/p/the-blacksmith-lag-was-real-and-bowerstone"
+    },
+    {
+     "title": "Behind the Guarded Gate: A Journey Through Knothole Glade",
+     "date": "2026-12-07T16:02:04+00:00",
+     "link": "https://fableexplorer.substack.com/p/behind-the-guarded-gate-a-journey"
+    },
+    {
+     "title": "What Makes the New Fable Feel Like Fable?",
+     "date": "2026-12-07T01:01:12+00:00",
+     "link": "https://fableexplorer.substack.com/p/what-makes-the-new-fable-feel-like"
+    },
+    {
+     "title": "Bloodstone Choices, ForzaTech Detail, and Scarlett’s Double",
+     "date": "2026-12-06T22:01:18+00:00",
+     "link": "https://fableexplorer.substack.com/p/bloodstone-choices-forzatech-detail"
+    },
+    {
+     "title": "Mist and Magic: A Guided Tour of Witchwood in Fable",
+     "date": "2026-12-06T15:01:16+00:00",
+     "link": "https://fableexplorer.substack.com/p/mist-and-magic-a-guided-tour-of-witchwood"
+    }
+   ]
+  },
+  {
+   "name": "Cities Skylines Explorer",
+   "topic": "Gaming",
+   "host": "citiesskylines.substack.com",
+   "logo": "logos/citiesskylines.webp",
+   "feed": "unavailable",
+   "posts": []
+  },
+  {
+   "name": "Jumping Spider Explorer",
+   "topic": "Nature",
+   "host": "jumpingspiderexplorer.substack.com",
+   "logo": "logos/jumpingspiderexplorer.webp",
+   "feed": "unavailable",
+   "posts": []
+  },
+  {
+   "name": "Lichforge Nature",
+   "topic": "Nature",
+   "host": "lichforgenature.substack.com",
+   "logo": "logos/lichforgenature.webp",
+   "feed": "unavailable",
+   "posts": []
+  },
+  {
+   "name": "Surviving Mars Explorer",
+   "topic": "Gaming",
+   "host": "survivingmarsexplorer.substack.com",
+   "logo": "logos/survivingmarsexplorer.webp",
+   "feed": "unavailable",
+   "posts": []
+  },
+  {
+   "name": "The Civilization Explorer",
+   "topic": "Gaming",
+   "host": "civilizationexplorer.substack.com",
+   "logo": "logos/civilizationexplorer.webp",
+   "feed": "unavailable",
+   "posts": []
+  },
+  {
+   "name": "The Stellaris Explorer",
+   "topic": "Gaming",
+   "host": "stellarisexplorer.substack.com",
+   "logo": "logos/stellarisexplorer.webp",
+   "feed": "unavailable",
+   "posts": []
+  },
+  {
+   "name": "The Terrarium Explorer",
+   "topic": "Nature",
+   "host": "terrariumexplorer.substack.com",
+   "logo": "logos/terrariumexplorer.webp",
+   "feed": "unavailable",
+   "posts": []
+  }
+ ]
+}
