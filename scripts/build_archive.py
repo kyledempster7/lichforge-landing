@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """Build /archive/: titles, dates and links from the publications' public RSS feeds.
 
-  build_archive.py import SNAPSHOT.json   the hourly feed snapshot -> archive/archive.json and archive/logos (needs Pillow)
-  build_archive.py render                 archive/archive.json -> archive/index.html and archive/feed.xml
+  build_archive.py import SNAPSHOT.json   the hourly feed snapshot -> archive.json, index.html and feed.xml in archive/
+  build_archive.py render                 archive/archive.json -> the same files
 
 The snapshot also holds post text, brand codes and the list of excluded brands. None of it is copied. Only a title, a
-date and a link to the original post are published, for exactly the publications in archive_roster.json. Both commands
-pass everything through check() and build every file in memory first, so anything unexpected stops the build
-(ValueError) with the published files as they were.
+date and a link to the original post are published, for exactly the publications in archive_roster.json. The roster also
+pins the SHA-256 of each host's approved logo in archive/logos; neither command writes a logo. Both commands pass
+everything through check() and check_logos() and build every file in memory first, so anything unexpected stops the
+build (ValueError) with the published files as they were.
 """
 import datetime as dt
+import hashlib
 import json
-import io
 import os
 import re
 import sys
@@ -29,7 +30,6 @@ ARCHIVE = HERE.parent / "archive"
 ROSTER = {row["host"]: row for row in json.loads((HERE / "archive_roster.json").read_text(encoding="utf-8"))}
 ET = ZoneInfo("America/New_York")
 TOPICS = {"gaming": "Gaming", "ai": "AI", "nature": "Nature", "news": "News", "tabletop": "Tabletop"}
-LOGO_PX = 128
 
 
 def local(stamp):
@@ -71,6 +71,7 @@ def check(data, roster=None):
     roster = ROSTER if roster is None else roster
     need(set(data) == {"checked_at", "publications"}, "unexpected fields")
     need(data["checked_at"] == canonical(data["checked_at"]), "checked_at is not in the published form")
+    need(dt.datetime.fromisoformat(data["checked_at"]) <= dt.datetime.now(dt.timezone.utc), "checked in the future")
     hosts = [p["host"] for p in data["publications"]]
     need(len(hosts) == len(set(hosts)) and set(hosts) == set(roster), "the publications are not exactly the roster")
     links = set()
@@ -96,10 +97,19 @@ def check(data, roster=None):
     return data
 
 
+def check_logos(folder):
+    """Raise unless folder holds each roster host's own approved logo and nothing else."""
+    want = {f"{host.split('.')[0]}.webp": row["logo_sha256"] for host, row in ROSTER.items()}
+    need({p.name for p in folder.glob("*")} == set(want), "archive/logos is not exactly the roster's logos")
+    for name, sha in want.items():
+        path = folder / name
+        need(path.is_file() and not path.is_symlink(), f"{name}: not a file")
+        need(hashlib.sha256(path.read_bytes()).hexdigest() == sha, f"{name}: not the approved logo for its host")
+
+
 def import_feeds(snapshot, roster=None):
     """The publishable part of a feed snapshot."""
     checked = dt.datetime.fromtimestamp(snapshot["fetched_at"], dt.timezone.utc)
-    need(checked <= dt.datetime.now(dt.timezone.utc), "the snapshot is from the future")
     barred = set(snapshot["excluded"]) | {brand["code"] for brand in snapshot["parked"]}
     rows = []
     for brand in snapshot["brands"]:
@@ -206,24 +216,6 @@ def feed(data):
 """
 
 
-def logo_files(snapshot, folder):
-    """Each roster publication's own logo, scaled down: {file name: bytes}."""
-    from PIL import Image, ImageOps  # only an import needs Pillow
-    folder, out = folder.resolve(), {}
-    for brand in snapshot["brands"]:
-        name = brand["logo"]
-        need(re.fullmatch(rf"logos/{re.escape(brand['code'])}\.(jpg|png|gif|webp)", name or ""), "not the brand's own logo")
-        source = folder / name
-        need(source.is_file() and source.resolve() == source, "a logo is missing or is a link")
-        with Image.open(source) as image:
-            image.seek(0)  # an animated logo keeps its first frame
-            small = ImageOps.contain(image.convert("RGBA"), (LOGO_PX, LOGO_PX), Image.Resampling.LANCZOS)
-        raw = io.BytesIO()
-        small.save(raw, "WEBP", quality=84, method=6)
-        out[f"logos/{brand['subdomain']}.webp"] = raw.getvalue()
-    return out
-
-
 def outputs(data):
     """Every text file the archive publishes, checked: {file name: bytes}."""
     check(data)
@@ -235,7 +227,6 @@ def outputs(data):
 
 def publish(files, folder):
     """Write files only once all of them exist in memory; each replaces the old one whole."""
-    (folder / "logos").mkdir(parents=True, exist_ok=True)
     for name, raw in files.items():
         new = folder / (name + ".new")
         new.write_bytes(raw)
@@ -244,19 +235,14 @@ def publish(files, folder):
 
 def main(argv, folder=ARCHIVE):
     if len(argv) == 2 and argv[0] == "import":
-        source = Path(argv[1])
-        snapshot = json.loads(source.read_text(encoding="utf-8"))
-        data = import_feeds(snapshot)
-        files = {**logo_files(snapshot, source.resolve().parent.parent), **outputs(data)}  # logos sit beside data/
+        data = import_feeds(json.loads(Path(argv[1]).read_text(encoding="utf-8")))
     elif argv == ["render"]:
         data = json.loads((folder / "archive.json").read_text(encoding="utf-8"))
-        files = outputs(data)
     else:
         print(__doc__)
         return 2
-    here = {f"logos/{p.name}" for p in (folder / "logos").glob("*")}
-    need(here <= {row["logo"] for row in data["publications"]}, "archive/logos holds a file no publication owns")
-    publish(files, folder)
+    check_logos(folder / "logos")
+    publish(outputs(data), folder)
     print(f'{sum(len(p["posts"]) for p in data["publications"])} posts; {coverage(data)}')
     return 0
 
