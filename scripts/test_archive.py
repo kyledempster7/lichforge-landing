@@ -3,12 +3,14 @@
 
 Kyle 2026-12-22 16:25 ET, Ruling B: ship "strictly verified factual telemetry" and the Substack RSS feeds, and "Omit any
 quote/testimonial block completely". So no post text is published here, and no count that the data does not show.
-Run: python3 -B -m unittest discover -s scripts -p 'test_archive.py'   (the logo test needs Pillow)
+Run: python3 -B -m unittest discover -s scripts -p 'test_archive.py'
 """
 import copy
 import datetime as dt
+import hashlib
 import json
 import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -243,7 +245,28 @@ class Importer(Built):
 
 
 class Render(Built):
-    """archive.json passes the same check again before anything is written from it."""
+    """archive.json and the logos pass the same checks again before anything is written."""
+
+    def folder(self, data=None):
+        """A copy of the archive's data and logos beside an old page."""
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        folder = Path(tmp.name)
+        shutil.copytree(ARCHIVE / "logos", folder / "logos")
+        (folder / "archive.json").write_text(json.dumps(data or self.data), encoding="utf-8")
+        (folder / "index.html").write_text("the old page", encoding="utf-8")
+        return folder
+
+    def refused(self, folder, argv=("render",)):
+        with self.assertRaises(ValueError):
+            build_archive.main(list(argv), folder)
+        self.assertEqual(sorted(p.name for p in folder.iterdir()), ["archive.json", "index.html", "logos"])
+        self.assertEqual((folder / "index.html").read_text(encoding="utf-8"), "the old page")
+
+    def test_an_unedited_copy_renders_the_committed_page(self):
+        folder = self.folder()
+        self.assertEqual(build_archive.main(["render"], folder), 0)
+        self.assertEqual((folder / "index.html").read_bytes(), (ARCHIVE / "index.html").read_bytes())
 
     def test_the_committed_data_is_exactly_the_roster(self):
         self.assertIs(build_archive.check(self.data), self.data)
@@ -268,37 +291,60 @@ class Render(Built):
             "an unknown feed state": edit(first + ("feed",), "live"),
             "an added field": edit(first + ("body",), "words"),
             "a changed check time": edit(("checked_at",), "today"),
+            "a check time in the future": edit(("checked_at",), "2099-01-01T00:00:00+00:00"),
             "a publication dropped": edit(("publications",), self.data["publications"][1:]),
         }.items():
-            with self.subTest(why=why), tempfile.TemporaryDirectory() as tmp:
-                folder = Path(tmp)
-                (folder / "archive.json").write_text(json.dumps(data), encoding="utf-8")
-                (folder / "index.html").write_text("the old page", encoding="utf-8")
-                with self.assertRaises(ValueError):
-                    build_archive.main(["render"], folder)
-                self.assertEqual(sorted(p.name for p in folder.iterdir()), ["archive.json", "index.html"])
-                self.assertEqual((folder / "index.html").read_text(encoding="utf-8"), "the old page")
+            with self.subTest(why=why):
+                self.refused(self.folder(data))
 
-    def test_a_logo_no_publication_owns_stops_the_build(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp)
-            (folder / "logos").mkdir()
-            (folder / "logos" / "stale.webp").write_bytes(b"x")
-            (folder / "archive.json").write_bytes((ARCHIVE / "archive.json").read_bytes())
-            with self.assertRaises(ValueError):
-                build_archive.main(["render"], folder)
-            self.assertFalse((folder / "index.html").exists())
+    def test_each_committed_logo_is_the_one_approved_for_its_host(self):
+        for host, row in build_archive.ROSTER.items():
+            with self.subTest(host=host):
+                raw = (ARCHIVE / "logos" / f"{host.split('.')[0]}.webp").read_bytes()
+                self.assertEqual(hashlib.sha256(raw).hexdigest(), row.get("logo_sha256"))
+        self.assertEqual(len({row["logo_sha256"] for row in build_archive.ROSTER.values()}), len(build_archive.ROSTER))
 
-    def test_a_logo_outside_its_folder_or_of_another_brand_is_refused(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp).resolve()
-            (folder / "logos").mkdir()
-            (folder / "outside.png").write_bytes((site.ROOT / "assets" / "favicon.png").read_bytes())
-            (folder / "logos" / "ZVX.png").symlink_to(folder / "outside.png")
-            for logo in ("logos/../outside.png", str(folder / "outside.png"), "logos/YVX.png", "logos/ZVX.png", None):
-                with self.subTest(logo=logo):
-                    with self.assertRaises(ValueError):
-                        build_archive.logo_files(snapshot(brand={"logo": logo}), folder)
+    def test_a_wrong_logo_folder_stops_both_commands(self):
+        def swap(logos):
+            one, two = sorted(logos.iterdir())[:2]
+            first, second = one.read_bytes(), two.read_bytes()
+            one.write_bytes(second)
+            two.write_bytes(first)
+
+        def link(logos):
+            one = sorted(logos.iterdir())[0]
+            one.unlink()
+            one.symlink_to(ARCHIVE / "logos" / one.name)
+
+        codes = {p["host"]: f"C{n}" for n, p in enumerate(self.data["publications"])}
+        source = {"fetched_at": int(dt.datetime.fromisoformat(self.data["checked_at"]).timestamp()),
+                  "excluded": [], "parked": [], "brands": [
+                      {"code": codes[p["host"]], "name": p["name"], "group": p["topic"].lower(), "posts": p["posts"],
+                       "subdomain": p["host"].split(".")[0], "logo": None} for p in self.data["publications"]],
+                  "errors": {codes[p["host"]]: "HTTP 404" for p in self.data["publications"] if p["feed"] == "unavailable"}}
+        outside = tempfile.TemporaryDirectory()
+        self.addCleanup(outside.cleanup)
+        snap = Path(outside.name) / "feeds.json"
+        snap.write_text(json.dumps(source), encoding="utf-8")
+        commands = (["render"], ["import", str(snap)])
+        for argv in commands:  # with the right logos both work, so the refusals below are about the logos
+            with self.subTest(argv=argv[0]):
+                folder = self.folder()
+                self.assertEqual(build_archive.main(argv, folder), 0)
+                self.assertEqual((folder / "index.html").read_bytes(), (ARCHIVE / "index.html").read_bytes())
+        for why, spoil in {
+            "two logos swapped": swap,
+            "a logo missing": lambda logos: sorted(logos.iterdir())[0].unlink(),
+            "no logos at all": lambda logos: [p.unlink() for p in logos.iterdir()],
+            "an unusable logo": lambda logos: sorted(logos.iterdir())[0].write_bytes(b""),
+            "a logo that is a link": link,
+            "a logo no publication owns": lambda logos: (logos / "stale.webp").write_bytes(b"x"),
+        }.items():
+            for argv in commands:
+                with self.subTest(why=why, argv=argv[0]):
+                    folder = self.folder()
+                    spoil(folder / "logos")
+                    self.refused(folder, argv)
 
 
 if __name__ == "__main__":
