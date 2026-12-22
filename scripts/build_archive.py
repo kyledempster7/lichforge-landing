@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Build /archive/: titles, dates and links from the publications' public RSS feeds.
 
-  build_archive.py import SNAPSHOT.json   the hourly feed snapshot -> archive.json, index.html and feed.xml in archive/
-  build_archive.py render                 archive/archive.json -> the same files
+  build_archive.py import SNAPSHOT.json BRANDS.json   feed snapshot -> archive.json, index.html and feed.xml in archive/
+  build_archive.py render                             archive/archive.json -> the same files
+
+BRANDS.json is the private brand registry the feed reader uses. It says which code belongs to which address, so a feed
+error in the snapshot, which is filed under a code, lands on the right publication.
 
 The snapshot also holds post text, brand codes and the list of excluded brands. None of it is copied. Only a title, a
 date and a link to the original post are published, for exactly the publications in archive_roster.json. The roster also
@@ -107,12 +110,14 @@ def check_logos(folder):
         need(hashlib.sha256(path.read_bytes()).hexdigest() == sha, f"{name}: not the approved logo for its host")
 
 
-def import_feeds(snapshot, roster=None):
-    """The publishable part of a feed snapshot."""
+def import_feeds(snapshot, codes, roster=None):
+    """The publishable part of a feed snapshot. codes is the registry's own {code: subdomain}."""
     checked = dt.datetime.fromtimestamp(snapshot["fetched_at"], dt.timezone.utc)
     barred = set(snapshot["excluded"]) | {brand["code"] for brand in snapshot["parked"]}
+    need(set(snapshot["errors"]) <= {brand["code"] for brand in snapshot["brands"]}, "a feed error for no listed brand")
     rows = []
     for brand in snapshot["brands"]:
+        need(codes.get(brand["code"]) == brand["subdomain"], "a brand code that is not this address's own")
         need(brand["code"] not in barred, "the snapshot lists an excluded or parked brand")
         need(brand["group"] in TOPICS, "unknown topic")
         posts = [{"title": " ".join(post["title"].split()), "date": canonical(post["date"]), "link": post["link"]}
@@ -234,8 +239,11 @@ def publish(files, folder):
 
 
 def main(argv, folder=ARCHIVE):
-    if len(argv) == 2 and argv[0] == "import":
-        data = import_feeds(json.loads(Path(argv[1]).read_text(encoding="utf-8")))
+    if len(argv) == 3 and argv[0] == "import":
+        snapshot, registry = (json.loads(Path(name).read_text(encoding="utf-8")) for name in argv[1:])
+        codes = {brand["code"]: brand["subdomain"] for brand in registry["brands"]}
+        need(len(codes) == len(registry["brands"]) == len(set(codes.values())), "the registry repeats a code or address")
+        data = import_feeds(snapshot, codes)
     elif argv == ["render"]:
         data = json.loads((folder / "archive.json").read_text(encoding="utf-8"))
     else:
