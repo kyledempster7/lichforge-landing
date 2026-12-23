@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/network.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 22 Dec 2026 17:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Delano Grape Strike: How Filipino and Mexican Farmworkers Won a Contract</title>
+    <link>https://lichforge.studio/pubs/proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract</link>
+    <guid isPermaLink="false">lichforge-pubs:proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A strike started by Filipino grape pickers in 1965 drew in Mexican workers, lasted five years and ended in a contract with major growers.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract/0162b2f0a89e/episode.mp3" length="6550835" type="audio/mpeg"/>
+    <itunes:author>Proletarian Report</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>409</itunes:duration>
+  </item>
   <item>
     <title>The Triangle Shirtwaist Fire: 146 Lives and the Laws That Followed</title>
     <link>https://lichforge.studio/pubs/proletarianreport/the-triangle-shirtwaist-fire-146-lives-and-the-laws-that-followed</link>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>315</itunes:duration>
-  </item>
-  <item>
-    <title>Nuclear Gandhi and the Bug That Never Was</title>
-    <link>https://lichforge.studio/pubs/civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was</link>
-    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was</guid>
-    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
-    <description>The overflow legend, the designer’s rebuttal, and the story’s surprising origins.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was/1dd14f9d601d/episode.mp3" length="7253724" type="audio/mpeg"/>
-    <itunes:author>The Civilization Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>302</itunes:duration>
   </item>
 </channel>
 </rss>
