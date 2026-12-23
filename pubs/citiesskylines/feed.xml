@@ -12,7 +12,43 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/citiesskylines.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 08 Dec 2026 23:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>How Trams Came to Cities: Skylines, and What They Cost to Run</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/how-trams-came-to-cities-skylines-and-what-they-cost-to-run</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/how-trams-came-to-cities-skylines-and-what-they-cost-to-run</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Snowfall&#39;s fan-requested trams, how tracks and depots work, and the trade between 90 seats and higher upkeep.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/how-trams-came-to-cities-skylines-and-what-they-cost-to-run/80c792a8a38f/episode.mp3" length="7253097" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>302</itunes:duration>
+  </item>
+  <item>
+    <title>How Snowfall Taught Cities: Skylines to Heat, Plow and Power a Winter City</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Permanent snow inspired by Finland, a power grid strained by cold homes, and the choice between oil boilers and geothermal heat.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city/90a4270185ee/episode.mp3" length="7491333" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>312</itunes:duration>
+  </item>
+  <item>
+    <title>A Memorial Highway Exit, a Bleak UK High Street and a Night-Shift Island City</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A road renamed for a friend&#39;s late father, UK shop signs that hit close to home, and a city built during 12 hour night shifts.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city/683f68d36443/episode.mp3" length="8255571" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>343</itunes:duration>
+  </item>
   <item>
     <title>A Santa Monica-Style Pier, a Riverside Rail Corridor and a City Out of Nodes</title>
     <link>https://lichforge.studio/pubs/citiesskylines/a-santa-monica-style-pier-a-riverside-rail-corridor-and-a-city-out-of-nodes</link>
@@ -48,6 +84,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>375</itunes:duration>
+  </item>
+  <item>
+    <title>A Trapezoid, a Giant Shadow and a Chicago-ish Shore</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/a-trapezoid-a-giant-shadow-and-a-chicago-ish-shore</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/a-trapezoid-a-giant-shadow-and-a-chicago-ish-shore</guid>
+    <pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+    <description>A European-inspired city seeks its missing corner, a shadow reveals its source, and a waterfront finds its Great Lakes character.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/a-trapezoid-a-giant-shadow-and-a-chicago-ish-shore/8e9335a57327/episode.mp3" length="8676248" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>361</itunes:duration>
   </item>
 </channel>
 </rss>

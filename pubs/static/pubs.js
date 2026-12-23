@@ -84,7 +84,7 @@
     let choice = keep(`pubs-vote:${post}`), liked = keep(`pubs-like:${post}`) === "1";
     const draw = (d) => {
       $("b", like).textContent = d.likes; like.setAttribute("aria-pressed", String(liked));
-      if (!d.votes || !options.length) return;
+      if (!d.votes || !options.length || d.poll !== engage.dataset.poll) return;
       const sum = d.votes.reduce((a, b) => a + b, 0);
       $(".total", engage).textContent = `${sum} ${sum === 1 ? "vote" : "votes"}`;
       if (choice === null) return;
@@ -100,7 +100,7 @@
       } catch (e) { fault.textContent = "That did not go through. Try again in a minute."; }
       return null;
     };
-    options.forEach((o) => o.addEventListener("click", async () => { const d = await send("poll/vote", { option: Number(o.dataset.option) }); if (d) { choice = String(d.choice); keep(`pubs-vote:${post}`, choice); draw(d); } }));
+    options.forEach((o) => o.addEventListener("click", async () => { const d = await send("poll/vote", { option: Number(o.dataset.option), poll: engage.dataset.poll }); if (d) { choice = String(d.choice); keep(`pubs-vote:${post}`, choice); draw(d); } }));
     like.addEventListener("click", async () => { const d = await send("react", { on: !liked }); if (d) { liked = d.liked; keep(`pubs-like:${post}`, liked ? "1" : "0"); draw(d); } });
     fetch(`${api}/api/pubs/engagement?` + new URLSearchParams({ post })).then((r) => r.ok ? r.json() : null).then((d) => d && draw(d)).catch(() => {});
   }
