@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Open Weight LLM</title>
+  <link>https://lichforge.studio/pubs/openweightllm/</link>
+  <atom:link href="https://lichforge.studio/pubs/openweightllm/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Open Weight LLM.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/openweightllm.jpg"/>
+  <itunes:category text="Technology"></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 18:00:00 +0000</lastBuildDate>
+  <item>
+    <title>How Attention Changed the Shape of AI</title>
+    <link>https://lichforge.studio/pubs/openweightllm/how-attention-changed-the-shape-of-ai</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/how-attention-changed-the-shape-of-ai</guid>
+    <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Sequential models, the Transformer’s attention bet, and the cost of longer sequences.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/how-attention-changed-the-shape-of-ai/cc8d7a4d65e6/episode.mp3" length="8192250" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>341</itunes:duration>
+  </item>
+  <item>
+    <title>AI Model Repairs, Local Control, and a Missing Lookup Table</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</guid>
+    <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/0f75b4305274/episode.mp3" length="8357136" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>348</itunes:duration>
+  </item>
+  <item>
+    <title>AI Model Updates, Old Hardware Jokes, and Suspicious Likes</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</guid>
+    <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Qwen Unbound gets a targeted update, an old graphics card inspires jokes, and Hugging Face likes face scrutiny.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/3ca869d3cba0/episode.mp3" length="8049936" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>335</itunes:duration>
+  </item>
+  <item>
+    <title>AI Access Gets Squeezed Between Model Size and Hardware Prices</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</guid>
+    <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
+    <description>Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/episode.mp3" length="8650542" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>360</itunes:duration>
+  </item>
+  <item>
+    <title>Qwen4’s AI Coding Leap Meets Bench Noise and Bigger Weights</title>
+    <link>https://lichforge.studio/pubs/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights</guid>
+    <pubDate>Sun, 06 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A leaderboard jump, a nine-bug coding trial, and the extra storage behind Qwen4-35B-A3B.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/episode.mp3" length="8938934" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>372</itunes:duration>
+  </item>
+  <item>
+    <title>AI Tools Meet the Limits of Context and Memory</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-tools-meet-the-limits-of-context-and-memory</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-tools-meet-the-limits-of-context-and-memory</guid>
+    <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
+    <description>BEN3 cuts out backgrounds, Inkling changes with context, and BasinKV moves long memory off the GPU.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-tools-meet-the-limits-of-context-and-memory/e8c7663e6df1/episode.mp3" length="8512616" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>354</itunes:duration>
+  </item>
+  <item>
+    <title>Inkling Runs Fast, Models Queue Up, and Quants Shrink</title>
+    <link>https://lichforge.studio/pubs/openweightllm/inkling-runs-fast-models-queue-up-and-quants-shrink</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/inkling-runs-fast-models-queue-up-and-quants-shrink</guid>
+    <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+    <description>A dual-3090 speedup, a busy model watchlist, and four smaller Inkling builds.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/inkling-runs-fast-models-queue-up-and-quants-shrink/776617a542ea/episode.mp3" length="9052411" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>377</itunes:duration>
+  </item>
+  <item>
+    <title>AI Rankings, Memory, and the Meme Machine</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-rankings-memory-and-the-meme-machine</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-rankings-memory-and-the-meme-machine</guid>
+    <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
+    <description>A disputed coding benchmark, shrinking million-token memory, and Inkling’s meme-fueled moment.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-rankings-memory-and-the-meme-machine/e74d6d6e8d7a/episode.mp3" length="8526410" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>355</itunes:duration>
+  </item>
+  <item>
+    <title>GLM-5.4 Bets on Code as Baidu Opens ERNIE 5.5 Flash</title>
+    <link>https://lichforge.studio/pubs/openweightllm/glm-5-4-bets-on-code-as-baidu-opens-ernie-5-5-flash</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/glm-5-4-bets-on-code-as-baidu-opens-ernie-5-5-flash</guid>
+    <pubDate>Thu, 26 Nov 2026 14:00:00 +0000</pubDate>
+    <description>A coding-first GLM that readers say cannot write, a 280B ERNIE preview under Apache 2.0, and a chart of how US and Chinese open models borrow from each other</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/glm-5-4-bets-on-code-as-baidu-opens-ernie-5-5-flash/4dff92aa48a1/episode.mp3" length="8295696" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>345</itunes:duration>
+  </item>
+</channel>
+</rss>

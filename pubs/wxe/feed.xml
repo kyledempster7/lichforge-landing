@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Witcher Explorer</title>
+  <link>https://lichforge.studio/pubs/witcherexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/witcherexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The Witcher Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/witcherexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 14:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Iorweth Returns as Ciri’s Future Sparks Debate</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/iorweth-returns-as-ciris-future-sparks-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/iorweth-returns-as-ciris-future-sparks-debate</guid>
+    <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A familiar face, a wishlist milestone, and the meaning of Ciri’s ending.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/iorweth-returns-as-ciris-future-sparks-debate/3bb1f4b22c90/episode.mp3" length="8063728" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>335</itunes:duration>
+  </item>
+  <item>
+    <title>A King&#39;s Identity, a Caption Error, and a Gear Question</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/a-kings-identity-a-caption-error-and-a-gear-question</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/a-kings-identity-a-caption-error-and-a-gear-question</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    <description>King Tankred, a horse in the captions, and how to change a set&#39;s appearance.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/a-kings-identity-a-caption-error-and-a-gear-question/8b5890b2f198/episode.mp3" length="7057492" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>Finding a New Way Through The Witcher 3</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/finding-a-new-way-through-the-witcher-3</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/finding-a-new-way-through-the-witcher-3</guid>
+    <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A ride without markers, a modded riverside scene, and hopes for The Witcher 4.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/finding-a-new-way-through-the-witcher-3/f79a5c2e3bf3/episode.mp3" length="7051849" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>293</itunes:duration>
+  </item>
+  <item>
+    <title>Cards, Consequences, and Geralt’s Artistic Reputation</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/cards-consequences-and-geralts-artistic-reputation</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/cards-consequences-and-geralts-artistic-reputation</guid>
+    <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A Gwent invitation, a first ending, and a troll’s take on Geralt’s art.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/cards-consequences-and-geralts-artistic-reputation/331c956b6eef/episode.mp3" length="6849975" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>285</itunes:duration>
+  </item>
+  <item>
+    <title>Gaunter O&#39;Dimm and the Shape of a Bargain</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>Master Mirror&#39;s claims, Geralt&#39;s marked bargain, and Olgierd&#39;s wishes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain/6314a2bc3356/episode.mp3" length="7153413" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>298</itunes:duration>
+  </item>
+  <item>
+    <title>Monsters Up Close, Seven Days Still, and Gwent Spymageddon</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/monsters-up-close-seven-days-still-and-gwent-spymageddon</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/monsters-up-close-seven-days-still-and-gwent-spymageddon</guid>
+    <pubDate>Sun, 06 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A monster portrait gallery, a week-long reward wait, and a Gwent duel built on spies.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/monsters-up-close-seven-days-still-and-gwent-spymageddon/fe5679b488ce/episode.mp3" length="7970941" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>332</itunes:duration>
+  </item>
+  <item>
+    <title>Bombs, a Snowy Goodbye, and Toussaint Without Ray Tracing</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/bombs-a-snowy-goodbye-and-toussaint-without-ray-tracing</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/bombs-a-snowy-goodbye-and-toussaint-without-ray-tracing</guid>
+    <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+    <description>One devastating throw, a quiet Yennefer farewell, and richer lighting in version 5.02.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/bombs-a-snowy-goodbye-and-toussaint-without-ray-tracing/604cabda0e99/episode.mp3" length="9149587" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>381</itunes:duration>
+  </item>
+  <item>
+    <title>What the Remaster Reveals—and What Skellige Can Keep</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/what-the-remaster-reveals-and-what-skellige-can-keep</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/what-the-remaster-reveals-and-what-skellige-can-keep</guid>
+    <pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+    <description>Regis loses his reflection, update 5.02 repairs daylight, and Skellige’s sea caches test completionists.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/what-the-remaster-reveals-and-what-skellige-can-keep/5bc25ba7204f/episode.mp3" length="8019842" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>334</itunes:duration>
+  </item>
+</channel>
+</rss>

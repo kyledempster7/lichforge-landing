@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Vault Broadcast</title>
+  <link>https://lichforge.studio/pubs/vaultbroadcast/</link>
+  <atom:link href="https://lichforge.studio/pubs/vaultbroadcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Vault Broadcast.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/vaultbroadcast.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Big Shots, Packed Stashes and a Gold Axolotl</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A pistol damage question, a surplus of legendary mods, and a fishing catch worth displaying.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl/03aaed99f1bd/episode.mp3" length="7783487" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>324</itunes:duration>
+  </item>
+  <item>
+    <title>The Responders and the Christmas Flood</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/the-responders-and-the-christmas-flood</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-responders-and-the-christmas-flood</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A volunteer relief organization, its work in Charleston and Flatwoods, and the flood that displaced its survivors.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-responders-and-the-christmas-flood/f8c677cee383/episode.mp3" length="6672552" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>277</itunes:duration>
+  </item>
+  <item>
+    <title>A Cat Icon, a Comma Club and a Brahmin Dilemma</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/a-cat-icon-a-comma-club-and-a-brahmin-dilemma</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/a-cat-icon-a-comma-club-and-a-brahmin-dilemma</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A blank player icon, a level 1000 celebration, and a quest some players would rather re-roll.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/a-cat-icon-a-comma-club-and-a-brahmin-dilemma/6376249e8af5/episode.mp3" length="7333971" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>305</itunes:duration>
+  </item>
+  <item>
+    <title>A Milestone, a Misplaced Reward and a Burning Water Gun</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/a-milestone-a-misplaced-reward-and-a-burning-water-gun</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/a-milestone-a-misplaced-reward-and-a-burning-water-gun</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Level 1000, a long-awaited Daily Ops drop, and a fiery Thirst Zapper.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/a-milestone-a-misplaced-reward-and-a-burning-water-gun/ffa57acd520d/episode.mp3" length="7303878" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>304</itunes:duration>
+  </item>
+  <item>
+    <title>The Mothman of Point Pleasant and Its Fallout 76 Cult</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/the-mothman-of-point-pleasant-and-its-fallout-76-cult</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-mothman-of-point-pleasant-and-its-fallout-76-cult</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>A local legend, the Silver Bridge collapse, and a cult&#39;s warning of nuclear fallout.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-mothman-of-point-pleasant-and-its-fallout-76-cult/8e6704dfc9bc/episode.mp3" length="6576630" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>274</itunes:duration>
+  </item>
+  <item>
+    <title>The Campfire Book That Stopped an Event</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/the-campfire-book-that-stopped-an-event</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-campfire-book-that-stopped-an-event</guid>
+    <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A stubborn book, a costumed reroll and Raven Rock map speculation.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-campfire-book-that-stopped-an-event/1ec0b812172d/episode.mp3" length="8075013" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>336</itunes:duration>
+  </item>
+  <item>
+    <title>The Bodies at the End of the Holotapes</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/the-bodies-at-the-end-of-the-holotapes</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-bodies-at-the-end-of-the-holotapes</guid>
+    <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Holotape grief, a Thanksgiving pepperoni roll, and Gunther’s missing clothes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-bodies-at-the-end-of-the-holotapes/30c81f0a288e/episode.mp3" length="8019216" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>334</itunes:duration>
+  </item>
+  <item>
+    <title>Appalachia Holds a Wedding, a Memorial and an Ammo Menu</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/appalachia-holds-a-wedding-a-memorial-and-an-ammo-menu</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/appalachia-holds-a-wedding-a-memorial-and-an-ammo-menu</guid>
+    <pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
+    <description>A raid-born marriage, a camp built for remembrance and an ammo converter that makes players work.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/appalachia-holds-a-wedding-a-memorial-and-an-ammo-menu/515851b9a5a6/episode.mp3" length="8910095" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>371</itunes:duration>
+  </item>
+</channel>
+</rss>

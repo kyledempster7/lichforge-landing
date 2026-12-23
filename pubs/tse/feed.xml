@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Stellaris Explorer</title>
+  <link>https://lichforge.studio/pubs/stellarisexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/stellarisexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The Stellaris Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/stellarisexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+  <item>
+    <title>An Empire Dashboard, a Shadow Council and a Divided Senate</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A save-reading app, a ruler&#39;s abrupt return, and a vote on preparing for a crisis.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate/4da2461beff9/episode.mp3" length="8597253" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>358</itunes:duration>
+  </item>
+  <item>
+    <title>An Icy Giant, Hidden Citadels, and a Stability Mystery</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A planet-sized asteroid, formidable defenses, and an unexplained empire penalty.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery/feff59236b6e/episode.mp3" length="7649322" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>318</itunes:duration>
+  </item>
+  <item>
+    <title>How Much Stellaris Fits in a Galaxy?</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/how-much-stellaris-fits-in-a-galaxy</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-much-stellaris-fits-in-a-galaxy</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A long tutorial joke, a rare achievement, and a galaxy with sixteen stars.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/how-much-stellaris-fits-in-a-galaxy/9b2820128446/episode.mp3" length="7933325" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>330</itunes:duration>
+  </item>
+  <item>
+    <title>A Galaxy of Nearly 10,000 Stars and an Unexpected Awakening</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/a-galaxy-of-nearly-10-000-stars-and-an-unexpected-awakening</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/a-galaxy-of-nearly-10-000-stars-and-an-unexpected-awakening</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A giant galaxy experiment, a Corporate America build, and an early Aeternum awakening.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/a-galaxy-of-nearly-10-000-stars-and-an-unexpected-awakening/c336412566a6/episode.mp3" length="7487572" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>311</itunes:duration>
+  </item>
+  <item>
+    <title>Stellaris Federations: The Bonds That Shape a Shared Future</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-federations-the-bonds-that-shape-a-shared-future</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-federations-the-bonds-that-shape-a-shared-future</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>The federation bargain, its costs and benefits, and the choice of federation type.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-federations-the-bonds-that-shape-a-shared-future/363b45ef38b1/episode.mp3" length="7337733" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>305</itunes:duration>
+  </item>
+  <item>
+    <title>Grandmotherly Technocrats, Corrupt Paragons, and the AI Bioship Fight</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/grandmotherly-technocrats-corrupt-paragons-and-the-ai-bioship-fight</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/grandmotherly-technocrats-corrupt-paragons-and-the-ai-bioship-fight</guid>
+    <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A grounded society portrait, an unwanted paragon, and disputed plant-inspired ships.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/grandmotherly-technocrats-corrupt-paragons-and-the-ai-bioship-fight/f57ca905b233/episode.mp3" length="8626092" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>359</itunes:duration>
+  </item>
+  <item>
+    <title>Ethics Become Uniforms in Three Stellaris Portraits</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/ethics-become-uniforms-in-three-stellaris-portraits</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/ethics-become-uniforms-in-three-stellaris-portraits</guid>
+    <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Absolute militarism, a Commonwealth soldier, and Earth’s formidable diplomat take human form.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/ethics-become-uniforms-in-three-stellaris-portraits/64faec06e674/episode.mp3" length="7528323" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>313</itunes:duration>
+  </item>
+  <item>
+    <title>Civilian Ships Flex While Impossible Worlds Rewrite the Scale</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/civilian-ships-flex-while-impossible-worlds-rewrite-the-scale</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/civilian-ships-flex-while-impossible-worlds-rewrite-the-scale</guid>
+    <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+    <description>A shellcraft bruiser, a 364K research prison world, and a radiant Earth ecumenopolis.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/civilian-ships-flex-while-impossible-worlds-rewrite-the-scale/ab4b360a565a/episode.mp3" length="8560891" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>356</itunes:duration>
+  </item>
+  <item>
+    <title>Stellaris Art Finds Its Frame and an Empire Loses Everything</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-art-finds-its-frame-and-an-empire-loses-everything</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-art-finds-its-frame-and-an-empire-loses-everything</guid>
+    <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
+    <description>A Renaissance homage, a missing high-resolution ship image and a mysteriously blank empire.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-art-finds-its-frame-and-an-empire-loses-everything/d06318c9eef7/episode.mp3" length="9238612" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>384</itunes:duration>
+  </item>
+  <item>
+    <title>A Trade Tenet That Pays in Science, a Size 50 Gaia World and a Precursor System From Nowhere</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/a-trade-tenet-that-pays-in-science-a-size-50-gaia-world-and-a-precursor-system</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/a-trade-tenet-that-pays-in-science-a-size-50-gaia-world-and-a-precursor-system</guid>
+    <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
+    <description>Why one new Willpower tenet has traders doing the work of scientists, what players would build on a size 50 Gaia world, and where a resource-rich system that appeared overnight really came from.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/a-trade-tenet-that-pays-in-science-a-size-50-gaia-world-and-a-precursor-system/7996b398ac4a/episode.mp3" length="8028619" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>334</itunes:duration>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Ai_tamers</title>
+  <link>https://lichforge.studio/pubs/aitamers/</link>
+  <atom:link href="https://lichforge.studio/pubs/aitamers/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Ai_tamers.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/aitamers.jpg"/>
+  <itunes:category text="Technology"></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>What Makes an AI Agent an Agent?</title>
+    <link>https://lichforge.studio/pubs/aitamers/what-makes-an-ai-agent-an-agent</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/what-makes-an-ai-agent-an-agent</guid>
+    <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A broad definition, rational action, and the classic kinds of agents.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/what-makes-an-ai-agent-an-agent/7754a45af54a/episode.mp3" length="7039311" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>293</itunes:duration>
+  </item>
+  <item>
+    <title>AI Builders Reconsider What Agents Leave Visible</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-builders-reconsider-what-agents-leave-visible</guid>
+    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/episode.mp3" length="8933293" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>372</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agent Workflows Seek a Clearer View</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agent-workflows-seek-a-clearer-view</guid>
+    <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Agent status alerts, shared development plans, and filtering team tasks.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-workflows-seek-a-clearer-view/2f01d6c9b9c9/episode.mp3" length="8616688" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>359</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agents Get Tested at the Handoff</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agents-get-tested-at-the-handoff</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agents-get-tested-at-the-handoff</guid>
+    <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A two-model workflow, coding agents for business operations, and a vendor setup benchmark.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-get-tested-at-the-handoff/f4ca569e983a/episode.mp3" length="7903860" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agents Confront Memory, Messaging and Sandbox Boundaries</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agents-confront-memory-messaging-and-sandbox-boundaries</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agents-confront-memory-messaging-and-sandbox-boundaries</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description>A local assistant&#39;s memory tests, direct agent messaging, and the limits of coding-agent sandboxes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-confront-memory-messaging-and-sandbox-boundaries/b43c338f2776/episode.mp3" length="8324534" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>346</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agent Choices Split Across Stack, Speed, and Play</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agent-choices-split-across-stack-speed-and-play</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agent-choices-split-across-stack-speed-and-play</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>Microsoft expands its model stack, DeepSeek anchors a Flash comparison, and personal agents consider games.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-choices-split-across-stack-speed-and-play/b64bec2b164e/episode.mp3" length="8459327" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>352</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agents Face Three Different Operating Limits</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agents-face-three-different-operating-limits</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agents-face-three-different-operating-limits</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+    <description>Local DeepSeek queues, Microsoft’s full production bill, and a Copilot hierarchy tested one task at a time.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/episode.mp3" length="9165259" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>381</itunes:duration>
+  </item>
+  <item>
+    <title>AI Coding Decisions Need Fresh Context, Free Runway, and Local Proof</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+    <description>Claude Code confronts stale decisions, Gemini frames a free-tool search, and GitHub Copilot faces a team-specific test.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/episode.mp3" length="8775931" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>365</itunes:duration>
+  </item>
+</channel>
+</rss>

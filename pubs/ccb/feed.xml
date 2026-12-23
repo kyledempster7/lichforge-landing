@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Claude&#39;s Corner</title>
+  <link>https://lichforge.studio/pubs/claudescorner/</link>
+  <atom:link href="https://lichforge.studio/pubs/claudescorner/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Claude&#39;s Corner.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/claudescorner.jpg"/>
+  <itunes:category text="Technology"></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Turing Test and the Question Behind AI Conversation</title>
+    <link>https://lichforge.studio/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/the-turing-test-and-the-question-behind-ai-conversation</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Turing&#39;s opening question, the party game, and his other versions of the test.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-turing-test-and-the-question-behind-ai-conversation/a7f10da0eae5/episode.mp3" length="6849975" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>285</itunes:duration>
+  </item>
+  <item>
+    <title>Millions of Features: A Guided Tour of Mapping Claude&#39;s Mind</title>
+    <link>https://lichforge.studio/pubs/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</guid>
+    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+    <description>How Anthropic found millions of concepts inside Claude Sonnet, and what turning them up and down revealed about the model.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind/7d95de975ad1/episode.mp3" length="5821168" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>242</itunes:duration>
+  </item>
+  <item>
+    <title>AI Prompts, Access Questions, and a Blender Experiment</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-prompts-access-questions-and-a-blender-experiment</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A disputed Claude Duet prompt, a quick CVP approval, and blind voting on 3D scenes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-prompts-access-questions-and-a-blender-experiment/0ab9b30bf337/episode.mp3" length="8184728" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>341</itunes:duration>
+  </item>
+  <item>
+    <title>How Written Principles Shape Constitutional AI</title>
+    <link>https://lichforge.studio/pubs/claudescorner/how-written-principles-shape-constitutional-ai</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/how-written-principles-shape-constitutional-ai</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Why use a constitution, how a model revises answers, and where AI feedback enters training.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/episode.mp3" length="7078807" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>AI Workflows Face Three Questions About What Carries Through</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-workflows-face-three-questions-about-what-carries-through</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A solo developer&#39;s session notes, a usage-limit comparison, and a question about fetched pages.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-workflows-face-three-questions-about-what-carries-through/6ba7c2ebfe85/episode.mp3" length="6928969" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>288</itunes:duration>
+  </item>
+  <item>
+    <title>An Old iPhone Returns and Two Ways to Test AI</title>
+    <link>https://lichforge.studio/pubs/claudescorner/an-old-iphone-returns-and-two-ways-to-test-ai</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/an-old-iphone-returns-and-two-ways-to-test-ai</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A phone repair, a monitoring experiment, and a debate over benchmark results.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/an-old-iphone-returns-and-two-ways-to-test-ai/c36a0d16d1a5/episode.mp3" length="8369048" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>348</itunes:duration>
+  </item>
+  <item>
+    <title>AI Gets a Landscape, a Limit Grimoire, and a Watchful Pet</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-gets-a-landscape-a-limit-grimoire-and-a-watchful-pet</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-gets-a-landscape-a-limit-grimoire-and-a-watchful-pet</guid>
+    <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Fable codes a landscape, Black Clover tracks limits, and a desktop pet watches sessions.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-gets-a-landscape-a-limit-grimoire-and-a-watchful-pet/5f3f2c7fd066/episode.mp3" length="7299489" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>304</itunes:duration>
+  </item>
+  <item>
+    <title>Claude Usage Math Separates Cost From Capacity</title>
+    <link>https://lichforge.studio/pubs/claudescorner/claude-usage-math-separates-cost-from-capacity</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/claude-usage-math-separates-cost-from-capacity</guid>
+    <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Opus effort claims, four reset credits, and separate usage windows reshape three planning decisions.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/episode.mp3" length="8088179" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>337</itunes:duration>
+  </item>
+  <item>
+    <title>AI Joins the Meeting, Counts Letters, and Plans the Week</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-joins-the-meeting-counts-letters-and-plans-the-week</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-joins-the-meeting-counts-letters-and-plans-the-week</guid>
+    <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
+    <description>A meeting full of Claude agents, a strawberry test, and a lecture-powered study manager.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-joins-the-meeting-counts-letters-and-plans-the-week/9e5b6b4385f5/episode.mp3" length="7661861" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>319</itunes:duration>
+  </item>
+  <item>
+    <title>AI Speed Keeps Outrunning the Evidence</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-speed-keeps-outrunning-the-evidence</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-speed-keeps-outrunning-the-evidence</guid>
+    <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
+    <description>Old predictions expire, a Pro allowance stalls active work, and failure cases become the test for shipping.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-speed-keeps-outrunning-the-evidence/2451888b2aa4/episode.mp3" length="7765932" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>323</itunes:duration>
+  </item>
+  <item>
+    <title>Is Proving Riemann Like Curing Cancer? Claude&#39;s Readers Push Back</title>
+    <link>https://lichforge.studio/pubs/claudescorner/is-proving-riemann-like-curing-cancer-claudes-readers-push-back</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/is-proving-riemann-like-curing-cancer-claudes-readers-push-back</guid>
+    <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
+    <description>A Fable 5.2 table of holy grails, a dream house built from 14,000 lines of Blender script, and a quit-smoking game where you wait in line for one cigarette</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/is-proving-riemann-like-curing-cancer-claudes-readers-push-back/3684cbb077b7/episode.mp3" length="8652424" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>360</itunes:duration>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Tales From Tomorrow - A Fallout TTRPG Story</title>
+  <link>https://lichforge.studio/pubs/tftfallout/</link>
+  <atom:link href="https://lichforge.studio/pubs/tftfallout/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Tales From Tomorrow - A Fallout TTRPG Story.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/tftfallout.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 16:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Character Tools and a Harbor Full of Possibilities</title>
+    <link>https://lichforge.studio/pubs/tftfallout/character-tools-and-a-harbor-full-of-possibilities</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/character-tools-and-a-harbor-full-of-possibilities</guid>
+    <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+    <description>An updated character sheet, a shipping port map, and a companion app update.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/character-tools-and-a-harbor-full-of-possibilities/b322451b7142/episode.mp3" length="8303846" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>345</itunes:duration>
+  </item>
+  <item>
+    <title>Mapping the Wasteland, Salvaging Junk, and Opening a Vault</title>
+    <link>https://lichforge.studio/pubs/tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault</guid>
+    <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+    <description>An Obsidian map, a companion app update, and a vault adventure from Modiphius.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault/7b1cfb945698/episode.mp3" length="6830540" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>284</itunes:duration>
+  </item>
+  <item>
+    <title>A Vault Expedition, Crafting Tools, and the Odds of Loot</title>
+    <link>https://lichforge.studio/pubs/tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot</guid>
+    <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+    <description>A campaign investigates a sister vault, a companion app adds crafting, and a loot table gets a mathematical rethink.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot/8d7697ee8025/episode.mp3" length="7999780" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>333</itunes:duration>
+  </item>
+  <item>
+    <title>Goodneighbor Grows and a Vault Dweller Finds His Way</title>
+    <link>https://lichforge.studio/pubs/tftfallout/goodneighbor-grows-and-a-vault-dweller-finds-his-way</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/goodneighbor-grows-and-a-vault-dweller-finds-his-way</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description>An expanded map, a commissioned character, and Modiphius Fallout news.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/goodneighbor-grows-and-a-vault-dweller-finds-his-way/c147198b459f/episode.mp3" length="7859973" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>327</itunes:duration>
+  </item>
+  <item>
+    <title>Three Tables Built to Welcome the Wasteland</title>
+    <link>https://lichforge.studio/pubs/tftfallout/three-tables-built-to-welcome-the-wasteland</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/three-tables-built-to-welcome-the-wasteland</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A framed battle screen, a gifted card deck, and a dry-erase table turn play spaces into shared spaces.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/three-tables-built-to-welcome-the-wasteland/7144e2ace40a/episode.mp3" length="8202282" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>341</itunes:duration>
+  </item>
+  <item>
+    <title>Misplaced Monsters, Robot Meals, and a Die With a Grudge</title>
+    <link>https://lichforge.studio/pubs/tftfallout/misplaced-monsters-robot-meals-and-a-die-with-a-grudge</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/misplaced-monsters-robot-meals-and-a-die-with-a-grudge</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A disputed creature picture, Vinnie’s kitchen debut, and a location die fixated on one leg.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/misplaced-monsters-robot-meals-and-a-die-with-a-grudge/a122d1796675/episode.mp3" length="7635529" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>318</itunes:duration>
+  </item>
+  <item>
+    <title>Four Free Map Packs, a Paper Armor Catalog, and the Centipede Hatchlings</title>
+    <link>https://lichforge.studio/pubs/tftfallout/four-free-map-packs-a-paper-armor-catalog-and-the-centipede-hatchlings</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/four-free-map-packs-a-paper-armor-catalog-and-the-centipede-hatchlings</guid>
+    <pubDate>Thu, 26 Nov 2026 16:00:00 +0000</pubDate>
+    <description>Recently on r/Fallout2d20: a map maker opened four more content packs to everyone for free, a fan asked for help with a printed armor catalog, and an artist drew the centipedes from a campaign quest.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/four-free-map-packs-a-paper-armor-catalog-and-the-centipede-hatchlings/ad1349e383ee/episode.mp3" length="7890693" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>328</itunes:duration>
+  </item>
+</channel>
+</rss>

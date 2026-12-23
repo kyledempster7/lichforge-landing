@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Elder Scrolls Explorer</title>
+  <link>https://lichforge.studio/pubs/elderscrollsexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/elderscrollsexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Elder Scrolls Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/elderscrollsexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Open Art Commissions, Morrowind Achievements on Xbox, and Bound to Die&#39;s Out-of-Place Goblin</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/open-art-commissions-morrowind-achievements-on-xbox-and-bound-to-dies-out-of</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/open-art-commissions-morrowind-achievements-on-xbox-and-bound-to-dies-out-of</guid>
+    <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A masked spear bearer opens commissions, Xbox quietly adds Morrowind achievements, and an indie game tries for the classic Elder Scrolls look.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/open-art-commissions-morrowind-achievements-on-xbox-and-bound-to-dies-out-of/74b6611fc6e1/episode.mp3" length="8507600" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>354</itunes:duration>
+  </item>
+  <item>
+    <title>Sovngarde, Shor&#39;s Nordic Afterlife, and the Long Road to the Hall of Valor</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>What Sovngarde is, the explorer who never found it, and how the Dragonborn gets in.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor/7372f4737653/episode.mp3" length="8109496" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>337</itunes:duration>
+  </item>
+  <item>
+    <title>High Hrothgar, the Greybeards&#39; Silent Monastery atop the Throat of the World</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/high-hrothgar-the-greybeards-silent-monastery-atop-the-throat-of-the-world</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/high-hrothgar-the-greybeards-silent-monastery-atop-the-throat-of-the-world</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>The monastery on Tamriel&#39;s tallest peak, the tablets along the climb, and the defeated warlord who built it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/high-hrothgar-the-greybeards-silent-monastery-atop-the-throat-of-the-world/6cad2a22b180/episode.mp3" length="7679414" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>319</itunes:duration>
+  </item>
+  <item>
+    <title>Who Holds the Empire in 4E201, Swallowing Yekef Vampires, and a Frozen Mammoth</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/who-holds-the-empire-in-4e201-swallowing-yekef-vampires-and-a-frozen-mammoth</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/who-holds-the-empire-in-4e201-swallowing-yekef-vampires-and-a-frozen-mammoth</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A map of the shrinking Empire, a vampire clan that swallows people whole, and a mammoth stuck in the ice near Alftand.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/who-holds-the-empire-in-4e201-swallowing-yekef-vampires-and-a-frozen-mammoth/89fae329e86d/episode.mp3" length="9052411" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>377</itunes:duration>
+  </item>
+  <item>
+    <title>When Daedric Dread Meets Dwemer Art and Tamriel’s Moving Question</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/when-daedric-dread-meets-dwemer-art-and-tamriels-moving-question</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/when-daedric-dread-meets-dwemer-art-and-tamriels-moving-question</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Molag Bal’s terror, an imposing Dwemer portrait, and a province worth waking up in.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/when-daedric-dread-meets-dwemer-art-and-tamriels-moving-question/1f61c296e100/episode.mp3" length="7698850" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>320</itunes:duration>
+  </item>
+  <item>
+    <title>A Tamriel Map, Stronger Bonds, and a House Won in Combat</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/a-tamriel-map-stronger-bonds-and-a-house-won-in-combat</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/a-tamriel-map-stronger-bonds-and-a-house-won-in-combat</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A contested map, two companion duos, and Hendraheim’s dangerous welcome.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/a-tamriel-map-stronger-bonds-and-a-house-won-in-combat/8106c3548214/episode.mp3" length="8912604" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>371</itunes:duration>
+  </item>
+  <item>
+    <title>Armor, Akatosh, and a First Trip to Morrowind</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/armor-akatosh-and-a-first-trip-to-morrowind</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/armor-akatosh-and-a-first-trip-to-morrowind</guid>
+    <pubDate>Sat, 28 Nov 2026 18:05:00 +0000</pubDate>
+    <description>Grounded fantasy armor, an elf meme’s naming crisis, and Morrowind’s demanding first steps.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/armor-akatosh-and-a-first-trip-to-morrowind/b48f8772ee3d/episode.mp3" length="7798533" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>324</itunes:duration>
+  </item>
+  <item>
+    <title>Sheogorath’s Shopping List Meets Snow and Brelyna</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/sheogoraths-shopping-list-meets-snow-and-brelyna</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/sheogoraths-shopping-list-meets-snow-and-brelyna</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A strange grocery quest, a Skyrim-like Japanese waterfall, and a debated Brelyna portrait.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/sheogoraths-shopping-list-meets-snow-and-brelyna/b1d6a1f0fdf9/episode.mp3" length="8729538" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>363</itunes:duration>
+  </item>
+</channel>
+</rss>

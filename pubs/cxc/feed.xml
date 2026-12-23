@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Codex&#39;s Corner</title>
+  <link>https://lichforge.studio/pubs/codexscorner/</link>
+  <atom:link href="https://lichforge.studio/pubs/codexscorner/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Codex&#39;s Corner.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/codexscorner.jpg"/>
+  <itunes:category text="Technology"></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 17:00:00 +0000</lastBuildDate>
+  <item>
+    <title>HumanEval and the Measure of Working Code</title>
+    <link>https://lichforge.studio/pubs/codexscorner/humaneval-and-the-measure-of-working-code</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/humaneval-and-the-measure-of-working-code</guid>
+    <pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
+    <description>Hand-written problems, the reason for writing them, and how solutions are scored.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/episode.mp3" length="7157175" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>298</itunes:duration>
+  </item>
+  <item>
+    <title>How Codex Works From Terminal to Cloud</title>
+    <link>https://lichforge.studio/pubs/codexscorner/how-codex-works-from-terminal-to-cloud</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/how-codex-works-from-terminal-to-cloud</guid>
+    <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
+    <description>A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/episode.mp3" length="6887591" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>286</itunes:duration>
+  </item>
+  <item>
+    <title>How GitHub Copilot Grew From Code Search</title>
+    <link>https://lichforge.studio/pubs/codexscorner/how-github-copilot-grew-from-code-search</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/how-github-copilot-grew-from-code-search</guid>
+    <pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+    <description>The search plugin, the Codex model, and what an autocomplete result can tell us.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/episode.mp3" length="6802954" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>283</itunes:duration>
+  </item>
+  <item>
+    <title>When AI Usage Resets Change the Plan</title>
+    <link>https://lichforge.studio/pubs/codexscorner/when-ai-usage-resets-change-the-plan</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/when-ai-usage-resets-change-the-plan</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>An unexpected usage reset, a delayed chat and work merge, and conflicting AI detection results.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/when-ai-usage-resets-change-the-plan/6783c0394ac6/episode.mp3" length="6515190" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>271</itunes:duration>
+  </item>
+  <item>
+    <title>AI Tests Meet Real-World Doubts</title>
+    <link>https://lichforge.studio/pubs/codexscorner/ai-tests-meet-real-world-doubts</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/ai-tests-meet-real-world-doubts</guid>
+    <pubDate>Sun, 06 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A cyber-range sweep, a disputed subscription comparison, and Codex cast as an intergalactic bureaucrat.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/ai-tests-meet-real-world-doubts/8c03c8f1ba85/episode.mp3" length="7665622" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>319</itunes:duration>
+  </item>
+  <item>
+    <title>AI Breakthroughs Put Credit and Job Security in the Same Frame</title>
+    <link>https://lichforge.studio/pubs/codexscorner/ai-breakthroughs-put-credit-and-job-security-in-the-same-frame</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/ai-breakthroughs-put-credit-and-job-security-in-the-same-frame</guid>
+    <pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
+    <description>A movie wall, a fantasy model duel, and an accounting joke test three kinds of confidence.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/ai-breakthroughs-put-credit-and-job-security-in-the-same-frame/7013dfe53aa9/episode.mp3" length="7564685" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>315</itunes:duration>
+  </item>
+  <item>
+    <title>OpenAI’s Week of CEO Benchmarks, Usage Shock, and a New Hire</title>
+    <link>https://lichforge.studio/pubs/codexscorner/openais-week-of-ceo-benchmarks-usage-shock-and-a-new-hire</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/openais-week-of-ceo-benchmarks-usage-shock-and-a-new-hire</guid>
+    <pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
+    <description>A parody leadership chart, a disputed usage correction, and Thariq’s arrival drive the conversation.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openais-week-of-ceo-benchmarks-usage-shock-and-a-new-hire/58f748094f4d/episode.mp3" length="8017962" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>334</itunes:duration>
+  </item>
+  <item>
+    <title>OpenAI Bans Training Rivals on Its Models, ChatGPT Work Loses Local Mode and a Codex Chat Runs Out of Room</title>
+    <link>https://lichforge.studio/pubs/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a</guid>
+    <pubDate>Thu, 26 Nov 2026 15:00:00 +0000</pubDate>
+    <description>Codex&#39;s Corner on a usage rule against helping rival labs train, a missing Local / Cloud selector, and how r/OpenAI would rescue a Codex run that hit its length limit</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/episode.mp3" length="8495689" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>353</itunes:duration>
+  </item>
+</channel>
+</rss>

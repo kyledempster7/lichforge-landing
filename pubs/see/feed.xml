@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Space Engineers Explorer</title>
+  <link>https://lichforge.studio/pubs/spaceengineers/</link>
+  <atom:link href="https://lichforge.studio/pubs/spaceengineers/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Space Engineers Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/spaceengineers.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Lighting a Hangar, Steadying a War Rig, and Planning a Fire Station</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A station lighting puzzle, a tippy trailer, and an emergency building for a spaceport.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station/a2321ed3a6c8/episode.mp3" length="8244287" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>343</itunes:duration>
+  </item>
+  <item>
+    <title>A Madden Portrait, Airlock Automation and a Fighter Under Fire</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-madden-portrait-airlock-automation-and-a-fighter-under-fire</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-madden-portrait-airlock-automation-and-a-fighter-under-fire</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>An old block portrait returns, AtmOS manages air, and an early encounter tests a carrier fighter.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-madden-portrait-airlock-automation-and-a-fighter-under-fire/7c13a5280799/episode.mp3" length="7816087" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>A Spaceport Takes Shape, a Tunneler Makes Roads, and a Fighter Finds Its Range</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A crater spaceport seeks ideas, the Mole Cricket tackles terrain, and the Paladin enters the fighter discussion.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range/faf48512fbbc/episode.mp3" length="8164038" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>340</itunes:duration>
+  </item>
+  <item>
+    <title>A Wobbly Mining Rover and a Base Bound for Space</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A folding drill arm, Space Battleship Yamato replicas, and the challenge of lifting an existing base.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space/b907caca9431/episode.mp3" length="7806057" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>A Patrol Ship, a Turret Decision, and a Gap in the Floor</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-patrol-ship-a-turret-decision-and-a-gap-in-the-floor</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-patrol-ship-a-turret-decision-and-a-gap-in-the-floor</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A naval-inspired ship, competing turret controller setups, and a base-building puzzle.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-patrol-ship-a-turret-decision-and-a-gap-in-the-floor/4781edc7ad2f/episode.mp3" length="7420489" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>309</itunes:duration>
+  </item>
+  <item>
+    <title>Range Bands, Anvil Capacity, and an Airtight Illusion</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/range-bands-anvil-capacity-and-an-airtight-illusion</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/range-bands-anvil-capacity-and-an-airtight-illusion</guid>
+    <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Extended combat ranges, a 64-seat dropship, and a harmless airlock gap.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/range-bands-anvil-capacity-and-an-airtight-illusion/d11eb1057932/episode.mp3" length="9283125" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>386</itunes:duration>
+  </item>
+  <item>
+    <title>Heat Budgets, Neon Armor, and a Landship Plan</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/heat-budgets-neon-armor-and-a-landship-plan</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/heat-budgets-neon-armor-and-a-landship-plan</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:00 +0000</pubDate>
+    <description>A combat heat mod, the Narwhal attack ship, and a first survival mobile base.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/heat-budgets-neon-armor-and-a-landship-plan/010c718f37ea/episode.mp3" length="9157736" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>381</itunes:duration>
+  </item>
+  <item>
+    <title>A Ranged Grinder, Autonomous Mining, and Damage Without a Culprit</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-ranged-grinder-autonomous-mining-and-damage-without-a-culprit</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-ranged-grinder-autonomous-mining-and-damage-without-a-culprit</guid>
+    <pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
+    <description>A detached grinder blade, a self-aiming ore laser, and a welder ship escaping unexplained explosions.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-ranged-grinder-autonomous-mining-and-damage-without-a-culprit/0c7a27593e64/episode.mp3" length="8066863" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>336</itunes:duration>
+  </item>
+  <item>
+    <title>A 45,000-Ton Super Carrier, a Battery-Powered Attack Helicopter and Artillery That Won&#39;t Stay Flipped</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-45-000-ton-super-carrier-a-battery-powered-attack-helicopter-and-artillery</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-45-000-ton-super-carrier-a-battery-powered-attack-helicopter-and-artillery</guid>
+    <pubDate>Thu, 26 Nov 2026 13:00:00 +0000</pubDate>
+    <description>How one builder keeps from getting lost on a 30-deck carrier, what went into a twin-seat attack helicopter, and how a stack of rotors throws an artillery shell.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-45-000-ton-super-carrier-a-battery-powered-attack-helicopter-and-artillery/7c1040545cfd/episode.mp3" length="7991004" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>332</itunes:duration>
+  </item>
+</channel>
+</rss>

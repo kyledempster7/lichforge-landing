@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The WoW Explorer</title>
+  <link>https://lichforge.studio/pubs/wowexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/wowexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The WoW Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/wowexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Stormheim&#39;s Holy Land and the Fate of Its Warriors</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A vrykul holy land, Magnar&#39;s attack, and the opposing fates of Valor and Helheim.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors/c8a9317cdf64/episode.mp3" length="7431774" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>309</itunes:duration>
+  </item>
+  <item>
+    <title>Val&#39;sharah: A Forest Shaped by Druids and Memory</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>The beginnings of druidism, Ashamane&#39;s crater, and the story of Black Rook Hold.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory/519ba44ec478/episode.mp3" length="6196078" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>258</itunes:duration>
+  </item>
+  <item>
+    <title>Suramar: A City Built Around Magic</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/suramar-a-city-built-around-magic</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/suramar-a-city-built-around-magic</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A famous hometown, the Nightwell, and the cost of relying on it for nourishment.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/suramar-a-city-built-around-magic/58d492ec10f0/episode.mp3" length="6375382" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>265</itunes:duration>
+  </item>
+  <item>
+    <title>A Commission, a Northrend Wish List, and a Well in Every Portal</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/a-commission-a-northrend-wish-list-and-a-well-in-every-portal</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/a-commission-a-northrend-wish-list-and-a-well-in-every-portal</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>An artist discusses their process, players imagine The Last Titan, and a portal view turns eerie.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/a-commission-a-northrend-wish-list-and-a-well-in-every-portal/84faf94febb6/episode.mp3" length="7631768" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>317</itunes:duration>
+  </item>
+  <item>
+    <title>Artistry Transforms Azshara, N’Zoth, and a Cosmic Cloak</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/artistry-transforms-azshara-nzoth-and-a-cosmic-cloak</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/artistry-transforms-azshara-nzoth-and-a-cosmic-cloak</guid>
+    <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+    <description>Queen Azshara cosplay, a handmade N’Zoth sculpture, and a transformation dominated by stellar fabric.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/artistry-transforms-azshara-nzoth-and-a-cosmic-cloak/37263374f99c/episode.mp3" length="9040499" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>376</itunes:duration>
+  </item>
+  <item>
+    <title>A Stranded Token, Yrel’s Pillow, and Amelia’s Reference Sheet</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/a-stranded-token-yrels-pillow-and-amelias-reference-sheet</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/a-stranded-token-yrels-pillow-and-amelias-reference-sheet</guid>
+    <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A misplaced WoW Token, Yrel’s sleeping problem, and an Alliance marshal drawn in full detail.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/a-stranded-token-yrels-pillow-and-amelias-reference-sheet/d478c2e85453/episode.mp3" length="7646814" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>318</itunes:duration>
+  </item>
+  <item>
+    <title>Crafted Armor, Singular Statues, and an Auction House Reality Check</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/crafted-armor-singular-statues-and-an-auction-house-reality-check</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/crafted-armor-singular-statues-and-an-auction-house-reality-check</guid>
+    <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A Blood elf cosplay, two irreplaceable warrior statues, and a new player’s expensive weapon search.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/crafted-armor-singular-statues-and-an-auction-house-reality-check/b0cd5790037b/episode.mp3" length="7504498" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>312</itunes:duration>
+  </item>
+  <item>
+    <title>Hiding Across Azeroth and Four Weeks Toward a Mount</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/hiding-across-azeroth-and-four-weeks-toward-a-mount</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/hiding-across-azeroth-and-four-weeks-toward-a-mount</guid>
+    <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
+    <description>Players choose hiding places, squeeze in a quick gaming session, and prepare for Turbulent Timeways.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/hiding-across-azeroth-and-four-weeks-toward-a-mount/69c9254c1c68/episode.mp3" length="8487538" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>353</itunes:duration>
+  </item>
+  <item>
+    <title>A D&amp;D World Map of Azeroth, a Group Finder With No Tanks, and Forever&#39;s Six-Minute Detour</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/a-d-d-world-map-of-azeroth-a-group-finder-with-no-tanks-and-forevers-six-minute</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/a-d-d-world-map-of-azeroth-a-group-finder-with-no-tanks-and-forevers-six-minute</guid>
+    <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
+    <description>r/wow this week on the pre-Cataclysm world map from the new D&amp;D book, the WoW Forever tank shortage in one group finder screenshot, and the flight path that sends players the long way to Ashenvale.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/a-d-d-world-map-of-azeroth-a-group-finder-with-no-tanks-and-forevers-six-minute/3518afd9ebf8/episode.mp3" length="8075013" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>336</itunes:duration>
+  </item>
+</channel>
+</rss>

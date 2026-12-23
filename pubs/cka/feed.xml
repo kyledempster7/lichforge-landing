@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Core Keeper Antiquarians</title>
+  <link>https://lichforge.studio/pubs/corekeeper/</link>
+  <atom:link href="https://lichforge.studio/pubs/corekeeper/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Core Keeper Antiquarians.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/corekeeper.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+  <item>
+    <title>A Wormy Worksite, a Cicada Grave and Vanishing Copper</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-wormy-worksite-a-cicada-grave-and-vanishing-copper</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-wormy-worksite-a-cicada-grave-and-vanishing-copper</guid>
+    <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A drilling escape plan, a memorial for four cicadas, and a depleted copper boulder.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-wormy-worksite-a-cicada-grave-and-vanishing-copper/3b5ddfdad630/episode.mp3" length="8211685" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>342</itunes:duration>
+  </item>
+  <item>
+    <title>A Paradise Forest and Two Handy Cheat Sheets</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-paradise-forest-and-two-handy-cheat-sheets</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-paradise-forest-and-two-handy-cheat-sheets</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A creative-world forest, a Blue Hole guide and a summoner build.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-paradise-forest-and-two-handy-cheat-sheets/b3e7b4feaca7/episode.mp3" length="7353407" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>306</itunes:duration>
+  </item>
+  <item>
+    <title>The Core and the World Around It</title>
+    <link>https://lichforge.studio/pubs/corekeeper/the-core-and-the-world-around-it</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/the-core-and-the-world-around-it</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A silent starting point, the relics that charge it, and the civilization its voice recalls.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/the-core-and-the-world-around-it/4b306aa8e44f/episode.mp3" length="7308895" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>304</itunes:duration>
+  </item>
+  <item>
+    <title>A Passage Map, Room Designs and Oxygen Theories</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-passage-map-room-designs-and-oxygen-theories</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-passage-map-room-designs-and-oxygen-theories</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>An explored map, a builder&#39;s decorating choices, and speculation sparked by an oxygen bar.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-passage-map-room-designs-and-oxygen-theories/03f341abec31/episode.mp3" length="7095735" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>295</itunes:duration>
+  </item>
+  <item>
+    <title>Searching the Sea, Meeting a Ball, and Comparing Legendary Weapons</title>
+    <link>https://lichforge.studio/pubs/corekeeper/searching-the-sea-meeting-a-ball-and-comparing-legendary-weapons</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/searching-the-sea-meeting-a-ball-and-comparing-legendary-weapons</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description>A hard-to-find collaboration, a mysterious Void encounter, and six legendary weapons.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/searching-the-sea-meeting-a-ball-and-comparing-legendary-weapons/d165763045a3/episode.mp3" length="8097583" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>337</itunes:duration>
+  </item>
+  <item>
+    <title>A Garden, a Vault Key and an Accidental Performance Menu</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-garden-a-vault-key-and-an-accidental-performance-menu</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-garden-a-vault-key-and-an-accidental-performance-menu</guid>
+    <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A floating farm takes shape, a vault key waits in view, and a keyboard touch opens performance graphs.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-garden-a-vault-key-and-an-accidental-performance-menu/045f922bbe94/episode.mp3" length="7416728" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>309</itunes:duration>
+  </item>
+  <item>
+    <title>Boss Bars, Ward Coils and Wild Update Wishes</title>
+    <link>https://lichforge.studio/pubs/corekeeper/boss-bars-ward-coils-and-wild-update-wishes</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/boss-bars-ward-coils-and-wild-update-wishes</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A logarithmic boss guide, an early puzzle room and a wonderfully unruly update wishlist.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/boss-bars-ward-coils-and-wild-update-wishes/e4687369fd16/episode.mp3" length="8585969" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>357</itunes:duration>
+  </item>
+  <item>
+    <title>An Unresponsive Cow Herd and Two Maze Mysteries</title>
+    <link>https://lichforge.studio/pubs/corekeeper/an-unresponsive-cow-herd-and-two-maze-mysteries</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/an-unresponsive-cow-herd-and-two-maze-mysteries</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A 9,999-cow freeze, a missing large maze and desert blockades without a switch.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/an-unresponsive-cow-herd-and-two-maze-mysteries/98710cf89371/episode.mp3" length="7758409" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>323</itunes:duration>
+  </item>
+  <item>
+    <title>A Labeled Chest Room, a Biome Garden Built With Mom and a Failed Titan Boss Idea</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-labeled-chest-room-a-biome-garden-built-with-mom-and-a-failed-titan-boss-idea</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-labeled-chest-room-a-biome-garden-built-with-mom-and-a-failed-titan-boss-idea</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+    <description>What players told one builder about a storage room, how a player ringed their mom&#39;s base with every biome, and why a fan&#39;s Failed Titan boss drew a debate over its crystals.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-labeled-chest-room-a-biome-garden-built-with-mom-and-a-failed-titan-boss-idea/187dc92cd540/episode.mp3" length="7884424" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>328</itunes:duration>
+  </item>
+</channel>
+</rss>

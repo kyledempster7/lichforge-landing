@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The GTA Explorer</title>
+  <link>https://lichforge.studio/pubs/gtaexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/gtaexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The GTA Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/gtaexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Quiet Shotguns, Fake Documentaries and a Matching Tattoo in GTA VI</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/quiet-shotguns-fake-documentaries-and-a-matching-tattoo-in-gta-vi</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/quiet-shotguns-fake-documentaries-and-a-matching-tattoo-in-gta-vi</guid>
+    <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Suppressed shotguns for raids, screenshots that hide the game, and a tattoo shop scene with Lucia.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/quiet-shotguns-fake-documentaries-and-a-matching-tattoo-in-gta-vi/f0f0cf8e5707/episode.mp3" length="8568413" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>357</itunes:duration>
+  </item>
+  <item>
+    <title>Niko Bellic&#39;s Long Fall from Astronaut Dreams to Liberty City</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A boy who dreamed of space, an ambush that took his friends, and the long run that ended in Liberty City.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city/02b5f7399e53/episode.mp3" length="7556535" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>314</itunes:duration>
+  </item>
+  <item>
+    <title>GTA 6&#39;s Awards Record, a Parody Snub and a Case Nobody Can Open</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A disputed Game Awards record, a joke thread about a robbed Tenebrae Lux, and a mystery case from Little Cuba.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open/9189dda9f931/episode.mp3" length="8367167" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>348</itunes:duration>
+  </item>
+  <item>
+    <title>A Tetris Effect, Leonida&#39;s Yeyo Monument and 53 Hours of Sunshine</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/a-tetris-effect-leonidas-yeyo-monument-and-53-hours-of-sunshine</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/a-tetris-effect-leonidas-yeyo-monument-and-53-hours-of-sunshine</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>GTA 6 players see the game in real life, a Leonida plaque lists four core values, and a sunny chapter 3 sparks a weather fight.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/a-tetris-effect-leonidas-yeyo-monument-and-53-hours-of-sunshine/762658c087ac/episode.mp3" length="8503212" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>354</itunes:duration>
+  </item>
+  <item>
+    <title>Lingering in Chapter 3, Weighing a Tempesta and Missing the First House</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/lingering-in-chapter-3-weighing-a-tempesta-and-missing-the-first-house</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/lingering-in-chapter-3-weighing-a-tempesta-and-missing-the-first-house</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>Players put off leaving Chapter 3, argue over keeping Raul&#39;s Tempesta, and miss the Chapter 1 house on stilts.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/lingering-in-chapter-3-weighing-a-tempesta-and-missing-the-first-house/a7d63a9af9f9/episode.mp3" length="7712015" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>321</itunes:duration>
+  </item>
+  <item>
+    <title>Wild Outfits and the Cars That Defy the Catalog</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/wild-outfits-and-the-cars-that-defy-the-catalog</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/wild-outfits-and-the-cars-that-defy-the-catalog</guid>
+    <pubDate>Sun, 06 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A costumed yard scene, scarce car modifications, and the Rumpo’s disputed badge drive this week’s conversation.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/wild-outfits-and-the-cars-that-defy-the-catalog/f0578c50c1f1/episode.mp3" length="7743362" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>322</itunes:duration>
+  </item>
+  <item>
+    <title>The Face in the Pillar Watches Vice City</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/the-face-in-the-pillar-watches-vice-city</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/the-face-in-the-pillar-watches-vice-city</guid>
+    <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A glitched texture, a night skyline, and Jason and Lucia’s evolving looks.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/the-face-in-the-pillar-watches-vice-city/f7ce93507a29/episode.mp3" length="7623618" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>317</itunes:duration>
+  </item>
+  <item>
+    <title>Golf’s Locked Gates and Two Custom Car Showcases</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/golfs-locked-gates-and-two-custom-car-showcases</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/golfs-locked-gates-and-two-custom-car-showcases</guid>
+    <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A disputed golf round, a purple muscle car, and Lucia’s vivid tuner build.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/golfs-locked-gates-and-two-custom-car-showcases/17de56ff0f9b/episode.mp3" length="8213567" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>342</itunes:duration>
+  </item>
+  <item>
+    <title>The Globe, the Guardrail, and Mandy’s Crowd</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/the-globe-the-guardrail-and-mandys-crowd</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/the-globe-the-guardrail-and-mandys-crowd</guid>
+    <pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
+    <description>A globe fuels an island debate, a garage run ends in flames, and Mandy’s house draws a queue.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/the-globe-the-guardrail-and-mandys-crowd/ff471d78945f/episode.mp3" length="7467510" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>311</itunes:duration>
+  </item>
+  <item>
+    <title>Photo Mode, Rooftop Workouts, and the Armor Debate</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/photo-mode-rooftop-workouts-and-the-armor-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/photo-mode-rooftop-workouts-and-the-armor-debate</guid>
+    <pubDate>Sat, 28 Nov 2026 15:00:00 +0000</pubDate>
+    <description>Players share a smoky portrait, an expensive gym view, and competing visions for custom cars.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/photo-mode-rooftop-workouts-and-the-armor-debate/d438dfcc99dc/episode.mp3" length="7614212" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>317</itunes:duration>
+  </item>
+  <item>
+    <title>GTA VI Update 1.002.002, the Jerry Can Wish List, and the Wait for GTA Online II</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/gta-vi-update-1-002-002-the-jerry-can-wish-list-and-the-wait-for-gta-online-ii</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/gta-vi-update-1-002-002-the-jerry-can-wish-list-and-the-wait-for-gta-online-ii</guid>
+    <pubDate>Thu, 26 Nov 2026 15:00:00 +0000</pubDate>
+    <description>This week on r/GTA6: what the 603.8 MB patch fixed, the small fixes players want next, and when Rockstar might announce the online mode.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/gta-vi-update-1-002-002-the-jerry-can-wish-list-and-the-wait-for-gta-online-ii/2aa7e09e2c08/episode.mp3" length="8881256" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>370</itunes:duration>
+  </item>
+</channel>
+</rss>

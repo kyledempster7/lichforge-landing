@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Fable Explorer</title>
+  <link>https://lichforge.studio/pubs/fableexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/fableexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The Fable Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/fableexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Bloodstone at the Edge of Albion</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/bloodstone-at-the-edge-of-albion</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/bloodstone-at-the-edge-of-albion</guid>
+    <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A one-way route through the marsh, a pirate haven with a mayor, and a town linked to an older camp.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/bloodstone-at-the-edge-of-albion/f805da93ea2c/episode.mp3" length="6932731" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>288</itunes:duration>
+  </item>
+  <item>
+    <title>Oakvale’s Long Road to Wraithmarsh</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/oakvales-long-road-to-wraithmarsh</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/oakvales-long-road-to-wraithmarsh</guid>
+    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A tiny hamlet, a rebuilt seaside town, and the competition and bargain that mark its story.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/oakvales-long-road-to-wraithmarsh/ef1bea74acbc/episode.mp3" length="6707033" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>279</itunes:duration>
+  </item>
+  <item>
+    <title>A Lemon Painting, a Hidden Gate, and an Extra Royal Decision</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/a-lemon-painting-a-hidden-gate-and-an-extra-royal-decision</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/a-lemon-painting-a-hidden-gate-and-an-extra-royal-decision</guid>
+    <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A Fable-inspired gift, directions to Sunset House, and a PC-only Royal Agenda activity.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/a-lemon-painting-a-hidden-gate-and-an-extra-royal-decision/f0761d03d9e6/episode.mp3" length="7223003" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>300</itunes:duration>
+  </item>
+  <item>
+    <title>The Blacksmith Lag Was Real, and Bowerstone Has a House for Sale</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/the-blacksmith-lag-was-real-and-bowerstone-has-a-house-for-sale</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/the-blacksmith-lag-was-real-and-bowerstone-has-a-house-for-sale</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A laggy forge minigame, a four-bedroom Bowerstone listing, and a meme about waiting with The Lost Chapters.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/the-blacksmith-lag-was-real-and-bowerstone-has-a-house-for-sale/4e2cf7b7a439/episode.mp3" length="8230494" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>342</itunes:duration>
+  </item>
+  <item>
+    <title>What Makes the New Fable Feel Like Fable?</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/what-makes-the-new-fable-feel-like-fable</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/what-makes-the-new-fable-feel-like-fable</guid>
+    <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A revival checklist, a sunlit Albion, and a character-guessing challenge.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/what-makes-the-new-fable-feel-like-fable/fcf47713a350/episode.mp3" length="8509482" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>354</itunes:duration>
+  </item>
+  <item>
+    <title>Bloodstone Choices, ForzaTech Detail, and Scarlett’s Double</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/bloodstone-choices-forzatech-detail-and-scarletts-double</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/bloodstone-choices-forzatech-detail-and-scarletts-double</guid>
+    <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A sibling dilemma, a tailored game engine, and one barber who became two.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/bloodstone-choices-forzatech-detail-and-scarletts-double/37d487b40047/episode.mp3" length="8394124" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>349</itunes:duration>
+  </item>
+  <item>
+    <title>A First Fable II Run, Critical Fandom, and Alex’s Happiness</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/a-first-fable-ii-run-critical-fandom-and-alexs-happiness</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/a-first-fable-ii-run-critical-fandom-and-alexs-happiness</guid>
+    <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+    <description>A first Fable II adventure, a dispute over loyal criticism, and Alex’s stubborn happiness meter.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/a-first-fable-ii-run-critical-fandom-and-alexs-happiness/e26bf58b7678/episode.mp3" length="7846808" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>326</itunes:duration>
+  </item>
+  <item>
+    <title>Potions, Fan-Built Albion, and a World Without Rush</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/potions-fan-built-albion-and-a-world-without-rush</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/potions-fan-built-albion-and-a-world-without-rush</guid>
+    <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
+    <description>A restorative drink, Playground’s Fable fans, and an open world that won’t hurry players.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/potions-fan-built-albion-and-a-world-without-rush/5ec858bf67c8/episode.mp3" length="8537694" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>355</itunes:duration>
+  </item>
+  <item>
+    <title>A New Albion Map, a Split-Screen Fable Mod, and the Fable II Intro Fans Still Love</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/a-new-albion-map-a-split-screen-fable-mod-and-the-fable-ii-intro-fans-still-love</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/a-new-albion-map-a-split-screen-fable-mod-and-the-fable-ii-intro-fans-still-love</guid>
+    <pubDate>Thu, 26 Nov 2026 14:00:00 +0000</pubDate>
+    <description>r/Fable this week on Playground&#39;s own take on Albion&#39;s geography, a modder bringing local co-op to The Lost Chapters on PC, and an opening that still gives players chills</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/a-new-albion-map-a-split-screen-fable-mod-and-the-fable-ii-intro-fans-still-love/dba1b81fde81/episode.mp3" length="8520140" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>355</itunes:duration>
+  </item>
+</channel>
+</rss>

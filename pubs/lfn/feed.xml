@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Lichforge Nature</title>
+  <link>https://lichforge.studio/pubs/lichforgenature/</link>
+  <atom:link href="https://lichforge.studio/pubs/lichforgenature/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Lichforge Nature.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:owner><itunes:name>Lichforge Studio</itunes:name><itunes:email>podcasts@lichforge.studio</itunes:email></itunes:owner>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/lichforgenature.jpg"/>
+  <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>A River Release and the Cost of Keeping Watch</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/a-river-release-and-the-cost-of-keeping-watch</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/a-river-release-and-the-cost-of-keeping-watch</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Dow’s river release, AI’s water demands, and an Arctic report completed after funding was cut.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/a-river-release-and-the-cost-of-keeping-watch/83b73c5de3f7/episode.mp3" length="7914517" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>Crowded Lakes, a Monkey Remembered, and Data Center Pollution</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Visitor caps at Canadian lakes, Punch&#39;s death, and questions about a power plant&#39;s emissions.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution/01db91936cb4/episode.mp3" length="7747124" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>322</itunes:duration>
+  </item>
+  <item>
+    <title>Methane Leaks, Fish Welfare, and Pollution in the Mississippi</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Satellite observations in New Mexico, questions about fish suffering, and a Dow pollution report.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi/5db6ddc541de/episode.mp3" length="7443686" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>310</itunes:duration>
+  </item>
+  <item>
+    <title>Roadless Forests, Polluted Rivers, and Warming Alligator Nests</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A forest rule fight, a Kansas settlement, and concern for alligator nests.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests/026591c69f35/episode.mp3" length="7080062" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>A Forest Renaming, Burning Plastic, and Cheetahs’ Future</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/a-forest-renaming-burning-plastic-and-cheetahs-future</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/a-forest-renaming-burning-plastic-and-cheetahs-future</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A John Wayne naming order, the toll of open fires, and hopes for cheetah habitat.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/a-forest-renaming-burning-plastic-and-cheetahs-future/db6d13f113e3/episode.mp3" length="7817968" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>Forests, Trash, and the Cost of Cleaner Energy</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/forests-trash-and-the-cost-of-cleaner-energy</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/forests-trash-and-the-cost-of-cleaner-energy</guid>
+    <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Forest fragmentation, a Mojave trash wall, and the mining costs behind clean energy.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/forests-trash-and-the-cost-of-cleaner-energy/ac6526c35bc1/episode.mp3" length="8437384" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>351</itunes:duration>
+  </item>
+  <item>
+    <title>The Handover Window Behind AI’s Expanding Footprint</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/the-handover-window-behind-ais-expanding-footprint</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-handover-window-behind-ais-expanding-footprint</guid>
+    <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A Texas permit rush, a disputed pollution-fighter narrative, and a pipeline linking Tennessee land to Georgia compute.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/the-handover-window-behind-ais-expanding-footprint/b005ee7bd871/episode.mp3" length="7733331" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>322</itunes:duration>
+  </item>
+  <item>
+    <title>Public Land, Climate Paralysis, and Gaza’s Toxic Ruin</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/public-land-climate-paralysis-and-gazas-toxic-ruin</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/public-land-climate-paralysis-and-gazas-toxic-ruin</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:00 +0000</pubDate>
+    <description>Federal land uncertainty, climate-action chaos, and environmental contamination across Gaza.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/public-land-climate-paralysis-and-gazas-toxic-ruin/dbf12cf3751d/episode.mp3" length="8802889" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>366</itunes:duration>
+  </item>
+  <item>
+    <title>Who Controls Protection, Evidence, and Carbon?</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/who-controls-protection-evidence-and-carbon</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/who-controls-protection-evidence-and-carbon</guid>
+    <pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+    <description>Colombia reverses course, 3M scientists face information barriers, and carbon capture divides the room.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/who-controls-protection-evidence-and-carbon/cdb2009b9c38/episode.mp3" length="8103853" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>337</itunes:duration>
+  </item>
+</channel>
+</rss>
