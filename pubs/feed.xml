@@ -340,6 +340,30 @@
     <itunes:duration>285</itunes:duration>
   </item>
   <item>
+    <title>Copies Worth Keeping: A Guided Tour of Clipboard History</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/copies-worth-keeping-a-guided-tour-of-clipboard-history</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/copies-worth-keeping-a-guided-tour-of-clipboard-history</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+    <description>From the privacy switch to snippets, merging and fixes, a walk through how Alfred keeps a Mac&#39;s copy history.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/copies-worth-keeping-a-guided-tour-of-clipboard-history/de9431713e34/episode.mp3" length="6068809" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>252</itunes:duration>
+  </item>
+  <item>
+    <title>Millions of Features: A Guided Tour of Mapping Claude&#39;s Mind</title>
+    <link>https://lichforge.studio/pubs/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</guid>
+    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+    <description>How Anthropic found millions of concepts inside Claude Sonnet, and what turning them up and down revealed about the model.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind/7d95de975ad1/episode.mp3" length="5821168" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>242</itunes:duration>
+  </item>
+  <item>
     <title>AI Model Repairs, Local Control, and a Missing Lookup Table</title>
     <link>https://lichforge.studio/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</link>
     <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</guid>
@@ -1178,30 +1202,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>302</itunes:duration>
-  </item>
-  <item>
-    <title>The Mothman of Point Pleasant and Its Fallout 76 Cult</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/the-mothman-of-point-pleasant-and-its-fallout-76-cult</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-mothman-of-point-pleasant-and-its-fallout-76-cult</guid>
-    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
-    <description>A local legend, the Silver Bridge collapse, and a cult&#39;s warning of nuclear fallout.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-mothman-of-point-pleasant-and-its-fallout-76-cult/8e6704dfc9bc/episode.mp3" length="6576630" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>274</itunes:duration>
-  </item>
-  <item>
-    <title>A Foggy Dome, a Garden Path and a Waterfall in Progress</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/a-foggy-dome-a-garden-path-and-a-waterfall-in-progress</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/a-foggy-dome-a-garden-path-and-a-waterfall-in-progress</guid>
-    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
-    <description>An automated enclosure, a first miniature garden and a taller dome awaiting plants.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/a-foggy-dome-a-garden-path-and-a-waterfall-in-progress/2f30e1e59ac2/episode.mp3" length="7810445" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>325</itunes:duration>
   </item>
 </channel>
 </rss>

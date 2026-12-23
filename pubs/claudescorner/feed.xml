@@ -26,6 +26,18 @@
     <itunes:duration>285</itunes:duration>
   </item>
   <item>
+    <title>Millions of Features: A Guided Tour of Mapping Claude&#39;s Mind</title>
+    <link>https://lichforge.studio/pubs/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</guid>
+    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+    <description>How Anthropic found millions of concepts inside Claude Sonnet, and what turning them up and down revealed about the model.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind/7d95de975ad1/episode.mp3" length="5821168" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>242</itunes:duration>
+  </item>
+  <item>
     <title>AI Prompts, Access Questions, and a Blender Experiment</title>
     <link>https://lichforge.studio/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment</link>
     <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-prompts-access-questions-and-a-blender-experiment</guid>
