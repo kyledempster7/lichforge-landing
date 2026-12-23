@@ -15,6 +15,18 @@
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
+    <title>RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</title>
+    <link>https://lichforge.studio/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Founded in 1996, RoboCup aims for autonomous humanoid robots to beat a World Cup champion by the middle of the 21st century.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams/5201822cd998/episode.mp3" length="11895262" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>743</itunes:duration>
+  </item>
+  <item>
     <title>How the Bold Jumping Spider Hears Without Ears</title>
     <link>https://lichforge.studio/pubs/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</link>
     <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>322</itunes:duration>
-  </item>
-  <item>
-    <title>Gaunter O&#39;Dimm and the Shape of a Bargain</title>
-    <link>https://lichforge.studio/pubs/witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain</link>
-    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain</guid>
-    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
-    <description>Master Mirror&#39;s claims, Geralt&#39;s marked bargain, and Olgierd&#39;s wishes.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain/6314a2bc3356/episode.mp3" length="7153413" type="audio/mpeg"/>
-    <itunes:author>The Witcher Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>298</itunes:duration>
   </item>
 </channel>
 </rss>
