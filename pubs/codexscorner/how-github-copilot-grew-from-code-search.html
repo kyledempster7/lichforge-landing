@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How GitHub Copilot Grew From Code Search | Codex&#39;s Corner</title>
+<meta name="description" content="The search plugin, the Codex model, and what an autocomplete result can tell us.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/codexscorner/how-github-copilot-grew-from-code-search">
+  <link rel="alternate" type="application/rss+xml" title="Codex&#39;s Corner" href="https://lichforge.studio/pubs/codexscorner/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="How GitHub Copilot Grew From Code Search"><meta property="og:description" content="The search plugin, the Codex model, and what an autocomplete result can tell us.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/codexscorner/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/codexscorner/"><img src="/pubs/static/logos/codexscorner.webp" alt="" width="32" height="32">Codex&#39;s Corner</a>
+    <h1>How GitHub Copilot Grew From Code Search</h1>
+<p class="lede">The search plugin, the Codex model, and what an autocomplete result can tell us.</p>    <span class="badges"><time datetime="2026-12-12T17:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">4:43 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="283" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 4:43</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>GitHub Copilot has a history that begins with a search plugin, an initial model built on Codex, and a set of reported autocomplete results. Those three pieces offer different ways to understand the assistant: where it came from, what it can do with code and language, and how carefully to read a measure of its performance.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/01.jpg" alt="A small dark robot stands on a desk between a monitor displaying colored code-like lines and a laptop displaying a graph." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A robot at a coding desk. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: A Codex phone demo meets questions about reliability and access</a></span></figcaption></figure>
+<h2>Before Copilot, Bing Code Search Found Snippets</h2>
+<p><a href="https://en.wikipedia.org/wiki/GitHub_Copilot" rel="noopener noreferrer nofollow" target="_blank">GitHub Copilot's history</a> reaches back to Bing Code Search, a plugin for Visual Studio 2013. The plugin was a Microsoft Research project released in February 2014. It answered natural-language questions by drawing on sources including MSDN and Stack Overflow to provide relevant code snippets. That starting point places a familiar interaction at the beginning of the story: a person describes what they need in ordinary language and receives code in response.</p>
+<p>The distinction is in what the earlier tool supplied. Bing Code Search pulled snippets from sources; its role in this account was to find code relevant to a question. The description does not tell us which snippets a particular user received or how often they were useful. It does establish that natural-language requests and code appearing in response were already part of the project's ancestry before Copilot was announced.</p>
+<p>GitHub first announced Copilot on June 29, 2021. The source describes Copilot as an evolution of the earlier plugin, connecting the search project to the later assistant without making every feature of the two products equivalent. That connection gives the rest of the story its shape: first an ancestor that retrieved snippets, then an assistant with a different way to produce and work with code.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/02.jpg" alt="Thin gray curves overlap symmetrically around the center of an olive-colored background." width="1920" height="1008" loading="lazy" decoding="async"></a>
+      <figcaption>Intersecting curves on an olive background. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: The Codebase in Motion: A Field Guide to Self-Driving Codebases</a></span></figcaption></figure>
+<h2>Codex Gave Copilot a Way to Generate Code</h2>
+<p><a href="https://en.wikipedia.org/wiki/GitHub_Copilot" rel="noopener noreferrer nofollow" target="_blank">The Copilot overview</a> identifies OpenAI Codex as the model that initially powered the assistant. Codex was a modified production version of GPT-3. That detail is useful because it names the model behind the initial product rather than treating Copilot and Codex as interchangeable names. Copilot was the assistant; Codex was the model initially powering it, according to the source.</p>
+<p>Given a programming problem expressed in natural language, Copilot can generate code intended to solve it. It can also describe input code in English and translate code between programming languages. Those are distinct tasks: producing a proposed solution, explaining code that is already present, and expressing code in another language. The same assistant is described as capable of working across all three.</p>
+<p>The human role remains part of how that work is experienced. A study described in the reference record found that using AI tools like Copilot feels different from human pair programming, with the person repeatedly switching between driver and navigator roles. That observation concerns the experience of working with the tool; it does not establish that every generated solution or explanation is correct.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/03.jpg" alt="A wide abstract image blends bright blue and pale blue shapes with soft edges." width="2400" height="903" loading="lazy" decoding="async"></a>
+      <figcaption>Soft blue abstract shapes. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: Terra 6.1’s Value Changes With the Work</a></span></figcaption></figure>
+<h2>Reading Copilot's Autocomplete Results</h2>
+<p><a href="https://en.wikipedia.org/wiki/GitHub_Copilot" rel="noopener noreferrer nofollow" target="_blank">The reported autocomplete result</a> gives two figures for completing the rest of a function body correctly: 43% on the first try and 57% after ten attempts. The difference matters, as does the distinction between a first attempt and a result after multiple attempts. These figures describe that particular task and those attempt conditions; they do not tell us how Copilot performs on every kind of programming problem.</p>
+<p>Copilot's later development also included agent mode, which GitHub described as a more autonomous way of working. Its coding agent can draft a pull request, push commits as it works, and tag the user for code review. That sequence gives the user a review point after the agent's work. It is a different kind of workflow from measuring whether the remainder of one function body was correctly autocompleted.</p>
+<p>The record also includes a dispute over training data. In June 2022, the Software Freedom Conservancy said it would stop using GitHub for its own projects, accusing Copilot of ignoring code licenses in its training data. That is an accusation by the Conservancy, not a finding established by the autocomplete figures. Together, the performance result, the agent workflow, and the licensing objection raise separate questions about how the assistant is assessed and used.</p>
+<p>Copilot's story connects a search tool, a code-generating model, and questions about the results and workflows built around an assistant. Which part of that progression most changes how you think about working with code?</p>
+<p>Image sources: <a href="https://en.wikipedia.org/wiki/GitHub_Copilot" rel="noopener noreferrer nofollow" target="_blank">Before Copilot, Bing Code Search Found Snippets</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: A Codex phone demo meets questions about reliability and access</a>), <a href="https://en.wikipedia.org/wiki/GitHub_Copilot" rel="noopener noreferrer nofollow" target="_blank">Codex Gave Copilot a Way to Generate Code</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: The Codebase in Motion: A Field Guide to Self-Driving Codebases</a>), <a href="https://en.wikipedia.org/wiki/GitHub_Copilot" rel="noopener noreferrer nofollow" target="_blank">Reading Copilot's Autocomplete Results</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: Terra 6.1’s Value Changes With the Work</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/codexscorner/">Codex's Corner</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk coding assistants with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which part of Copilot's story interests you most? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="codexscorner/how-github-copilot-grew-from-code-search" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which part of Copilot&#39;s story interests you most?</legend>
+<button type="button" data-option="0"><span>The code search origins</span><b></b></button>
+<button type="button" data-option="1"><span>Codex and code generation</span><b></b></button>
+<button type="button" data-option="2"><span>Autocomplete accuracy</span><b></b></button>
+<button type="button" data-option="3"><span>The agent workflow</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Codex&#39;s Corner by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="codexscorner" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Codex&#39;s Corner</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/humaneval-and-the-measure-of-working-code" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/humaneval-and-the-measure-of-working-code">HumanEval and the Measure of Working Code</a></h3>
+<p>Hand-written problems, the reason for writing them, and how solutions are scored.</p>    <span class="badges"><time datetime="2026-12-15T17:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:58 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/how-codex-works-from-terminal-to-cloud" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/how-codex-works-from-terminal-to-cloud">How Codex Works From Terminal to Cloud</a></h3>
+<p>A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</p>    <span class="badges"><time datetime="2026-12-13T17:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">4:46 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/when-ai-usage-resets-change-the-plan/6783c0394ac6/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan">When AI Usage Resets Change the Plan</a></h3>
+<p>An unexpected usage reset, a delayed chat and work merge, and conflicting AI detection results.</p>    <span class="badges"><time datetime="2026-12-09T01:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">4:31 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/ai-tests-meet-real-world-doubts" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/ai-tests-meet-real-world-doubts/8c03c8f1ba85/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/ai-tests-meet-real-world-doubts">AI Tests Meet Real-World Doubts</a></h3>
+<p>A cyber-range sweep, a disputed subscription comparison, and Codex cast as an intergalactic bureaucrat.</p>    <span class="badges"><time datetime="2026-12-06T15:00:00Z">Dec 6, 2026</time><span>4 min read</span><span class="audio">5:19 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Cyberpunk Explorer</title>
+  <link>https://lichforge.studio/pubs/cyberpunkexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/cyberpunkexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Cyberpunk Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/cyberpunkexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Valentinos’ Barrio: Belonging, Faith and Loyalty</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>The gang’s community roots, its patrons and style, and the costs of loyalty.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty/6311c3310823/episode.mp3" length="7827373" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>326</itunes:duration>
+  </item>
+  <item>
+    <title>Gaga, Keanu and the Romance Mod Debate</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Celebrity casting, a Cyberpunk wish and a menu full of romance mods.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate/1eb253103436/episode.mp3" length="7066896" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>Johnny’s Last Moments, Hanako’s Wait, and Aaron’s Second Chance</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/johnnys-last-moments-hanakos-wait-and-aarons-second-chance</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/johnnys-last-moments-hanakos-wait-and-aarons-second-chance</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A disputed death, a meeting postponed, and the choices that shape Aaron’s future.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/johnnys-last-moments-hanakos-wait-and-aarons-second-chance/96a527e67b4a/episode.mp3" length="7574716" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>315</itunes:duration>
+  </item>
+  <item>
+    <title>A Team Photo Sparks a Bait Fight, a First Run Begins, and Gentle Gonks</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/a-team-photo-sparks-a-bait-fight-a-first-run-begins-and-gentle-gonks</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/a-team-photo-sparks-a-bait-fight-a-first-run-begins-and-gentle-gonks</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description>A sequel writing team photo with no context, a brand new player on the title screen, and the thugs who get carried with care.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/a-team-photo-sparks-a-bait-fight-a-first-run-begins-and-gentle-gonks/9b6840499e83/episode.mp3" length="7807938" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>Platinum Fatigue, Impossible Romances, and Viktor’s Quiet Loyalty</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/platinum-fatigue-impossible-romances-and-viktors-quiet-loyalty</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/platinum-fatigue-impossible-romances-and-viktors-quiet-loyalty</guid>
+    <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A buried trophy map, Takemura’s missing slow burn, and the friendship V rarely gets to enjoy.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/platinum-fatigue-impossible-romances-and-viktors-quiet-loyalty/36c3ea3def08/episode.mp3" length="7877528" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>328</itunes:duration>
+  </item>
+  <item>
+    <title>The Hoon, a Heist Rewrite, and Night City’s Favorite Rides</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/the-hoon-a-heist-rewrite-and-night-citys-favorite-rides</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/the-hoon-a-heist-rewrite-and-night-citys-favorite-rides</guid>
+    <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A guilty discovery, alternate heist outcomes, and the vehicles players keep choosing.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/the-hoon-a-heist-rewrite-and-night-citys-favorite-rides/14a0ad9e3b50/episode.mp3" length="8602896" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>358</itunes:duration>
+  </item>
+  <item>
+    <title>Besties, Cryptic Warnings, and Night City’s Hottest Debate</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/besties-cryptic-warnings-and-night-citys-hottest-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/besties-cryptic-warnings-and-night-citys-hottest-debate</guid>
+    <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    <description>V and Panam bond, veterans offer mysterious advice, and players name their most attractive character.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/besties-cryptic-warnings-and-night-citys-hottest-debate/23d7dbaf3d5b/episode.mp3" length="8330804" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>347</itunes:duration>
+  </item>
+  <item>
+    <title>Johnny’s Duty, Patient Snipers, and 100,133 In-Game</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/johnnys-duty-patient-snipers-and-100-133-in-game</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/johnnys-duty-patient-snipers-and-100-133-in-game</guid>
+    <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
+    <description>A Reaper reminder, the challenge of slow stealth, and one weekend player-count snapshot.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/johnnys-duty-patient-snipers-and-100-133-in-game/3120d2852259/episode.mp3" length="8239898" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>343</itunes:duration>
+  </item>
+  <item>
+    <title>A Jackie Welles Made With Pickle Juice, the Void After the Credits, and the Basilisk&#39;s Missing Cargo</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/a-jackie-welles-made-with-pickle-juice-the-void-after-the-credits-and-the</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/a-jackie-welles-made-with-pickle-juice-the-void-after-the-credits-and-the</guid>
+    <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
+    <description>This week on r/cyberpunkgame: a homemade Jackie Welles with every ingredient swapped, a player who finished the game and felt empty, and a debate over how a Militech tank counts as a cargo transport.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/a-jackie-welles-made-with-pickle-juice-the-void-after-the-credits-and-the/6436285be833/episode.mp3" length="8266856" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>344</itunes:duration>
+  </item>
+</channel>
+</rss>

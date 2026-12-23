@@ -1,0 +1,22 @@
+name: pubs outside check
+on:
+  workflow_dispatch:
+    inputs:
+      writes:
+        description: Also vote, like and subscribe with test rows
+        type: boolean
+        default: false
+permissions: {contents: read}
+jobs:
+  e2e:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install playwright==1.66.1 && playwright install --with-deps chromium-headless-shell
+      - run: python scripts/pubs_e2e.py --run "$GITHUB_RUN_NUMBER" ${{ inputs.writes && '--writes' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: shots, path: shots}

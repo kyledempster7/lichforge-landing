@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Second Life for iMacs and Two Mac App Questions | Mac Automation Lab</title>
+<meta name="description" content="Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions">
+  <link rel="alternate" type="application/rss+xml" title="Mac Automation Lab" href="https://lichforge.studio/pubs/macautomationlab/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="A Second Life for iMacs and Two Mac App Questions"><meta property="og:description" content="Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/macautomationlab/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/macautomationlab/"><img src="/pubs/static/logos/macautomationlab.webp" alt="" width="32" height="32">Mac Automation Lab</a>
+    <h1>A Second Life for iMacs and Two Mac App Questions</h1>
+<p class="lede">Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.</p>    <span class="badges"><time datetime="2026-12-10T12:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">4:55 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="295" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 4:55</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week on r/macapps, a developer offers a way to put an older iMac back to work as a display, another brings a Mac interface to Apple's container tools, and a calendar app developer asks why paying customers rarely leave ratings. The discussions move from connection choices and session states to the tricky timing of a review request.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/01.jpg" alt="A purple faceted character stands beside a monitor showing the Shortcuts icon on a warmly lit desk." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A character at a Mac Automation Lab workbench. <span><a href="https://lichforge.studio/pubs/macautomationlab/" target="_blank" rel="noopener noreferrer nofollow">Mac Automation Lab: brand art</a></span></figcaption></figure>
+<h2>Second Display Gives Older iMacs Another Screen Job</h2>
+<p><a href="https://www.reddit.com/user/Slow_Peace_1991" rel="noopener noreferrer nofollow" target="_blank">u/Slow_Peace_1991</a> introduced Second Display in <a href="https://www.reddit.com/r/macapps/comments/1yf3jj7/second_display_use_an_old_imac_as_a_display_for/" rel="noopener noreferrer nofollow" target="_blank">a post about reusing an iMac</a>. The developer says the app turns an iMac into a display for a MacBook, Mac mini, or Windows 11 PC over Thunderbolt or Wi-Fi. Out of the box, iMacs from late 2012 onward can work, while the Mac doing the work needs macOS 14 or later. The iMac needs no Apple Account, and its keyboard and mouse can control the computer being shown.</p>
+<p>Connection choice changes the picture. The developer describes Thunderbolt as lossless at 60 frames per second, while Wi-Fi and a plain USB-C cable use compression. In the developer's October tests, capture to frame ready on the iMac had a median of about 9 milliseconds over Thunderbolt. <a href="https://www.reddit.com/user/Common_Large" rel="noopener noreferrer nofollow" target="_blank">u/Common_Large</a> described using a MacBook Pro with a Dell ultrawide and two iMacs over Wi-Fi, and said the setup worked well. That experience is useful alongside the developer's measurements, though it is a different setup.</p>
+<p>The thread also surfaced a security choice. <a href="https://www.reddit.com/user/Careful_Bite311" rel="noopener noreferrer nofollow" target="_blank">u/Careful_Bite311</a> asked whether disabling FileVault for an automatic login leaves the whole disk unencrypted. The developer confirmed that it does. Second Display can instead run in the user's own account, with a normal login after a restart. For anyone considering a dedicated display iMac, that makes the convenience of going straight to the picture a decision to weigh against what is stored on the machine.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/02.jpg" alt="A purple faceted character stands on a desk beside a small monitor with a line chart." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A workbench with a small display and chip. <span><a href="https://lichforge.studio/pubs/macautomationlab/" target="_blank" rel="noopener noreferrer nofollow">Mac Automation Lab: brand art</a></span></figcaption></figure>
+<h2>iContainer Puts Apple's Container Tools in One Window</h2>
+<p><a href="https://www.reddit.com/user/nicoema81" rel="noopener noreferrer nofollow" target="_blank">u/nicoema81</a> presented <a href="https://www.reddit.com/r/macapps/comments/1yfss4g/icontainer_a_native_macos_gui_for_apples/" rel="noopener noreferrer nofollow" target="_blank">iContainer for macOS</a>, a free, open-source interface for Apple's container command-line tool. The app brings containers, images, volumes, networks, logs, and live statistics into one window. It can open a terminal inside a container and manage container machines, which the developer describes as full Linux virtual machines. An Explain button uses Apple Intelligence on the device for logs. The app requires Apple silicon and macOS 26 or later.</p>
+<p>The developer positions iContainer for people who want Apple's own runtime in a native Mac app, while noting that Docker Desktop and OrbStack are better fits for needs such as the full Docker engine or mature Compose support. iContainer can open a simple compose file, but its support is still basic. <a href="https://www.reddit.com/user/jutalkapp" rel="noopener noreferrer nofollow" target="_blank">u/jutalkapp</a> asked for a way to import a Docker Compose file to make switching easier, putting that limitation squarely in the discussion of daily use.</p>
+<p><a href="https://www.reddit.com/user/SnapState" rel="noopener noreferrer nofollow" target="_blank">u/SnapState</a> asked what happens to an open shell, log stream, or file copy if the underlying service stops. The developer said an exited shell shows a session-ended state with its exit code and a restart button. A hanging client, however, can still appear connected until the user tries something, and file copies have no timeout yet. The developer called a visible disconnected state tied to service status a fair suggestion and said they would look at adding it.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/03.jpg" alt="A purple faceted character stands on a wooden desk beside a small monitor and a chip." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A character and a quiet workbench. <span><a href="https://lichforge.studio/pubs/macautomationlab/" target="_blank" rel="noopener noreferrer nofollow">Mac Automation Lab: brand art</a></span></figcaption></figure>
+<h2>A Calendar Developer Tries to Turn Purchases Into Ratings</h2>
+<p><a href="https://www.reddit.com/user/Parking_Course_937" rel="noopener noreferrer nofollow" target="_blank">u/Parking_Course_937</a> asked <a href="https://www.reddit.com/r/macapps/comments/1ybvs6u/people_pay_for_my_app_after_the_trial_but_almost/" rel="noopener noreferrer nofollow" target="_blank">how to earn early app ratings</a>. The solo developer says the calendar app has steady downloads and that a good share of users buy Pro after a seven-day trial, yet it accumulated only about a dozen ratings over several months. The original approach was to show the native prompt after a successful moment, such as adding an appointment or benefiting from a reminder, and never on first launch.</p>
+<p><a href="https://www.reddit.com/user/ThanhDongNguyen" rel="noopener noreferrer nofollow" target="_blank">u/ThanhDongNguyen</a> suggested asking after a purchase or after a few days of use, when a paying customer has had time with the app. The suggestion also included a small in-app card linking to the review page. In a reply, the developer said the app now asks after payment and that the card for paying users is next to try. That changes the trigger from a successful calendar action to a moment more directly connected to the customer's decision to buy.</p>
+<p><a href="https://www.reddit.com/user/No-Blueberry-4658" rel="noopener noreferrer nofollow" target="_blank">u/No-Blueberry-4658</a> pointed out that the review prompt does not appear in TestFlight builds and that a request does not reveal whether the prompt actually appeared. The developer acknowledged that uncertainty and said the planned card should provide a clearer picture because it does not depend on Apple's prompt limit. <a href="https://www.reddit.com/user/influxodoxxl" rel="noopener noreferrer nofollow" target="_blank">u/influxodoxxl</a> also drew a distinction between the seconds it takes to rate an app and the larger task of writing a review.</p>
+<p>This week brought three different questions about making software useful: how an extra screen connects, how an app shows a broken session, and when a satisfied customer might leave a rating. Which of those details would make the biggest difference to your own setup?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/macapps/comments/1yf3jj7/second_display_use_an_old_imac_as_a_display_for/" rel="noopener noreferrer nofollow" target="_blank">Second Display Gives Older iMacs Another Screen Job</a>, the blog's own art (<a href="/pubs/macautomationlab/">Mac Automation Lab: brand art</a>), <a href="https://www.reddit.com/r/macapps/comments/1yfss4g/icontainer_a_native_macos_gui_for_apples/" rel="noopener noreferrer nofollow" target="_blank">iContainer Puts Apple's Container Tools in One Window</a>, the blog's own art (<a href="/pubs/macautomationlab/">Mac Automation Lab: brand art</a>), <a href="https://www.reddit.com/r/macapps/comments/1ybvs6u/people_pay_for_my_app_after_the_trial_but_almost/" rel="noopener noreferrer nofollow" target="_blank">A Calendar Developer Tries to Turn Purchases Into Ratings</a>, the blog's own art (<a href="/pubs/macautomationlab/">Mac Automation Lab: brand art</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/macautomationlab/">Mac Automation Lab</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk Mac app details with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which detail matters most to you in these Mac apps? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which detail matters most to you in these Mac apps?</legend>
+<button type="button" data-option="0"><span>A clear display connection</span><b></b></button>
+<button type="button" data-option="1"><span>Visible session status</span><b></b></button>
+<button type="button" data-option="2"><span>Well-timed rating requests</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Mac Automation Lab by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="macautomationlab" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Mac Automation Lab</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images/280ddcf78f18/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images">Mac Apps Revisit Music, Paid Upgrades, and Local AI Images</a></h3>
+<p>MacAmp brings back Winamp, Boom 3D&#39;s padlocks draw scrutiny, and Radiant Canvas expands local image tools.</p>    <span class="badges"><time datetime="2026-12-15T12:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">5:57 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach/4d0805612fac/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach">Mac Apps Put Radar, Downloads, and Saved Deals Within Reach</a></h3>
+<p>Dreadcast opens on the weather map, Firelink combines download queues, and Solitaire Sessions improves saved deals.</p>    <span class="badges"><time datetime="2026-12-13T12:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:45 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-make-time-books-and-processes-visible/d5c155cc2463/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible">Three Mac Apps Make Time, Books, and Processes Visible</a></h3>
+<p>Hikage tracks activity, Biblio shelves books, and Steg maps narrated processes.</p>    <span class="badges"><time datetime="2026-12-12T12:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:35 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-rethink-downloading-reading-and-recording" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-rethink-downloading-reading-and-recording/62ed1aad4379/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-rethink-downloading-reading-and-recording">Mac Apps Rethink Downloading, Reading, and Recording</a></h3>
+<p>BetterTorrent wraps an established engine, Aomidori opens books directly, and Umbrella captures app audio.</p>    <span class="badges"><time datetime="2026-12-09T02:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">5:15 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

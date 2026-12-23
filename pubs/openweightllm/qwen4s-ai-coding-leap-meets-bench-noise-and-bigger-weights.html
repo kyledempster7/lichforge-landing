@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qwen4’s AI Coding Leap Meets Bench Noise and Bigger Weights | Open Weight LLM</title>
+<meta name="description" content="A leaderboard jump, a nine-bug coding trial, and the extra storage behind Qwen4-35B-A3B.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights">
+  <link rel="alternate" type="application/rss+xml" title="Open Weight LLM" href="https://lichforge.studio/pubs/openweightllm/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="Qwen4’s AI Coding Leap Meets Bench Noise and Bigger Weights"><meta property="og:description" content="A leaderboard jump, a nine-bug coding trial, and the extra storage behind Qwen4-35B-A3B.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/openweightllm/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/openweightllm/"><img src="/pubs/static/logos/openweightllm.webp" alt="" width="32" height="32">Open Weight LLM</a>
+    <h1>Qwen4’s AI Coding Leap Meets Bench Noise and Bigger Weights</h1>
+<p class="lede">A leaderboard jump, a nine-bug coding trial, and the extra storage behind Qwen4-35B-A3B.</p>    <span class="badges"><time datetime="2026-12-06T14:00:00Z">Dec 6, 2026</time><span>4 min read</span><span class="audio">6:12 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="372" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:12</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week, Qwen4-35B-A3B arrived with three intertwined questions. A leaderboard image put it just above GPT-6 Luna, a private coding bench found clean fixes mixed with long hesitation, and a model-page comparison showed that the familiar 35B name now comes with substantially more data on disk. Together, the threads show why one score, one quant, or one parameter label cannot settle how a local model will behave.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/01.jpg" alt="A bar chart ranks 42 active models on an Agentic Coding Index, with Qwen4 35B-A3B at 57.2 points and GPT-6 Luna at 57.1." width="1737" height="792" loading="lazy" decoding="async"></a>
+      <figcaption>One tenth of a point started a much larger argument. <span><a href="https://www.reddit.com/r/LocalLLaMA/comments/1yck59h/that_was_a_huge_leap_qwen4_35b_exceeding_gpt6/" target="_blank" rel="noopener noreferrer nofollow">u/Informal-Trouble2183 on r/LocalLLaMA</a></span></figcaption></figure>
+<h2>Qwen4 Edges Luna on One Agentic Coding Index</h2>
+<p><a href="https://www.reddit.com/user/Informal-Trouble2183" rel="noopener noreferrer nofollow" target="_blank">u/Informal-Trouble2183</a> opened <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yck59h/that_was_a_huge_leap_qwen4_35b_exceeding_gpt6/" rel="noopener noreferrer nofollow" target="_blank">the leaderboard debate</a> with an Agentic Coding Index image showing Qwen4 35B-A3B at 57.2 points. GPT-6 Luna sits immediately behind it at 57.1, while GLM-5.3 Flash leads the visible field at 66.5. The index description says it aggregates several coding evaluations and imputes missing values from cross-benchmark covariance. That makes the picture striking, but the claimed leap rests on a composite score whose two relevant bars differ by only one tenth of a point.</p>
+<p><a href="https://www.reddit.com/user/Airocketfish" rel="noopener noreferrer nofollow" target="_blank">u/Airocketfish</a> argued that day-one tool calling on a new Qwen architecture can be rough in llama.cpp because chat templates, stop tokens, and thinking tags may not yet match a harness such as Claude Code. The suggested check was to try F16 KV cache on a bare prompt, with no harness in the loop, before blaming the weights. <a href="https://www.reddit.com/user/squngy" rel="noopener noreferrer nofollow" target="_blank">u/squngy</a> raised a related concern, saying Claude Code has caused problems for smaller models before, even while declining to claim that a different harness would make Qwen4 match GLM.</p>
+<p>The thread also supplied the most useful brake on leaderboard excitement. <a href="https://www.reddit.com/user/tu_tu_tu" rel="noopener noreferrer nofollow" target="_blank">u/tu_tu_tu</a> called a person’s own real work the only good benchmark right now. Meanwhile, <a href="https://www.reddit.com/user/oss-jiiim" rel="noopener noreferrer nofollow" target="_blank">u/oss-jiiim</a> described moving from Qwen3.8-Flash-Next at Q4 to Qwen4-35B at Q8, citing faster operation and a one-million-token context instead of 256K. That experience does not validate the composite index, but it shows why the bar chart mattered: it gave local users a reason to test whether the new model changes their own workload.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/02.jpg" alt="A dot-and-error-bar chart compares coding agents on nine private C++ and CUDA bugs, highlighting Qwen4-35B-A3B scores of 0.41 with OpenCode and 0.31 with pi." width="2000" height="1688" loading="lazy" decoding="async"></a>
+      <figcaption>The fixes were clean when the model reached them. <span><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycylh7/qwen435ba3b_as_a_coding_agent_clean_fixes_but/" target="_blank" rel="noopener noreferrer nofollow">u/FeydRowan on r/LocalLLaMA</a></span></figcaption></figure>
+<h2>Nine Real Bugs Reveal Clean Fixes and Costly Hesitation</h2>
+<p><a href="https://www.reddit.com/user/FeydRowan" rel="noopener noreferrer nofollow" target="_blank">u/FeydRowan</a> tested Qwen4-35B-A3B in <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycylh7/qwen435ba3b_as_a_coding_agent_clean_fixes_but/" rel="noopener noreferrer nofollow" target="_blank">a private nine-bug bench</a> drawn from a C++ and CUDA inference engine’s history. Each bug received three attempts, capped at 80 steps, in a sandbox with no network and no build. Claude Opus 5 judged each fix blind. The author cautioned that nine bugs are few and differences below roughly 0.15 fall within noise. On OpenCode, Qwen4 scored 0.41 with a 0.19-to-0.64 interval, near Qwen3.8-Flash-Next at 0.50 and Claude Haiku 5.5 at 0.47.</p>
+<p>The behavior behind that average was more revealing. On OpenCode, none of the 17 submitted fixes was rejected as wrong or empty, every fix compiled, and the model touched the correct file 15 times. Yet ten of 27 attempts produced no fix. Seven exhausted the 80-step allowance, two reasoned until the 32K response limit, and one stopped to ask for confirmation. Reasoning consumed 88 percent of tokens, while the median first edit arrived at step 44 rather than Flash-Next’s step 35. With pi, the score dropped to 0.31, token use and time halved, and three fixes failed to compile.</p>
+<p>The uncertainty remained central to the discussion. <a href="https://www.reddit.com/user/grumd" rel="noopener noreferrer nofollow" target="_blank">u/grumd</a> questioned how much trust to place in results with intervals spanning roughly 0.2 to 0.66 and noted that overlapping error bars prevent firm ordering. <a href="https://www.reddit.com/user/MerePotato" rel="noopener noreferrer nofollow" target="_blank">u/MerePotato</a> challenged the framing from another direction, arguing that smaller models may need extended reasoning to compensate for size. The author’s own conclusion stayed narrower: this quantization might improve with a good quantization-aware treatment, and more directive instructions or interactive use could suit a model that appears cautious rather than careless.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/03.jpg" alt="A comparison of Qwen model pages circles a 114 GB Qwen4 download, a 71.9 GB Qwen3.6 download, and model-size labels of 57B and 36B parameters." width="1748" height="868" loading="lazy" decoding="async"></a>
+      <figcaption>The familiar name no longer predicts the download size. <span><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycqyfw/why_exactly_is_qwen435ba3b_still_called_35b_when/" target="_blank" rel="noopener noreferrer nofollow">u/ZootAllures9111 on r/LocalLLaMA</a></span></figcaption></figure>
+<h2>The 35B Label Hides a Much Larger Download</h2>
+<p><a href="https://www.reddit.com/user/ZootAllures9111" rel="noopener noreferrer nofollow" target="_blank">u/ZootAllures9111</a> asked <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycqyfw/why_exactly_is_qwen435ba3b_still_called_35b_when/" rel="noopener noreferrer nofollow" target="_blank">why Qwen4 keeps the 35B name</a> when the attached model pages show a much larger package than Qwen3.6-35B-A3B. The screenshot circles 114 GB for Qwen4 and 71.9 GB for Qwen3.6. It also shows Qwen4 labeled as 57B parameters while Qwen3.6 is labeled 36B. The visual mismatch between the product name, displayed parameter total, and file size turned a naming question into a practical capacity question for anyone deciding what can fit locally.</p>
+<p><a href="https://www.reddit.com/user/Dry_Communication889" rel="noopener noreferrer nofollow" target="_blank">u/Dry_Communication889</a> explained that the added engram weights contribute little compute compared with ordinary model weights, can run from an SSD rather than RAM or VRAM, and mainly demand more disk space. <a href="https://www.reddit.com/user/nasone32" rel="noopener noreferrer nofollow" target="_blank">u/nasone32</a> added that the model can still produce coherent output with the engrams skipped entirely. Those accounts frame 35B as the underlying architecture while the extra lookup material acts more like an addition. The result is not a free lunch, but the thread’s practical distinction is clear: storage growth does not automatically imply the same growth in active compute.</p>
+<p>Reported performance varied with the storage path. <a href="https://www.reddit.com/user/Adomm1234" rel="noopener noreferrer nofollow" target="_blank">u/Adomm1234</a> saw about a five-percent speed difference between keeping N-grams on SSD and keeping them in RAM, compared with a 50-percent throughput loss from offloading one expert to RAM. <a href="https://www.reddit.com/user/grandchester" rel="noopener noreferrer nofollow" target="_blank">u/grandchester</a> reported performance roughly 2.5 times slower because of SSD streaming, underscoring that individual systems can diverge. The safest reading of the name is therefore operational: use the exact quant’s download size for capacity planning, then test whether engram placement on SSD or in memory changes speed on the machine that will run it.</p>
+<p>This week’s Qwen4 conversation moved from a one-tenth-point leaderboard edge to the messier questions that matter locally: whether the harness fits, whether a cautious agent finishes, and whether the extra data behaves well on a particular storage path. Which result would shape your choice most: the composite ranking, the clean submitted fixes, or the real download and memory arrangement?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yck59h/that_was_a_huge_leap_qwen4_35b_exceeding_gpt6/" rel="noopener noreferrer nofollow" target="_blank">Qwen4 Edges Luna on One Agentic Coding Index</a> by <a href="https://www.reddit.com/user/Informal-Trouble2183" rel="noopener noreferrer nofollow" target="_blank">u/Informal-Trouble2183</a>, <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycylh7/qwen435ba3b_as_a_coding_agent_clean_fixes_but/" rel="noopener noreferrer nofollow" target="_blank">Nine Real Bugs Reveal Clean Fixes and Costly Hesitation</a> by <a href="https://www.reddit.com/user/FeydRowan" rel="noopener noreferrer nofollow" target="_blank">u/FeydRowan</a>, <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycqyfw/why_exactly_is_qwen435ba3b_still_called_35b_when/" rel="noopener noreferrer nofollow" target="_blank">The 35B Label Hides a Much Larger Download</a> by <a href="https://www.reddit.com/user/ZootAllures9111" rel="noopener noreferrer nofollow" target="_blank">u/ZootAllures9111</a>.</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/openweightllm/">Open Weight LLM</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk Qwen4 coding with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which Qwen4 result matters most for your local setup? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which Qwen4 result matters most for your local setup?</legend>
+<button type="button" data-option="0"><span>Agentic index score</span><b></b></button>
+<button type="button" data-option="1"><span>Clean submitted fixes</span><b></b></button>
+<button type="button" data-option="2"><span>Time to first edit</span><b></b></button>
+<button type="button" data-option="3"><span>Storage and engram cost</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Open Weight LLM by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="openweightllm" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Open Weight LLM</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/how-attention-changed-the-shape-of-ai" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/how-attention-changed-the-shape-of-ai/cc8d7a4d65e6/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/how-attention-changed-the-shape-of-ai">How Attention Changed the Shape of AI</a></h3>
+<p>Sequential models, the Transformer’s attention bet, and the cost of longer sequences.</p>    <span class="badges"><time datetime="2026-12-15T18:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">5:41 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/0f75b4305274/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table">AI Model Repairs, Local Control, and a Missing Lookup Table</a></h3>
+<p>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</p>    <span class="badges"><time datetime="2026-12-13T18:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:48 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/3ca869d3cba0/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes">AI Model Updates, Old Hardware Jokes, and Suspicious Likes</a></h3>
+<p>Qwen Unbound gets a targeted update, an old graphics card inspires jokes, and Hugging Face likes face scrutiny.</p>    <span class="badges"><time datetime="2026-12-12T18:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:35 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices">AI Access Gets Squeezed Between Model Size and Hardware Prices</a></h3>
+<p>Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.</p>    <span class="badges"><time datetime="2026-12-09T03:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">6:00 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

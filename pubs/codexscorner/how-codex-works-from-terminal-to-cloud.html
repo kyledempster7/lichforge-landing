@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Codex Works From Terminal to Cloud | Codex&#39;s Corner</title>
+<meta name="description" content="A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/codexscorner/how-codex-works-from-terminal-to-cloud">
+  <link rel="alternate" type="application/rss+xml" title="Codex&#39;s Corner" href="https://lichforge.studio/pubs/codexscorner/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="How Codex Works From Terminal to Cloud"><meta property="og:description" content="A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/codexscorner/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/codexscorner/"><img src="/pubs/static/logos/codexscorner.webp" alt="" width="32" height="32">Codex&#39;s Corner</a>
+    <h1>How Codex Works From Terminal to Cloud</h1>
+<p class="lede">A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</p>    <span class="badges"><time datetime="2026-12-13T17:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">4:46 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="286" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 4:46</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>Codex brings several pieces of software engineering work into view: an agent that runs in a local terminal, a model optimized for coding, and a separate cloud environment for each task. The same record also describes a repository file that can guide the agent and the evidence returned for a user's review.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/01.jpg" alt="Thin gray curves form a symmetrical pattern on a dark olive background." width="1920" height="1008" loading="lazy" decoding="async"></a>
+      <figcaption>An abstract pattern of intersecting curves. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: The Codebase in Motion: A Field Guide to Self-Driving Codebases</a></span></figcaption></figure>
+<h2>A coding agent in the local terminal</h2>
+<p><a href="https://en.wikipedia.org/wiki/OpenAI_Codex" rel="noopener noreferrer nofollow" target="_blank">The Codex reference page</a> describes Codex as an AI coding agent developed by OpenAI for software engineering tasks, including writing code and fixing bugs. OpenAI released Codex CLI on April 16, 2025, as an open-source coding agent that runs locally in the terminal. That local setting is the starting point for understanding this part of Codex: the agent works through the terminal, where it can engage with code and command-line tasks.</p>
+<p>The CLI connects OpenAI's language models with local code and command-line tasks through a lightweight interface. The described capabilities go beyond producing code: the agent can write and edit it, execute commands, and interact with files. Those actions put the language model in contact with the materials and tasks involved in software engineering, while the terminal provides the local setting in which this CLI runs.</p>
+<p>The distinction between the model and the agent matters here. The model is connected to code and tasks through the CLI, while the agent's described work includes actions involving files and commands. Writing code is one part of that work; fixing bugs is another task named in the reference. Together, the capabilities describe a coding agent that can work with more than the text of a proposed change.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/02.jpg" alt="Soft areas of bright and pale blue blend across an abstract background." width="2400" height="903" loading="lazy" decoding="async"></a>
+      <figcaption>An abstract blue gradient. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: Terra 6.1’s Value Changes With the Work</a></span></figcaption></figure>
+<h2>The model that powered Codex at launch</h2>
+<p><a href="https://en.wikipedia.org/wiki/OpenAI_Codex" rel="noopener noreferrer nofollow" target="_blank">The Codex reference page</a> identifies codex-1 as the model that powered Codex at launch. It describes codex-1 as a version of the o3 reasoning model optimized for software engineering. That gives the launch model a specific place in the account: it supplied the model behind the agent, with an optimization tied to the kind of work the agent was developed to do.</p>
+<p>OpenAI said codex-1 was trained using reinforcement learning on real-world coding tasks in a variety of environments. The description connects the model's training to coding work and makes clear that the tasks came from more than one kind of environment. The supplied account does not detail those individual environments or tasks, so the useful fact is the scope OpenAI stated rather than a particular example.</p>
+<p>Read alongside the terminal description, the launch-model account separates two pieces of the system. Codex CLI connects language models with local code and command-line tasks, while codex-1 was the software-engineering-optimized model identified at launch. The model's training and the agent's ability to act through an interface describe different parts of the story, even though both concern the same coding work.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/03.jpg" alt="A small robot stands beside blocks and a monitor displaying a flowchart in a blue workshop." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A robot and a flowchart in a workshop. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: A Codex phone demo meets questions about reliability and access</a></span></figcaption></figure>
+<h2>Cloud tasks, repository guidance, and review</h2>
+<p><a href="https://en.wikipedia.org/wiki/OpenAI_Codex" rel="noopener noreferrer nofollow" target="_blank">The Codex reference page</a> describes a separate cloud environment for each Codex task, preloaded with the user's repository. There, the agent can read and edit files, run tests, and invoke other code-checking tools. Most tasks take between one and thirty minutes, according to the page. Codex returns command logs and test results, giving users material they can inspect to see what the agent has done.</p>
+<p>Codex can also be guided by AGENTS.md files placed within the user's repository. OpenAI describes these as text files akin to README.md, where a user can tell Codex how to navigate the codebase, which commands to run for testing, and how best to follow the project's standard practices. The file provides a place for project-specific guidance alongside the repository used for the work.</p>
+<p>The returned logs and test results make the agent's work available for inspection, but they do not replace the user's own review. OpenAI states that users must manually review and validate all agent-generated code before integration and execution. That instruction sits alongside the cloud environment's ability to run tests and other checks: the agent can produce evidence about its work, and the user still has code to review and validate.</p>
+<p>From a local terminal to a cloud task, Codex combines an agent interface, a coding-focused launch model, repository guidance, and material for human review. Which part of that workflow would you want to understand first?</p>
+<p>Image sources: <a href="https://en.wikipedia.org/wiki/OpenAI_Codex" rel="noopener noreferrer nofollow" target="_blank">A coding agent in the local terminal</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: The Codebase in Motion: A Field Guide to Self-Driving Codebases</a>), <a href="https://en.wikipedia.org/wiki/OpenAI_Codex" rel="noopener noreferrer nofollow" target="_blank">The model that powered Codex at launch</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: Terra 6.1’s Value Changes With the Work</a>), <a href="https://en.wikipedia.org/wiki/OpenAI_Codex" rel="noopener noreferrer nofollow" target="_blank">Cloud tasks, repository guidance, and review</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: A Codex phone demo meets questions about reliability and access</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/codexscorner/">Codex's Corner</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk Codex workflows with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which part of the Codex workflow would you explore first? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="codexscorner/how-codex-works-from-terminal-to-cloud" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which part of the Codex workflow would you explore first?</legend>
+<button type="button" data-option="0"><span>The terminal CLI</span><b></b></button>
+<button type="button" data-option="1"><span>The launch model</span><b></b></button>
+<button type="button" data-option="2"><span>The cloud environment</span><b></b></button>
+<button type="button" data-option="3"><span>AGENTS.md guidance</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Codex&#39;s Corner by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="codexscorner" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Codex&#39;s Corner</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/humaneval-and-the-measure-of-working-code" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/humaneval-and-the-measure-of-working-code">HumanEval and the Measure of Working Code</a></h3>
+<p>Hand-written problems, the reason for writing them, and how solutions are scored.</p>    <span class="badges"><time datetime="2026-12-15T17:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:58 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/how-github-copilot-grew-from-code-search" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/how-github-copilot-grew-from-code-search">How GitHub Copilot Grew From Code Search</a></h3>
+<p>The search plugin, the Codex model, and what an autocomplete result can tell us.</p>    <span class="badges"><time datetime="2026-12-12T17:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">4:43 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/when-ai-usage-resets-change-the-plan/6783c0394ac6/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan">When AI Usage Resets Change the Plan</a></h3>
+<p>An unexpected usage reset, a delayed chat and work merge, and conflicting AI detection results.</p>    <span class="badges"><time datetime="2026-12-09T01:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">4:31 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/ai-tests-meet-real-world-doubts" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/ai-tests-meet-real-world-doubts/8c03c8f1ba85/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/ai-tests-meet-real-world-doubts">AI Tests Meet Real-World Doubts</a></h3>
+<p>A cyber-range sweep, a disputed subscription comparison, and Codex cast as an intergalactic bureaucrat.</p>    <span class="badges"><time datetime="2026-12-06T15:00:00Z">Dec 6, 2026</time><span>4 min read</span><span class="audio">5:19 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

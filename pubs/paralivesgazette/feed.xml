@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Paralives Gazette</title>
+  <link>https://lichforge.studio/pubs/paralivesgazette/</link>
+  <atom:link href="https://lichforge.studio/pubs/paralivesgazette/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Paralives Gazette.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/paralivesgazette.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Family Histories and a Townhouse With a Tricky Grid</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Beau&#39;s growing family, an affordable townhouse, and a Lawson family portrait.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid/6cb318a4de6a/episode.mp3" length="6497635" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>270</itunes:duration>
+  </item>
+  <item>
+    <title>No Grid Required: Building in Paralives</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/no-grid-required-building-in-paralives</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/no-grid-required-building-in-paralives</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Build Mode&#39;s scope, freely placed walls, and floors with changing heights.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/no-grid-required-building-in-paralives/59f1c35320bb/episode.mp3" length="6914550" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>288</itunes:duration>
+  </item>
+  <item>
+    <title>A Paralives Portrait, Plants in Progress, and a Development Debate</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/a-paralives-portrait-plants-in-progress-and-a-development-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/a-paralives-portrait-plants-in-progress-and-a-development-debate</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A character portrait, a houseplant pack, and different views on the game&#39;s priorities.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/a-paralives-portrait-plants-in-progress-and-a-development-debate/5cd5a2a8bf8f/episode.mp3" length="7293847" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>303</itunes:duration>
+  </item>
+  <item>
+    <title>New Neighbors and Two Places Full of Personality</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/new-neighbors-and-two-places-full-of-personality</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/new-neighbors-and-two-places-full-of-personality</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A townie family’s names, a seaside restaurant build, and a colorful bed nook.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/new-neighbors-and-two-places-full-of-personality/982c0a8a6103/episode.mp3" length="7707000" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>321</itunes:duration>
+  </item>
+  <item>
+    <title>Inside the Paramaker: From Appearance to Identity</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/inside-the-paramaker-from-appearance-to-identity</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/inside-the-paramaker-from-appearance-to-identity</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>The character editor, precise color choices, and a shared body frame with gender-neutral clothing.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/inside-the-paramaker-from-appearance-to-identity/148795571333/episode.mp3" length="7322060" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>305</itunes:duration>
+  </item>
+  <item>
+    <title>Porch Frustration Meets a Grown-Up Baby and November Hopes</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/porch-frustration-meets-a-grown-up-baby-and-november-hopes</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/porch-frustration-meets-a-grown-up-baby-and-november-hopes</guid>
+    <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A broken build, an adult-looking newborn, and enthusiasm for the major update shape this week.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/porch-frustration-meets-a-grown-up-baby-and-november-hopes/7508cd2a33e2/episode.mp3" length="8478134" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>353</itunes:duration>
+  </item>
+  <item>
+    <title>A Horse Household, a Locked Awards Thread, and a Vanishing Bathtub</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/a-horse-household-a-locked-awards-thread-and-a-vanishing-bathtub</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/a-horse-household-a-locked-awards-thread-and-a-vanishing-bathtub</guid>
+    <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A strange new family, an awards debate, and a toddler who takes the tub.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/a-horse-household-a-locked-awards-thread-and-a-vanishing-bathtub/74d5bcf951a4/episode.mp3" length="7598539" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>316</itunes:duration>
+  </item>
+  <item>
+    <title>Small Batch Blooms as Patch 0.1.10 Smooths the Town</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/small-batch-blooms-as-patch-0-1-10-smooths-the-town</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/small-batch-blooms-as-patch-0-1-10-smooths-the-town</guid>
+    <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
+    <description>A garden discovery, a wide-ranging patch, and a harvest mod that opens its own shop.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/small-batch-blooms-as-patch-0-1-10-smooths-the-town/04bd27e89538/episode.mp3" length="9090654" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>378</itunes:duration>
+  </item>
+  <item>
+    <title>Paralives Players Ask for Paras With Personality, Plus Walter in the Oven and a Baby Named Dahlia</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/paralives-players-ask-for-paras-with-personality-plus-walter-in-the-oven-and-a</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/paralives-players-ask-for-paras-with-personality-plus-walter-in-the-oven-and-a</guid>
+    <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
+    <description>Why two screenshots of a bright bedroom set off a long talk about live mode, what a modder came back to after patching a bug, and how one player returned after a month away for a growing family.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/paralives-players-ask-for-paras-with-personality-plus-walter-in-the-oven-and-a/716bd736c002/episode.mp3" length="8253690" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>343</itunes:duration>
+  </item>
+</channel>
+</rss>

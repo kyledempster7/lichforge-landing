@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Builders Reconsider What Agents Leave Visible | Ai_tamers</title>
+<meta name="description" content="Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible">
+  <link rel="alternate" type="application/rss+xml" title="Ai_tamers" href="https://lichforge.studio/pubs/aitamers/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="AI Builders Reconsider What Agents Leave Visible"><meta property="og:description" content="Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/aitamers/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/aitamers/"><img src="/pubs/static/logos/aitamers.webp" alt="" width="32" height="32">Ai_tamers</a>
+    <h1>AI Builders Reconsider What Agents Leave Visible</h1>
+<p class="lede">Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</p>    <span class="badges"><time datetime="2026-12-13T15:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">6:12 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="372" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:12</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week on r/AI_Agents, three builders examine what happens between an instruction and a result: a generated loop can hide skipped work, a manager must route tasks and review patches, and a knowledge graph needs a way to expose stale notes.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/01.jpg" alt="Two people work beside a robot, a laptop, and a board showing an upward-trending chart." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>People and a robot work beside a chart. <span><a href="https://lichforge.studio/pubs/aitamers/" target="_blank" rel="noopener noreferrer nofollow">Ai tamers: Claude Agents Judge Claude Agents, Penombra Goes Cross-Platform, and an Upstream Outage Hits Claude Code</a></span></figcaption></figure>
+<h2>Copilot's generated loops move the review inside the program</h2>
+<p><a href="https://www.reddit.com/user/shoumikgoswami" rel="noopener noreferrer nofollow" target="_blank">u/shoumikgoswami</a> argues in <a href="https://www.reddit.com/r/AI_Agents/comments/1yi1jtf/copilot_can_now_write_the_loop_of_tool_calls/" rel="noopener noreferrer nofollow" target="_blank">a discussion of Copilot's tool loops</a> that the interesting change is what becomes harder to see. The post says Copilot can write a short JavaScript program that chains tool calls, loops through items, filters output, and returns a result. That can reduce round trips and context noise, but it also means the reviewer may see the shape of the program and its ending instead of watching each intermediate step as a separate model turn.</p>
+<p>The poster distinguishes permission from visibility: the described environment restricts direct filesystem, network, and shell access, while individual tool calls still go through normal permission prompts and sandbox settings. <a href="https://www.reddit.com/user/False_Expression_195" rel="noopener noreferrer nofollow" target="_blank">u/False_Expression_195</a> suggests a manifest recording tools, rows in and out, filters, and the stop reason, checked against a plan declared before execution. The proposed check would also flag a source named in the request but never touched, instead of treating the loop's own record as proof that it covered everything.</p>
+<p><a href="https://www.reddit.com/user/uncoil-dev" rel="noopener noreferrer nofollow" target="_blank">u/uncoil-dev</a> would review the generated loop as a small program and test normal, empty, error, and huge-result cases, with a call cap and step logs. <a href="https://www.reddit.com/user/AgentEmbassy" rel="noopener noreferrer nofollow" target="_blank">u/AgentEmbassy</a> highlights another risk when calls have side effects: recording progress before a call can skip work after a crash, while recording it afterward can repeat work. The proposed stronger approach uses a stable idempotency key where supported, separate intent and completion records, and an explicit choice for uncertain items.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/02.jpg" alt="A person and a robot sit across a table while holding a card between them, with trays on the table." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A person and a robot share a card across a table. <span><a href="https://lichforge.studio/pubs/aitamers/" target="_blank" rel="noopener noreferrer nofollow">Ai tamers: Claude Builders Are Moving From Demos to Systems</a></span></figcaption></figure>
+<h2>A multi-model manager gets scrutiny over context and review</h2>
+<p><a href="https://www.reddit.com/user/Fo0rte" rel="noopener noreferrer nofollow" target="_blank">u/Fo0rte</a> describes <a href="https://www.reddit.com/r/AI_Agents/comments/1yhq875/feedback_on_my_multiagent_architecture_opus_as_a/" rel="noopener noreferrer nofollow" target="_blank">a desktop orchestration architecture</a> built after routine work consumed a five-hour Claude usage window. The wrapper, called ClaudeOS, separates management from execution. A manager reads a compact project snapshot and returns structured actions rather than editing files. Sonnet handles routine transitions, while Opus is reserved for moments such as kickoff, failed tasks, user replies, and ambiguous decisions. The manager chooses an engine and model for each assignment based on the task and remaining quota.</p>
+<p>The proposed routes include DeepSeek for coding and tests, Gemini for large-context work and second opinions, Codex or local models for short tasks, and Claude for architecture, difficult debugging, and final review. Code changes trigger a mandatory review before a task can be marked done. <a href="https://www.reddit.com/user/AgentYurt" rel="noopener noreferrer nofollow" target="_blank">u/AgentYurt</a> recommends giving each worker a focused contract: the task, affected files, relevant conventions, and required tests. The concern is that a worker may guess a convention it was never shown, even when the handoff is otherwise compact.</p>
+<p><a href="https://www.reddit.com/user/Many-Salamander-4432" rel="noopener noreferrer nofollow" target="_blank">u/Many-Salamander-4432</a> asks whether a passing review still applies if related code changes during review, suggesting that the verdict carry the revision and test evidence and be reopened when the revision changes. The same comment separates transport failures from requested code changes. <a href="https://www.reddit.com/user/xapep" rel="noopener noreferrer nofollow" target="_blank">u/xapep</a> favors deterministic fallback after repeated failures and accounting for retries by task. In a reply, Fo0rte says a hard two-strike cap and a structured task contract are changes worth implementing.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/03.jpg" alt="A person and a robot stand beside a whiteboard displaying a branching diagram." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A person and a robot work beside a branching diagram. <span><a href="https://lichforge.studio/pubs/aitamers/" target="_blank" rel="noopener noreferrer nofollow">Ai tamers: Claude Builders Are Moving From Demos to Systems</a></span></figcaption></figure>
+<h2>Engram checks whether an agent's notes have gone stale</h2>
+<p><a href="https://www.reddit.com/user/OkPiglet378" rel="noopener noreferrer nofollow" target="_blank">u/OkPiglet378</a> introduces <a href="https://www.reddit.com/r/AI_Agents/comments/1yhc09s/i_opensourced_engram_an_agentmaintained_markdown/" rel="noopener noreferrer nofollow" target="_blank">Engram, a Markdown knowledge graph</a>, as a response to source material changing while compiled notes remain confidently wrong. The Python command-line tool uses a Git-tracked Markdown directory as its source of truth, with separate areas for sources, research, canonical wiki pages, and archives. The poster also describes checks for links, schemas, source hashes, duplicate entities, and claim line spans, along with code-enforced write and access controls.</p>
+<p>The post describes optional search indexes, isolated consolidation work, and integrations for Claude Code, OpenCode, and Google Antigravity. It also gives the project a boundary: the author says plain grep wins for simple single-fact lookups and fast-changing source code, while Engram is aimed at work such as decision provenance and cross-source synthesis. The distinction matters because the post presents a benchmark against grep as a way to ask whether a knowledge graph earns its place on a particular corpus.</p>
+<p><a href="https://www.reddit.com/user/kantorcodes1" rel="noopener noreferrer nofollow" target="_blank">u/kantorcodes1</a> asks what happens to wiki pages when a source hash changes, pointing out that a wrong note can look like a good one until an agent acts on it. OkPiglet378 replies that validation is deterministic and read-only: it checks whole-source and claim line-span hashes, reports mismatches, and does not silently rewrite canonical pages. <a href="https://www.reddit.com/user/OpenDKG" rel="noopener noreferrer nofollow" target="_blank">u/OpenDKG</a> supports enforcing source immutability and write gates in code, where those boundaries do not depend solely on prompt instructions.</p>
+<p>This week, the common question is what evidence survives an agent's work: a loop's record, a review tied to a revision, or a warning that a source has changed. Which piece of evidence would make the biggest difference in your own workflow?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/AI_Agents/comments/1yi1jtf/copilot_can_now_write_the_loop_of_tool_calls/" rel="noopener noreferrer nofollow" target="_blank">Copilot's generated loops move the review inside the program</a>, the blog's own art (<a href="/pubs/aitamers/">Ai tamers: Claude Agents Judge Claude Agents, Penombra Goes Cross-Platform, and an Upstream Outage Hits Claude Code</a>), <a href="https://www.reddit.com/r/AI_Agents/comments/1yhq875/feedback_on_my_multiagent_architecture_opus_as_a/" rel="noopener noreferrer nofollow" target="_blank">A multi-model manager gets scrutiny over context and review</a>, the blog's own art (<a href="/pubs/aitamers/">Ai tamers: Claude Builders Are Moving From Demos to Systems</a>), <a href="https://www.reddit.com/r/AI_Agents/comments/1yhc09s/i_opensourced_engram_an_agentmaintained_markdown/" rel="noopener noreferrer nofollow" target="_blank">Engram checks whether an agent's notes have gone stale</a>, the blog's own art (<a href="/pubs/aitamers/">Ai tamers: Claude Builders Are Moving From Demos to Systems</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/aitamers/">Ai_tamers</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk agent review with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which evidence would you prioritize for an agent workflow? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="aitamers/ai-builders-reconsider-what-agents-leave-visible" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which evidence would you prioritize for an agent workflow?</legend>
+<button type="button" data-option="0"><span>A loop&#39;s execution manifest</span><b></b></button>
+<button type="button" data-option="1"><span>Review tied to a revision</span><b></b></button>
+<button type="button" data-option="2"><span>Source-change warnings</span><b></b></button>
+<button type="button" data-option="3"><span>A task-specific contract</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Ai_tamers by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="aitamers" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Ai_tamers</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/what-makes-an-ai-agent-an-agent" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/what-makes-an-ai-agent-an-agent/7754a45af54a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/what-makes-an-ai-agent-an-agent">What Makes an AI Agent an Agent?</a></h3>
+<p>A broad definition, rational action, and the classic kinds of agents.</p>    <span class="badges"><time datetime="2026-12-15T15:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:53 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-workflows-seek-a-clearer-view/2f01d6c9b9c9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view">AI Agent Workflows Seek a Clearer View</a></h3>
+<p>Agent status alerts, shared development plans, and filtering team tasks.</p>    <span class="badges"><time datetime="2026-12-12T15:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:59 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agents-get-tested-at-the-handoff" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-get-tested-at-the-handoff/f4ca569e983a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agents-get-tested-at-the-handoff">AI Agents Get Tested at the Handoff</a></h3>
+<p>A two-model workflow, coding agents for business operations, and a vendor setup benchmark.</p>    <span class="badges"><time datetime="2026-12-10T15:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">5:29 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agents-confront-memory-messaging-and-sandbox-boundaries" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-confront-memory-messaging-and-sandbox-boundaries/b43c338f2776/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agents-confront-memory-messaging-and-sandbox-boundaries">AI Agents Confront Memory, Messaging and Sandbox Boundaries</a></h3>
+<p>A local assistant&#39;s memory tests, direct agent messaging, and the limits of coding-agent sandboxes.</p>    <span class="badges"><time datetime="2026-12-08T23:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">5:46 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

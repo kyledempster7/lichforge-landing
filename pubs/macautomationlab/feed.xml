@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Mac Automation Lab</title>
+  <link>https://lichforge.studio/pubs/macautomationlab/</link>
+  <atom:link href="https://lichforge.studio/pubs/macautomationlab/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Mac Automation Lab.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/macautomationlab.jpg"/>
+  <itunes:category text="Technology"></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Mac Apps Revisit Music, Paid Upgrades, and Local AI Images</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>MacAmp brings back Winamp, Boom 3D&#39;s padlocks draw scrutiny, and Radiant Canvas expands local image tools.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images/280ddcf78f18/episode.mp3" length="8577818" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>357</itunes:duration>
+  </item>
+  <item>
+    <title>Mac Apps Put Radar, Downloads, and Saved Deals Within Reach</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Dreadcast opens on the weather map, Firelink combines download queues, and Solitaire Sessions improves saved deals.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach/4d0805612fac/episode.mp3" length="8291934" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>345</itunes:duration>
+  </item>
+  <item>
+    <title>Three Mac Apps Make Time, Books, and Processes Visible</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/three-mac-apps-make-time-books-and-processes-visible</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Hikage tracks activity, Biblio shelves books, and Steg maps narrated processes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-make-time-books-and-processes-visible/d5c155cc2463/episode.mp3" length="8044920" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>335</itunes:duration>
+  </item>
+  <item>
+    <title>A Second Life for iMacs and Two Mac App Questions</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/episode.mp3" length="7101377" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>295</itunes:duration>
+  </item>
+  <item>
+    <title>Mac Apps Rethink Downloading, Reading, and Recording</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-rethink-downloading-reading-and-recording</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-rethink-downloading-reading-and-recording</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>BetterTorrent wraps an established engine, Aomidori opens books directly, and Umbrella captures app audio.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-rethink-downloading-reading-and-recording/62ed1aad4379/episode.mp3" length="7584121" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>315</itunes:duration>
+  </item>
+  <item>
+    <title>Mac Apps Narrow the View to Keep Work Moving</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving</guid>
+    <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Container visualizes Apple’s runtime, Rawmatic joins photo culling with editing, and UnTask foregrounds one action.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/episode.mp3" length="8603522" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>358</itunes:duration>
+  </item>
+  <item>
+    <title>Local Mac Apps Organize Days, References, and Books</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/local-mac-apps-organize-days-references-and-books</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/local-mac-apps-organize-days-references-and-books</guid>
+    <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Karu unifies daily planning, Resurf gathers inspiration, and Koona Books manages local reading libraries.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/local-mac-apps-organize-days-references-and-books/4e3017636792/episode.mp3" length="8501959" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>354</itunes:duration>
+  </item>
+  <item>
+    <title>Mac Apps Make Weather, Tasks, and Camera Control More Direct</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-make-weather-tasks-and-camera-control-more-direct</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-make-weather-tasks-and-camera-control-more-direct</guid>
+    <pubDate>Sun, 29 Nov 2026 13:00:00 +0000</pubDate>
+    <description>Alerua renders storms in 3D, Watermelist sorts spoken thoughts, and Camerture tunes every camera.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-make-weather-tasks-and-camera-control-more-direct/0104cd6e89ad/episode.mp3" length="9288767" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>387</itunes:duration>
+  </item>
+  <item>
+    <title>Three Mac Apps Reveal Their Boundaries</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/three-mac-apps-reveal-their-boundaries</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/three-mac-apps-reveal-their-boundaries</guid>
+    <pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
+    <description>Ports traces local servers, SoundMarshal shapes Mac audio, and BookShelves organizes ebook libraries.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/episode.mp3" length="9173410" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>382</itunes:duration>
+  </item>
+  <item>
+    <title>RafiBase Pitches a Pay-Once Personal Database That Claude Can Read</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/rafibase-pitches-a-pay-once-personal-database-that-claude-can-read</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/rafibase-pitches-a-pay-once-personal-database-that-claude-can-read</guid>
+    <pubDate>Thu, 26 Nov 2026 13:00:00 +0000</pubDate>
+    <description>Plus popCalendar&#39;s working-day count in Terminal and Unclutter 2.3&#39;s 22 new Shortcuts actions</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/rafibase-pitches-a-pay-once-personal-database-that-claude-can-read/8a91236d3819/episode.mp3" length="8591610" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>357</itunes:duration>
+  </item>
+</channel>
+</rss>

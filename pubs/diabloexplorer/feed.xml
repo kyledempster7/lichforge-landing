@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Diablo Explorer</title>
+  <link>https://lichforge.studio/pubs/diabloexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/diabloexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The Diablo Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/diabloexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>A Diablo Book Haul and Two Kinds of Luck</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/a-diablo-book-haul-and-two-kinds-of-luck</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/a-diablo-book-haul-and-two-kinds-of-luck</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Dollarama lore books, a mysterious Horadric Coin, and a hotfix with mixed reactions.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/a-diablo-book-haul-and-two-kinds-of-luck/6d34cb873f00/episode.mp3" length="7903859" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>Duriel&#39;s Chamber and the Weight of Pain</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/duriels-chamber-and-the-weight-of-pain</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/duriels-chamber-and-the-weight-of-pain</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Entering the chamber, Duriel&#39;s punishment, and the fight that makes him feared.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/duriels-chamber-and-the-weight-of-pain/a3b8d81d8eb0/episode.mp3" length="7355915" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>306</itunes:duration>
+  </item>
+  <item>
+    <title>A Mysterious Helper and Two Gear Questions</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/a-mysterious-helper-and-two-gear-questions</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/a-mysterious-helper-and-two-gear-questions</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A Warlock companion, Mythic transfiguration, and a midseason wishlist.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/a-mysterious-helper-and-two-gear-questions/a66e678fc189/episode.mp3" length="7338360" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>305</itunes:duration>
+  </item>
+  <item>
+    <title>The Butcher&#39;s Fair Fight, a Skeptical Newcomer, and a Season-Start Steam Spike</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/the-butchers-fair-fight-a-skeptical-newcomer-and-a-season-start-steam-spike</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/the-butchers-fair-fight-a-skeptical-newcomer-and-a-season-start-steam-spike</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description>The Butcher as the model monster, a newcomer asking for a reason to play, and Tyrael&#39;s Gambit lighting up Steam.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/the-butchers-fair-fight-a-skeptical-newcomer-and-a-season-start-steam-spike/09efbfcfca6a/episode.mp3" length="7903859" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>Hardcore Crowns, Eternal Laboratories, and the Season 16 Trust Test</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/hardcore-crowns-eternal-laboratories-and-the-season-16-trust-test</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/hardcore-crowns-eternal-laboratories-and-the-season-16-trust-test</guid>
+    <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Two hardcore ladder wins, Eternal build testing, and doubts about preseason rankings.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/hardcore-crowns-eternal-laboratories-and-the-season-16-trust-test/45d0840f0daf/episode.mp3" length="7875647" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>328</itunes:duration>
+  </item>
+  <item>
+    <title>Fishing, Login Limbo, and a Quintillion-Damage Farewell</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/fishing-login-limbo-and-a-quintillion-damage-farewell</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/fishing-login-limbo-and-a-quintillion-damage-farewell</guid>
+    <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Ashava’s pool inspires anglers, a five-minute queue refuses to end, and one warlock chases a colossal hit.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/fishing-login-limbo-and-a-quintillion-damage-farewell/24c0a3afc4ba/episode.mp3" length="8412933" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>350</itunes:duration>
+  </item>
+  <item>
+    <title>The White Marquis, Two Red Sermons, and an AI Thumbnail Fight</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/the-white-marquis-two-red-sermons-and-an-ai-thumbnail-fight</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/the-white-marquis-two-red-sermons-and-an-ai-thumbnail-fight</guid>
+    <pubDate>Sat, 28 Nov 2026 13:00:00 +0000</pubDate>
+    <description>A rare cow drop, a Zealot sword decision, and a Warlock build buried beneath an AI argument.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/the-white-marquis-two-red-sermons-and-an-ai-thumbnail-fight/4fbd19e7d813/episode.mp3" length="8524529" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>355</itunes:duration>
+  </item>
+  <item>
+    <title>A Five Greater Affix Hammerdin Chest, the Season 16 Necromancer Argument, and an Island Next to Gea Kul</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/a-five-greater-affix-hammerdin-chest-the-season-16-necromancer-argument-and-an</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/a-five-greater-affix-hammerdin-chest-the-season-16-necromancer-argument-and-an</guid>
+    <pubDate>Thu, 26 Nov 2026 13:00:00 +0000</pubDate>
+    <description>This week on r/diablo4: an Armor of Interdiction that landed five greater affixes three different ways, a clip calling the Necromancer the worst class, and a map question with a cow for an answer.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/a-five-greater-affix-hammerdin-chest-the-season-16-necromancer-argument-and-an/555468881106/episode.mp3" length="8524529" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>355</itunes:duration>
+  </item>
+  <item>
+    <title>Poison Rolls, Stubborn Cubes, and Sanctuary’s Custody Battle</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/poison-rolls-stubborn-cubes-and-sanctuarys-custody-battle</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/poison-rolls-stubborn-cubes-and-sanctuarys-custody-battle</guid>
+    <pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
+    <description>A rare poison affix, an uncooperative rune recipe, and a family feud recast as Diablo.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/poison-rolls-stubborn-cubes-and-sanctuarys-custody-battle/6722cbfbc2d3/episode.mp3" length="8927649" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>371</itunes:duration>
+  </item>
+</channel>
+</rss>

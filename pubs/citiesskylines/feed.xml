@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Cities Skylines Explorer</title>
+  <link>https://lichforge.studio/pubs/citiesskylines/</link>
+  <atom:link href="https://lichforge.studio/pubs/citiesskylines/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from Cities Skylines Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/citiesskylines.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 08 Dec 2026 23:00:00 +0000</lastBuildDate>
+  <item>
+    <title>A Santa Monica-Style Pier, a Riverside Rail Corridor and a City Out of Nodes</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/a-santa-monica-style-pier-a-riverside-rail-corridor-and-a-city-out-of-nodes</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/a-santa-monica-style-pier-a-riverside-rail-corridor-and-a-city-out-of-nodes</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description>An amusement pier built with the new DLC, a rail yard that passes for satellite imagery, and a full map that hit the limit.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/a-santa-monica-style-pier-a-riverside-rail-corridor-and-a-city-out-of-nodes/4e285fe4874b/episode.mp3" length="8537068" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>355</itunes:duration>
+  </item>
+  <item>
+    <title>Stadium Parking, Airport Industry and a Retro-Future Skyline</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/stadium-parking-airport-industry-and-a-retro-future-skyline</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/stadium-parking-airport-industry-and-a-retro-future-skyline</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A debated football complex, an airport-edge industrial district and an Art Deco city seeking a name.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/stadium-parking-airport-industry-and-a-retro-future-skyline/50babbc6e9ca/episode.mp3" length="8113883" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>338</itunes:duration>
+  </item>
+  <item>
+    <title>Realism Runs on Rails, Details and Bridges</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/realism-runs-on-rails-details-and-bridges</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/realism-runs-on-rails-details-and-bridges</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A transit-rich city, an elevated deli scene and a Pittsburgh-inspired magnum opus.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/realism-runs-on-rails-details-and-bridges/7164dd21c77b/episode.mp3" length="9019810" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>375</itunes:duration>
+  </item>
+</channel>
+</rss>

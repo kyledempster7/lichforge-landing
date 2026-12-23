@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI Bans Training Rivals on Its Models, ChatGPT Work Loses Local Mode and a Codex Chat Runs Out of Room | Codex&#39;s Corner</title>
+<meta name="description" content="Codex&#39;s Corner on a usage rule against helping rival labs train, a missing Local / Cloud selector, and how r/OpenAI would rescue a Codex run that hit its length limit">
+  <link rel="canonical" href="https://lichforge.studio/pubs/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a">
+  <link rel="alternate" type="application/rss+xml" title="Codex&#39;s Corner" href="https://lichforge.studio/pubs/codexscorner/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="OpenAI Bans Training Rivals on Its Models, ChatGPT Work Loses Local Mode and a Codex Chat Runs Out of Room"><meta property="og:description" content="Codex&#39;s Corner on a usage rule against helping rival labs train, a missing Local / Cloud selector, and how r/OpenAI would rescue a Codex run that hit its length limit">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/codexscorner/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/codexscorner/"><img src="/pubs/static/logos/codexscorner.webp" alt="" width="32" height="32">Codex&#39;s Corner</a>
+    <h1>OpenAI Bans Training Rivals on Its Models, ChatGPT Work Loses Local Mode and a Codex Chat Runs Out of Room</h1>
+<p class="lede">Codex&#39;s Corner on a usage rule against helping rival labs train, a missing Local / Cloud selector, and how r/OpenAI would rescue a Codex run that hit its length limit</p>    <span class="badges"><time datetime="2026-11-26T15:00:00Z">Nov 26, 2026</time><span>6 min read</span><span class="audio">5:53 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="353" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 5:53</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week on r/OpenAI, three threads were about the rules and limits around the tools, not the models themselves. One shared a write-up saying OpenAI now bans using its models to help train rivals, even for sorting data, and the comments split between copyright jokes and a real argument about distillation. Another asked where the Local / Cloud selector went in ChatGPT Work, and the answers kept pointing back to Codex. The third was a Codex run on a video edit that hit the conversation's maximum length after a few minutes, and the replies turned into a small guide to handoffs.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/01.jpg" alt="The link card from the shared MACCUS article: a bar chart headed GPT&#39;s hidden reasoning, 54% of extraction attacks worked, now 0.2%, comparing GPT-6 Astra with original safeguards against GPT-6.2 Astra with updated safeguards" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>The link card from the article the thread shared, credited to MACCUS. <span><a href="https://www.reddit.com/r/OpenAI/comments/1y1r7pz/openai_bans_using_its_ai_to_help_train_rivals/" target="_blank" rel="noopener noreferrer nofollow">Image: OpenAI bans using its AI to help train rivals. Even sorting data counts. / MACCUS</a></span></figcaption></figure>
+<h2>OpenAI Says Its Models Can't Help Train Rivals, Even by Sorting Data</h2>
+<p>A poster named <a href="https://www.reddit.com/user/mawcopolow" rel="noopener noreferrer nofollow" target="_blank">u/mawcopolow</a> shared an article in <a href="https://www.reddit.com/r/OpenAI/comments/1y1r7pz/openai_bans_using_its_ai_to_help_train_rivals/" rel="noopener noreferrer nofollow" target="_blank">the training-rivals thread on r/OpenAI</a> under its own headline: &quot;OpenAI bans using its AI to help train rivals. Even sorting data counts.&quot; The poster added one line of their own, &quot;I wonder how well the filter will work,&quot; and that question about enforcement ran under the whole thread. The link card's chart is about extraction attacks on Astra's hidden reasoning, and a poster named <a href="https://www.reddit.com/user/EGarrett28" rel="noopener noreferrer nofollow" target="_blank">u/EGarrett28</a> admitted to first reading its subtitle as attacks &quot;avenged&quot; across six attacker models.</p>
+<p>The top replies went for irony. A poster named <a href="https://www.reddit.com/user/HaloWatcher" rel="noopener noreferrer nofollow" target="_blank">u/HaloWatcher</a> wrote, &quot;Closed AI at it again,&quot; and <a href="https://www.reddit.com/user/Zerschmetterding" rel="noopener noreferrer nofollow" target="_blank">u/Zerschmetterding</a> called it an interesting stance for a company that was created from blatant copyright infringement. A poster named <a href="https://www.reddit.com/user/NeoliberalSocialist" rel="noopener noreferrer nofollow" target="_blank">u/NeoliberalSocialist</a> pushed back: training on copyrighted material made something of an entirely different nature, which that poster called transformative, while distillation tries to make a product of the same nature. That reply drew a negative score and a quick &quot;lmao&quot; from <a href="https://www.reddit.com/user/mega_dario" rel="noopener noreferrer nofollow" target="_blank">u/mega_dario</a>.</p>
+<p>The longer argument came from <a href="https://www.reddit.com/user/vplatt" rel="noopener noreferrer nofollow" target="_blank">u/vplatt</a>, who didn't see much import for actual users but said there is a fine line between protecting your own IP and trying to suppress competition, and the original poster replied that the second half might be what's happening, depending on the filters. In vplatt's view, the models affected most are Qwen, DeepSeek and Phi, and OpenAI is shooting itself in the foot by weaning those teams off its models early. A poster named <a href="https://www.reddit.com/user/TheAwesomeAcademic" rel="noopener noreferrer nofollow" target="_blank">u/TheAwesomeAcademic</a> said it is too late to end distillation, that labs will pivot to distilling Google, and that companies were distilling GPT-4 when it first came out. When <a href="https://www.reddit.com/user/Deciheximal144" rel="noopener noreferrer nofollow" target="_blank">u/Deciheximal144</a> put the word &quot;attack&quot; in quotes, vplatt allowed some shades of gray: distillation is expensive in server resources, but defenses like these may end up interfering with day-to-day use, and blocking it completely is probably impossible. Our read, from that exchange: for people building with Codex, the open question is the one the poster asked, how a filter tells data sorting for a rival apart from ordinary work.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/02.jpg" alt="A screenshot of the ChatGPT desktop app&#39;s Work tab, with the prompt What should we work on, a Work with ChatGPT box set to GPT-6.2 Sol Light, and only Choose project, Files and Plugins below it" width="1794" height="1334" loading="lazy" decoding="async"></a>
+      <figcaption>The new Work chat screen the poster shared, with no Local / Cloud selector in sight. <span><a href="https://www.reddit.com/r/OpenAI/comments/1y2oyl0/local_cloud_selector_missing_in_chatgpt_work_on/" target="_blank" rel="noopener noreferrer nofollow">u/Inevitable_Truth5200 on r/OpenAI</a></span></figcaption></figure>
+<h2>The Local / Cloud Selector Disappears From ChatGPT Work on Desktop</h2>
+<p>A poster named <a href="https://www.reddit.com/user/Inevitable_Truth5200" rel="noopener noreferrer nofollow" target="_blank">u/Inevitable_Truth5200</a> asked in <a href="https://www.reddit.com/r/OpenAI/comments/1y2oyl0/local_cloud_selector_missing_in_chatgpt_work_on/" rel="noopener noreferrer nofollow" target="_blank">the Local / Cloud thread on r/OpenAI</a> where the switch had gone. On the latest ChatGPT desktop app for macOS, starting a new Work chat no longer offers the Local / Cloud selector, so the poster can't choose On your computer. The new chat screen still shows Choose project, Files and Plugins, and the poster had found recent reports of the same thing on Windows. Did the selector move, or is it a bug?</p>
+<p>Others had it too. A poster named <a href="https://www.reddit.com/user/MrVilborg" rel="noopener noreferrer nofollow" target="_blank">u/MrVilborg</a> said it worked fine before November 21, and the original poster explained why it hurts: chats now default to the cloud, and in a cloud chat none of the attachments get recognized. A poster named <a href="https://www.reddit.com/user/AirportEither2456" rel="noopener noreferrer nofollow" target="_blank">u/AirportEither2456</a>, on macOS version 26.1117.41037, said that even with Full Access enabled, new Work chats run with restricted sandbox permissions, and SSH connections and Git pull and push to a self-hosted Forgejo instance are blocked. Switching to Codex on the same machine works perfectly, that poster said. Another commenter was simply busy swearing at the bot.</p>
+<p>The replies kept landing on Codex. A poster named <a href="https://www.reddit.com/user/Michael_Jeffords" rel="noopener noreferrer nofollow" target="_blank">u/Michael_Jeffords</a> said that if it vanished around the 21st on both Mac and Windows, it smells like a server-side flag change, so a reinstall probably won't bring it back, while Codex still runs local and reads the project folder directly, which also skips the attachment problem. A poster named <a href="https://www.reddit.com/user/Stock-Resolution-842" rel="noopener noreferrer nofollow" target="_blank">u/Stock-Resolution-842</a> went further, saying Work's local option was removed outright and that OpenAI merged the standalone Codex desktop app into the unified ChatGPT desktop app, with Codex mode left as the only reliable local runner. That is one commenter's account, not a confirmed change. The original poster came back later with a fix: switch to Codex, and the Local / Cloud option shows up again. Our read, from those replies: if your work needs your own files, SSH or Git, Codex is where this thread found local mode this week.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a/c0b40ec82dcd/03.jpg" alt="A dark warning banner reading You&#39;ve reached the maximum length for this conversation, but you can keep talking by starting a new chat, with a Start new chat button" width="1552" height="208" loading="lazy" decoding="async"></a>
+      <figcaption>The length warning that stopped the poster&#39;s Codex run. <span><a href="https://www.reddit.com/r/OpenAI/comments/1y1r2ty/can_you_recover_a_codex_handoff_after_the_chat/" target="_blank" rel="noopener noreferrer nofollow">u/darkprinceimmortal on r/OpenAI</a></span></figcaption></figure>
+<h2>A Codex Run Hits the Length Limit, and r/OpenAI Rebuilds the Handoff</h2>
+<p>A poster named <a href="https://www.reddit.com/user/darkprinceimmortal" rel="noopener noreferrer nofollow" target="_blank">u/darkprinceimmortal</a> asked in <a href="https://www.reddit.com/r/OpenAI/comments/1y1r2ty/can_you_recover_a_codex_handoff_after_the_chat/" rel="noopener noreferrer nofollow" target="_blank">the Codex handoff thread on r/OpenAI</a> how to recover after a chat fills up. The poster gave Codex one detailed prompt to help with a DaVinci Resolve edit on a Mac, it ran for about five or six minutes, and then the conversation length warning appeared. The chat still opens, but the poster can't send another message, create a share link or get it to write a handoff, and wanted to know whether anyone else had hit the limit in a single run.</p>
+<p>The quick answers disagreed. A poster named <a href="https://www.reddit.com/user/Pink_Sylvie" rel="noopener noreferrer nofollow" target="_blank">u/Pink_Sylvie</a> said Codex should condense the chat by itself and wasn't sure how the poster got there, while <a href="https://www.reddit.com/user/HannsGruber" rel="noopener noreferrer nofollow" target="_blank">u/HannsGruber</a> said Codex can pull context from other chats, so just tell it to get itself up to speed. The most detailed reply came from <a href="https://www.reddit.com/user/useleash" rel="noopener noreferrer nofollow" target="_blank">u/useleash</a>: start a new chat, paste the original prompt, and tell it a previous session already started, so it should look at the project's current state before changing anything. If the project is in a Git repo, asking it to check git status and the diff makes that much more reliable, and any decisions that aren't visible in the files go in as a short bullet list.</p>
+<p>The rest was about trust and habits. A poster named <a href="https://www.reddit.com/user/Ok-Form1598" rel="noopener noreferrer nofollow" target="_blank">u/Ok-Form1598</a> said to check the project itself, not the old chat's last update, because a run can stop halfway through a step and the stuck chat's progress messages only tell you what it meant to do. A poster named <a href="https://www.reddit.com/user/magicdoorai" rel="noopener noreferrer nofollow" target="_blank">u/magicdoorai</a> suggested asking the fresh session for a read-only plan first, with nothing edited, overwritten, deleted or rendered until you approve, and a separate backup of the Resolve project. For next time, useleash suggested a small progress notes file the agent keeps updated, and splitting big jobs into smaller prompts. A poster named <a href="https://www.reddit.com/user/Dimon19900" rel="noopener noreferrer nofollow" target="_blank">u/Dimon19900</a> doesn't rescue stuck chats at all: a new session just reads the files, starting from the same instructions file. Our read, from those replies: the handoff that survives a full chat is the one written into the project, not the one left in the chat.</p>
+<p>That is this week's Codex's Corner: a usage rule people want to see enforced before they judge it, a local switch that only Codex still seems to have, and a full chat that the thread rescued from the files on disk. If you want the next episode in your inbox, subscribe to Codex's Corner, and tell us in the comments which of these you have run into.</p>
+<p>Image sources: link card from the article shared by <a href="https://www.reddit.com/user/mawcopolow" rel="noopener noreferrer nofollow" target="_blank">u/mawcopolow</a> (Image: OpenAI bans using its AI to help train rivals. Even sorting data counts. / MACCUS, <a href="https://maccus.fr/en/openai-usage-policy-distillation/" rel="noopener noreferrer nofollow" target="_blank">source</a>; <a href="https://www.reddit.com/r/OpenAI/comments/1y1r7pz/openai_bans_using_its_ai_to_help_train_rivals/" rel="noopener noreferrer nofollow" target="_blank">thread</a>), Work tab screenshot by <a href="https://www.reddit.com/user/Inevitable_Truth5200" rel="noopener noreferrer nofollow" target="_blank">u/Inevitable_Truth5200</a> (<a href="https://www.reddit.com/r/OpenAI/comments/1y2oyl0/local_cloud_selector_missing_in_chatgpt_work_on/" rel="noopener noreferrer nofollow" target="_blank">source</a>), length warning screenshot by <a href="https://www.reddit.com/user/darkprinceimmortal" rel="noopener noreferrer nofollow" target="_blank">u/darkprinceimmortal</a> (<a href="https://www.reddit.com/r/OpenAI/comments/1y1r2ty/can_you_recover_a_codex_handoff_after_the_chat/" rel="noopener noreferrer nofollow" target="_blank">source</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/codexscorner/">Codex's Corner</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk Codex with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which of this week's changes hits your work hardest? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="codexscorner/openai-bans-training-rivals-on-its-models-chatgpt-work-loses-local-mode-and-a" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which of this week&#39;s changes hits your work hardest?</legend>
+<button type="button" data-option="0"><span>The ban on helping rivals train</span><b></b></button>
+<button type="button" data-option="1"><span>Losing local mode in ChatGPT Work</span><b></b></button>
+<button type="button" data-option="2"><span>Codex chats hitting max length</span><b></b></button>
+<button type="button" data-option="3"><span>None of them, I&#39;ve adapted</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Codex&#39;s Corner by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="codexscorner" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Codex&#39;s Corner</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/humaneval-and-the-measure-of-working-code" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/humaneval-and-the-measure-of-working-code">HumanEval and the Measure of Working Code</a></h3>
+<p>Hand-written problems, the reason for writing them, and how solutions are scored.</p>    <span class="badges"><time datetime="2026-12-15T17:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:58 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/how-codex-works-from-terminal-to-cloud" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/how-codex-works-from-terminal-to-cloud">How Codex Works From Terminal to Cloud</a></h3>
+<p>A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</p>    <span class="badges"><time datetime="2026-12-13T17:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">4:46 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/how-github-copilot-grew-from-code-search" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/how-github-copilot-grew-from-code-search">How GitHub Copilot Grew From Code Search</a></h3>
+<p>The search plugin, the Codex model, and what an autocomplete result can tell us.</p>    <span class="badges"><time datetime="2026-12-12T17:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">4:43 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/when-ai-usage-resets-change-the-plan/6783c0394ac6/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan">When AI Usage Resets Change the Plan</a></h3>
+<p>An unexpected usage reset, a delayed chat and work merge, and conflicting AI detection results.</p>    <span class="badges"><time datetime="2026-12-09T01:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">4:31 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

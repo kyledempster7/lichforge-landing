@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mac Apps Narrow the View to Keep Work Moving | Mac Automation Lab</title>
+<meta name="description" content="Container visualizes Apple’s runtime, Rawmatic joins photo culling with editing, and UnTask foregrounds one action.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving">
+  <link rel="alternate" type="application/rss+xml" title="Mac Automation Lab" href="https://lichforge.studio/pubs/macautomationlab/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="Mac Apps Narrow the View to Keep Work Moving"><meta property="og:description" content="Container visualizes Apple’s runtime, Rawmatic joins photo culling with editing, and UnTask foregrounds one action.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/macautomationlab/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/macautomationlab/"><img src="/pubs/static/logos/macautomationlab.webp" alt="" width="32" height="32">Mac Automation Lab</a>
+    <h1>Mac Apps Narrow the View to Keep Work Moving</h1>
+<p class="lede">Container visualizes Apple’s runtime, Rawmatic joins photo culling with editing, and UnTask foregrounds one action.</p>    <span class="badges"><time datetime="2026-12-05T13:00:00Z">Dec 5, 2026</time><span>5 min read</span><span class="audio">5:58 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="358" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 5:58</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week, three r/macapps releases reduced friction by changing what stays visible during a job. Container puts controls and live resource figures around Apple’s container runtime. Rawmatic keeps burst selection, focus checking, and RAW development in one workspace. UnTask places a single chosen action in front while preserving Reminders sync and the wider list behind it. Each discussion then supplied a practical test for that narrower interface, from migration details and disk use to camera rendering and shared task lists.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/01.jpg" alt="The Container app shows a list of running and stopped containers above CPU, memory, network, and disk statistics." width="2400" height="1525" loading="lazy" decoding="async"></a>
+      <figcaption>Container activity and controls share one native Mac window. <span><a href="https://www.reddit.com/r/macapps/comments/1yc3pnc/os_i_built_an_alternative_to_docker_desktop_using/" target="_blank" rel="noopener noreferrer nofollow">u/rubencito21 on r/macapps</a></span></figcaption></figure>
+<h2>Container Makes Apple’s Runtime Visible</h2>
+<p><a href="https://www.reddit.com/user/rubencito21" rel="noopener noreferrer nofollow" target="_blank">u/rubencito21</a> introduced <a href="https://www.reddit.com/r/macapps/comments/1yc3pnc/os_i_built_an_alternative_to_docker_desktop_using/" rel="noopener noreferrer nofollow" target="_blank">a native interface for Apple’s container runtime</a> called Container. Written in Swift, it communicates directly with Apple’s container API and requires macOS 26 or later, Apple Silicon, and the runtime itself. It monitors running containers, CPU, and memory from the menu bar, while its main interface exposes environment variables, logs, resource statistics, and terminal sessions. It also manages and prunes images, starts and stops Compose projects through container-compose, and configures CPU, memory, networking, and DNS. The project is free and open-source under the MIT license, including commercial use.</p>
+<p>The developer frames that focus carefully. Docker Desktop retains a more mature ecosystem, wider tooling compatibility, and built-in Kubernetes support. OrbStack offers stronger Docker compatibility, full Linux machines, and Kubernetes. Container instead makes Apple’s own runtime easier to operate graphically. <a href="https://www.reddit.com/user/aomeios" rel="noopener noreferrer nofollow" target="_blank">u/aomeios</a> said the missing interface had delayed a switch, then asked how Compose handles multi-container networking and bind mounts and whether idle memory stays close to the command-line runtime. <a href="https://www.reddit.com/user/mbwaite" rel="noopener noreferrer nofollow" target="_blank">u/mbwaite</a> wanted to load an existing compose.yaml file and see required changes and the destination of Postgres data before pressing start.</p>
+<p>The operational requests were just as specific. <a href="https://www.reddit.com/user/dawedev" rel="noopener noreferrer nofollow" target="_blank">u/dawedev</a> asked whether pruning could show the space held by each image and stopped container, plus the total amount reclaimable before deletion. <a href="https://www.reddit.com/user/ConstructionBroad594" rel="noopener noreferrer nofollow" target="_blank">u/ConstructionBroad594</a> liked seeing CPU and memory in the menu bar and asked for notification when a container stops unexpectedly. <a href="https://www.reddit.com/user/SnooWoofers170" rel="noopener noreferrer nofollow" target="_blank">u/SnooWoofers170</a> identified bind-mount speed as the deciding measurement, especially for a project heavy with node_modules. Together, those questions define the migration test: existing Compose behavior, storage visibility, failure alerts, and bind-mount performance must support the convenience of a native graphical control surface.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/02.jpg" alt="A Rawmatic promotional image shows its dark photo workspace with folders, a theater photograph, editing controls, and the words “Cull a whole shoot before lunch.”" width="2400" height="1500" loading="lazy" decoding="async"></a>
+      <figcaption>Picks, focus checks, and development stay in one workspace. <span><a href="https://www.reddit.com/r/macapps/comments/1yc09uv/i_built_rawmatic_a_payonce_mac_app_for_culling/" target="_blank" rel="noopener noreferrer nofollow">u/Affectionate_Run4931 on r/macapps</a></span></figcaption></figure>
+<h2>Rawmatic Keeps Culling and Development Together</h2>
+<p><a href="https://www.reddit.com/user/Affectionate_Run4931" rel="noopener noreferrer nofollow" target="_blank">u/Affectionate_Run4931</a> presented <a href="https://www.reddit.com/r/macapps/comments/1yc09uv/i_built_rawmatic_a_payonce_mac_app_for_culling/" rel="noopener noreferrer nofollow" target="_blank">a pay-once RAW photo workflow</a> that moves from a folder of photographs to edited keepers. Rawmatic offers LibRaw and Apple’s Core Image RAW decoder, built-in camera profiles, imported Adobe DCP profiles, and Lensfun corrections with manual controls for adapted or unprofiled lenses. Its burst check is direct: Space zooms to 100 percent, and L holds that view while the photographer steps through frames. The app costs $29.99 as a one-time purchase and requires macOS 15 or later on Apple Silicon or Intel.</p>
+<p>Rawmatic targets the switch between sorting a burst, checking critical focus, and editing the chosen frames. Compared with Photo Mechanic, it adds RAW development beside the picking process, although Photo Mechanic has more extensive IPTC captioning and ingest tools. Compared with Lightroom Classic, it begins from a folder without a catalog import, while Lightroom Classic provides stronger catalog management and automatic subject and sky masks. <a href="https://www.reddit.com/user/HappyNacho" rel="noopener noreferrer nofollow" target="_blank">u/HappyNacho</a> did not expect the app to replace Lightroom for editing but wanted to test its culling features. That response suggests a focused evaluation without assuming the entire photo workflow must move at once.</p>
+<p>Other responses supplied distinct test material. <a href="https://www.reddit.com/user/Federal-Translator60" rel="noopener noreferrer nofollow" target="_blank">u/Federal-Translator60</a> wanted to move quickly through older photographs taken by a parent. <a href="https://www.reddit.com/user/MoralMaze" rel="noopener noreferrer nofollow" target="_blank">u/MoralMaze</a> described DarkTable as annoying at times and said Lightroom was unaffordable while asking to try Rawmatic. In a reply about its technology, the developer named SwiftUI, MVVM, and RAW libraries, adding that results had been compared with larger apps. The useful questions remain inside the workspace: how quickly someone can compare focus across a burst, how a particular camera and lens render, and whether chosen photographs can move cleanly from the culling pass into development.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving/9b13ea9c2829/03.jpg" alt="The UnTask promotional image shows its one-task interface alongside Apple Reminders on a Mac screen." width="1920" height="1080" loading="lazy" decoding="async"></a>
+      <figcaption>One active task stays visible while the larger system remains available. <span><a href="https://www.reddit.com/r/macapps/comments/1y9a2nj/untask_a_mac_todo_app_that_shows_one_task_at_a/" target="_blank" rel="noopener noreferrer nofollow">u/rogymd on r/macapps</a></span></figcaption></figure>
+<h2>UnTask Places One Action Above the Backlog</h2>
+<p><a href="https://www.reddit.com/user/rogymd" rel="noopener noreferrer nofollow" target="_blank">u/rogymd</a> shared <a href="https://www.reddit.com/r/macapps/comments/1y9a2nj/untask_a_mac_todo_app_that_shows_one_task_at_a/" rel="noopener noreferrer nofollow" target="_blank">an app built around one active task</a> for Mac, iPhone, iPad, and Apple Watch. Completing that action prepares the next, while the full list, subtasks, and Markdown notes remain available. Version 26.12.1 adds two-way synchronization for selected Reminders lists, whose names become tags. It also adds Mac keyboard navigation, a Shortcuts action that converts text and indented lines into tasks and subtasks, subtask progress, and controls to collapse or expand the list. The free download allows three open tasks and includes tags, iCloud sync, and Reminders sync.</p>
+<p>The narrower view appealed to people who find the list itself distracting. <a href="https://www.reddit.com/user/Harmonic_Continuum" rel="noopener noreferrer nofollow" target="_blank">u/Harmonic_Continuum</a> welcomed the less-is-more design and wanted to try it. <a href="https://www.reddit.com/user/1Wrongdoer" rel="noopener noreferrer nofollow" target="_blank">u/1Wrongdoer</a> highlighted two-way synchronization, hoping to replace the Reminders interface while continuing to use its database for shared lists. UnTask requests Reminders access only after the user selects lists to synchronize. Tasks otherwise stay on the device unless iCloud sync is enabled, when they synchronize through the user’s own iCloud account. The working view can therefore change without requiring every established list to be abandoned.</p>
+<p><a href="https://www.reddit.com/user/pilovelamp" rel="noopener noreferrer nofollow" target="_blank">u/pilovelamp</a> imagined using one visible task while moving among several small businesses, avoiding another round of backlog scrolling. Reminders synchronization would let UnTask sit over the collection already in use. Without Premium, synchronized Reminders tasks are view-only and do not count toward the three-open-task allowance. Lifetime Premium costs $9.99 as a one-time purchase and covers iPhone, iPad, Mac, and Apple Watch, while monthly and yearly options also exist. The central test is whether one foreground action makes beginning easier while two-way synchronization, tags, keyboard commands, and the full list preserve the surrounding task system.</p>
+<p>This week, all three apps narrow the working surface without pretending the surrounding system has disappeared: Container exposes Apple’s runtime, Rawmatic joins two photo stages, and UnTask foregrounds one action while preserving the list. Which of those narrower views would remove the most friction from your Mac workflow?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/macapps/comments/1yc3pnc/os_i_built_an_alternative_to_docker_desktop_using/" rel="noopener noreferrer nofollow" target="_blank">Container Makes Apple’s Runtime Visible</a> by <a href="https://www.reddit.com/user/rubencito21" rel="noopener noreferrer nofollow" target="_blank">u/rubencito21</a>, <a href="https://www.reddit.com/r/macapps/comments/1yc09uv/i_built_rawmatic_a_payonce_mac_app_for_culling/" rel="noopener noreferrer nofollow" target="_blank">Rawmatic Keeps Culling and Development Together</a> by <a href="https://www.reddit.com/user/Affectionate_Run4931" rel="noopener noreferrer nofollow" target="_blank">u/Affectionate_Run4931</a>, <a href="https://www.reddit.com/r/macapps/comments/1y9a2nj/untask_a_mac_todo_app_that_shows_one_task_at_a/" rel="noopener noreferrer nofollow" target="_blank">UnTask Places One Action Above the Backlog</a> by <a href="https://www.reddit.com/user/rogymd" rel="noopener noreferrer nofollow" target="_blank">u/rogymd</a>.</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/macautomationlab/">Mac Automation Lab</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk focused Mac workflows with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which focused Mac workflow would help you most? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="macautomationlab/mac-apps-narrow-the-view-to-keep-work-moving" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which focused Mac workflow would help you most?</legend>
+<button type="button" data-option="0"><span>Container management</span><b></b></button>
+<button type="button" data-option="1"><span>RAW culling and editing</span><b></b></button>
+<button type="button" data-option="2"><span>One-task focus</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Mac Automation Lab by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="macautomationlab" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Mac Automation Lab</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images/280ddcf78f18/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images">Mac Apps Revisit Music, Paid Upgrades, and Local AI Images</a></h3>
+<p>MacAmp brings back Winamp, Boom 3D&#39;s padlocks draw scrutiny, and Radiant Canvas expands local image tools.</p>    <span class="badges"><time datetime="2026-12-15T12:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">5:57 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach/4d0805612fac/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach">Mac Apps Put Radar, Downloads, and Saved Deals Within Reach</a></h3>
+<p>Dreadcast opens on the weather map, Firelink combines download queues, and Solitaire Sessions improves saved deals.</p>    <span class="badges"><time datetime="2026-12-13T12:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:45 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-make-time-books-and-processes-visible/d5c155cc2463/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible">Three Mac Apps Make Time, Books, and Processes Visible</a></h3>
+<p>Hikage tracks activity, Biblio shelves books, and Steg maps narrated processes.</p>    <span class="badges"><time datetime="2026-12-12T12:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:35 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions">A Second Life for iMacs and Two Mac App Questions</a></h3>
+<p>Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.</p>    <span class="badges"><time datetime="2026-12-10T12:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">4:55 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

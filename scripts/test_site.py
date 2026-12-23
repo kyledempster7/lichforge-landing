@@ -253,6 +253,17 @@ class Guild(unittest.TestCase):
         self.assertEqual(css[".panel p + p"], "margin-top: .8rem;")
         self.assertEqual(css.get(".panel p + .rules"), css[".panel p + p"])
 
+    def test_dispatch_one_lists_the_ambassadors_and_holds_the_bank_tiers(self):
+        part = self.text[self.text.index('id="dispatch"'):self.text.index('id="groups"')]
+        self.assertIn("Meet Our First &lt;Lichforge&gt; Guild Ambassadors: Friendly Faces, Real Life First.", part)
+        for name in ("Vacant Heals", "Vacant Shadow", "Vacant Tanks", "Johnny Toobad", "Ribeye Riddim", "Mikhaeus Unhallowed",
+                     "Frost Galestrike", "Frost Nightwind", "Frost Blacksling"):
+            self.assertEqual(part.count(name), 1, name)
+        self.assertEqual(part.count("Active Ambassador"), 1)
+        self.assertEqual(part.count("Invited - Opt-in as IRL schedule allows"), 3)
+        # The tiers disagree with Charter Rules 2 and 3, so they wait for Kyle.
+        self.assertNotRegex(part, r"stacks/day|14d|Bank")
+
     def test_add_ons_are_the_ones_in_the_recommend_post(self):
         for name in ("OneForAll", "QuestTogether", "Social Diary", "Spoken"):
             with self.subTest(name=name):
@@ -386,6 +397,8 @@ class NothingPrivate(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             with self.subTest(path=path.relative_to(ROOT).as_posix()):
                 self.assertEqual(len(private_words(text)), 0, "private words (a count; the words are never printed)")
+                if path.is_relative_to(ROOT / "pubs"):  # Steam's public news addresses hold an 18-digit number
+                    text = re.sub(r"https://store\.steampowered\.com/news/app/\d+/view/\d+", "", text)
                 if path != Path(__file__).resolve():  # this file spells out the pattern itself
                     self.assertNotRegex(text, r"/Users/|/home/|WTF/Account|\b\d{17,20}\b")
 
@@ -475,7 +488,12 @@ class ExistingPages(unittest.TestCase):
 
     def test_guild_drops_its_raid_words_its_day_count_promotions_and_studio(self):
         base = at_base("guild.html").decode("utf-8").splitlines()
-        removed, added, grew = self.diff("guild.html")
+        # Guild Dispatch #1 (KYLE-SOURCE-20261223-0045 #2) is one whole section of its own; the rest of the page is compared.
+        now = (ROOT / "guild.html").read_text(encoding="utf-8")
+        rest, sections = re.subn(r'    <section id="dispatch".*?</section>\n\n', "", now, flags=re.S)
+        self.assertEqual(sections, 1)
+        after = rest.splitlines()
+        removed, added, grew = [l for l in base if l not in after], [l for l in after if l not in base], len(after) - len(base)
         start = base.index('      <div class="table-wrap">')
         table = base[start:base.index("      </div>", start) + 1]  # the rank table and its 7, 14 and 28 days
         raid = [line for line in base if ", with no endgame raiding" in line]

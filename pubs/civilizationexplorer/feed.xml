@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Civilization Explorer</title>
+  <link>https://lichforge.studio/pubs/civilizationexplorer/</link>
+  <atom:link href="https://lichforge.studio/pubs/civilizationexplorer/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from The Civilization Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/civilizationexplorer.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+  <item>
+    <title>A Dream Capital, Chosen Borders, and Cities on a Map</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/a-dream-capital-chosen-borders-and-cities-on-a-map</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-dream-capital-chosen-borders-and-cities-on-a-map</guid>
+    <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A walled capital inspires a debate, a mod queues border growth, and Russian city names get mapped.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-dream-capital-chosen-borders-and-cities-on-a-map/2a3b3c23497f/episode.mp3" length="8111375" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>337</itunes:duration>
+  </item>
+  <item>
+    <title>A Scotland Mod Dispute, a Desert City, and AI Cover Art</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A Workshop complaint, an Egyptian desert city, and a Civ VII cover art debate.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art/979b858e2cbd/episode.mp3" length="7794772" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>324</itunes:duration>
+  </item>
+  <item>
+    <title>A City-State’s Manhattan Project and Two Stubborn Maps</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Hamdullahi builds a project, Shengle holds its ground, and Olympia disappears from a trade list.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps/5ec847afed46/episode.mp3" length="7910129" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>Nuclear Gandhi and the Bug That Never Was</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>The overflow legend, the designer’s rebuttal, and the story’s surprising origins.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was/1dd14f9d601d/episode.mp3" length="7253724" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>302</itunes:duration>
+  </item>
+  <item>
+    <title>Sixty Tiles, Sixty-Five Relics, and One Fallen Majority</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/sixty-tiles-sixty-five-relics-and-one-fallen-majority</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/sixty-tiles-sixty-five-relics-and-one-fallen-majority</guid>
+    <pubDate>Sat, 05 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A punishing railroad, a packed relic archive, and a rainforest chop that changed Beijing’s faith.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/sixty-tiles-sixty-five-relics-and-one-fallen-majority/9a1b6b890c8c/episode.mp3" length="8998494" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>374</itunes:duration>
+  </item>
+  <item>
+    <title>The Policy Card Behind a Missing City</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/the-policy-card-behind-a-missing-city</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/the-policy-card-behind-a-missing-city</guid>
+    <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A blocked settler, a whale-packed capital, and Portugal’s first coastal choice.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/the-policy-card-behind-a-missing-city/485d99767c02/episode.mp3" length="7885051" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>328</itunes:duration>
+  </item>
+  <item>
+    <title>Wheat Paradise, Labor of Love, and a Border Squeeze</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/wheat-paradise-labor-of-love-and-a-border-squeeze</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/wheat-paradise-labor-of-love-and-a-border-squeeze</guid>
+    <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+    <description>An extraordinary harvest, a disputed award pitch, and two cities crowding St. Petersburg.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/wheat-paradise-labor-of-love-and-a-border-squeeze/c3e686393fdb/episode.mp3" length="7952133" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>331</itunes:duration>
+  </item>
+  <item>
+    <title>Charlemagne’s Crown, a Triple Victory, and Frozen Khmer</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/charlemagnes-crown-a-triple-victory-and-frozen-khmer</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/charlemagnes-crown-a-triple-victory-and-frozen-khmer</guid>
+    <pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
+    <description>A royal resemblance, an unlikely Deity sweep, and a river-laced starting position.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/charlemagnes-crown-a-triple-victory-and-frozen-khmer/01009e599e0c/episode.mp3" length="8322653" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>346</itunes:duration>
+  </item>
+</channel>
+</rss>

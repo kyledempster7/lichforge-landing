@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Written Principles Shape Constitutional AI | Claude&#39;s Corner</title>
+<meta name="description" content="Why use a constitution, how a model revises answers, and where AI feedback enters training.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/claudescorner/how-written-principles-shape-constitutional-ai">
+  <link rel="alternate" type="application/rss+xml" title="Claude&#39;s Corner" href="https://lichforge.studio/pubs/claudescorner/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="How Written Principles Shape Constitutional AI"><meta property="og:description" content="Why use a constitution, how a model revises answers, and where AI feedback enters training.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/claudescorner/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/claudescorner/"><img src="/pubs/static/logos/claudescorner.webp" alt="" width="32" height="32">Claude&#39;s Corner</a>
+    <h1>How Written Principles Shape Constitutional AI</h1>
+<p class="lede">Why use a constitution, how a model revises answers, and where AI feedback enters training.</p>    <span class="badges"><time datetime="2026-12-12T11:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">4:54 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="294" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 4:54</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>Constitutional AI starts with written principles and uses them in a training process. The idea responds to difficulties with relying on human feedback, then moves through a supervised phase of critique and revision and a reinforcement learning phase that uses AI feedback. Together, the three parts show how a list of principles connects to the way a model is trained.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/01.jpg" alt="A small orange robot works at a desk under a lamp in a dark, book-lined room." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A quiet moment at the workbench. <span><a href="https://lichforge.studio/pubs/claudescorner/" target="_blank" rel="noopener noreferrer nofollow">Claude&#39;s Corner: 3D Vaults, Plugin Explosions, and the n8n-Claude Handshake</a></span></figcaption></figure>
+<h2>Why Give AI a Constitution?</h2>
+<p><a href="https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback" rel="noopener noreferrer nofollow" target="_blank">Anthropic's research page</a> gives Constitutional AI its name for a specific reason: the human oversight in the method comes through a list of rules or principles. The constitution is that written set of guidance. It gives the method a recognizable starting point before the training process moves into critique, revision and feedback. The name points to the role of the principles in the method rather than to a particular answer the model has already given.</p>
+<p>One reason to look for another approach is the burden of relying on human feedback. Anthropic says that people may have to interact with disturbing outputs and that this kind of feedback does not scale efficiently. Those are two distinct concerns: what people might encounter in the work and how efficiently the work can grow. A written constitution provides the human oversight described in the method while the later phases make use of the model's own critiques and AI judgments.</p>
+<p>The principles have their own sources. Claude's early constitution drew on the UN Declaration of Human Rights and trust and safety best practices, and it included values inspired by global platform guidelines such as Apple's terms of service. One broad principle asks the model to choose the response that is as harmless and ethical as possible. These sources and that instruction give a concrete sense of what the written guidance can contain.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/02.jpg" alt="An orange square character sits among books beside a candle and a glowing lamp." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A cozy reading room. <span><a href="https://lichforge.studio/pubs/claudescorner/" target="_blank" rel="noopener noreferrer nofollow">Claude&#39;s Corner: The Day MCP Showed Up Everywhere at Once</a></span></figcaption></figure>
+<h2>The Model Critiques and Revises Its Answers</h2>
+<p>In the supervised phase described on <a href="https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback" rel="noopener noreferrer nofollow" target="_blank">Anthropic's research page</a>, the process begins by sampling from an initial model. The model then generates self-critiques and revisions, and the original model is fine-tuned on the revised responses. The sequence matters: an initial response is followed by a critique and a revision, and the revised response is what enters the fine-tuning step. That makes revision a part of training, not merely a change to one answer.</p>
+<p>A self-critique and a revision do different jobs in that sequence. The critique is the model's assessment, while the revision is the response produced after that assessment. The revised answers then become the material used to fine-tune the original model. The supplied description tells us the order of those steps; it does not give an example of a particular initial answer, critique or revision, so the process is best understood here at that level.</p>
+<p>This phase connects the idea of written guidance to a training sequence: sample, critique, revise and fine-tune. The model participates in producing the critiques and revisions, while the fine-tuning is applied to the original model using the revised responses. That is the supervised phase's contribution to the account. The next phase uses a different kind of model output: judgments that train a preference model.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/03.jpg" alt="An orange square character sits on a cushion beside books, a candle, a plant and a lamp." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A warm corner for reading. <span><a href="https://lichforge.studio/pubs/claudescorner/" target="_blank" rel="noopener noreferrer nofollow">Claude&#39;s Corner: Where Your Tokens Go Before You Type a Single Word</a></span></figcaption></figure>
+<h2>AI Judgments Become a Training Signal</h2>
+<p><a href="https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback" rel="noopener noreferrer nofollow" target="_blank">Anthropic's research page</a> describes a reinforcement learning phase that uses a preference model as its reward signal. That preference model is trained on AI judgments, and Anthropic calls the approach reinforcement learning from AI feedback, or RLAIF. The distinction is useful: the AI judgments train the preference model, and the preference model supplies the reward signal for reinforcement learning. The source describes those as connected steps in the training method.</p>
+<p>The reward signal gives the reinforcement learning phase its connection to the preference model. In the supplied account, the judgments are not described as the reward signal directly; they are used to train the model that supplies it. Keeping those steps separate makes the method easier to follow. It also keeps this phase distinct from the earlier supervised phase, where revised responses are used to fine-tune the original model.</p>
+<p>The written guidance also has an author and an ordering for conflicts. Amanda Askell is the primary author of Claude's current constitution and wrote most of its text. When its core properties appear to conflict, Claude should generally prioritize them in the listed order: safe, ethical, guideline-compliant and helpful. That ordering describes guidance in the current constitution; the AI-feedback phase describes a training method that uses a preference model as its reward signal.</p>
+<p>A constitution supplies written guidance, the supervised phase works through critique and revision, and the reinforcement learning phase uses a preference model trained on AI judgments. Each part has a different role in the account of Constitutional AI. Which part would you most like to understand more deeply?</p>
+<p>Image sources: <a href="https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback" rel="noopener noreferrer nofollow" target="_blank">Why Give AI a Constitution?</a>, the blog's own art (<a href="/pubs/claudescorner/">Claude's Corner: 3D Vaults, Plugin Explosions, and the n8n-Claude Handshake</a>), <a href="https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback" rel="noopener noreferrer nofollow" target="_blank">The Model Critiques and Revises Its Answers</a>, the blog's own art (<a href="/pubs/claudescorner/">Claude's Corner: The Day MCP Showed Up Everywhere at Once</a>), <a href="https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback" rel="noopener noreferrer nofollow" target="_blank">AI Judgments Become a Training Signal</a>, the blog's own art (<a href="/pubs/claudescorner/">Claude's Corner: Where Your Tokens Go Before You Type a Single Word</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/claudescorner/">Claude's Corner</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk Constitutional AI with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which part of Constitutional AI would you most like to explore? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="claudescorner/how-written-principles-shape-constitutional-ai" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which part of Constitutional AI would you most like to explore?</legend>
+<button type="button" data-option="0"><span>The written principles</span><b></b></button>
+<button type="button" data-option="1"><span>Critique and revision</span><b></b></button>
+<button type="button" data-option="2"><span>AI feedback</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Claude&#39;s Corner by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="claudescorner" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Claude&#39;s Corner</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-turing-test-and-the-question-behind-ai-conversation/a7f10da0eae5/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation">The Turing Test and the Question Behind AI Conversation</a></h3>
+<p>Turing&#39;s opening question, the party game, and his other versions of the test.</p>    <span class="badges"><time datetime="2026-12-15T11:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:45 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-prompts-access-questions-and-a-blender-experiment/0ab9b30bf337/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment">AI Prompts, Access Questions, and a Blender Experiment</a></h3>
+<p>A disputed Claude Duet prompt, a quick CVP approval, and blind voting on 3D scenes.</p>    <span class="badges"><time datetime="2026-12-13T11:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:41 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-workflows-face-three-questions-about-what-carries-through/6ba7c2ebfe85/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through">AI Workflows Face Three Questions About What Carries Through</a></h3>
+<p>A solo developer&#39;s session notes, a usage-limit comparison, and a question about fetched pages.</p>    <span class="badges"><time datetime="2026-12-10T11:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">4:48 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/an-old-iphone-returns-and-two-ways-to-test-ai" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/an-old-iphone-returns-and-two-ways-to-test-ai/c36a0d16d1a5/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/an-old-iphone-returns-and-two-ways-to-test-ai">An Old iPhone Returns and Two Ways to Test AI</a></h3>
+<p>A phone repair, a monitoring experiment, and a debate over benchmark results.</p>    <span class="badges"><time datetime="2026-12-09T00:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">5:48 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

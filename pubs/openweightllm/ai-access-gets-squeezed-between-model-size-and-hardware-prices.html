@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Access Gets Squeezed Between Model Size and Hardware Prices | Open Weight LLM</title>
+<meta name="description" content="Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices">
+  <link rel="alternate" type="application/rss+xml" title="Open Weight LLM" href="https://lichforge.studio/pubs/openweightllm/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="AI Access Gets Squeezed Between Model Size and Hardware Prices"><meta property="og:description" content="Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/openweightllm/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/openweightllm/"><img src="/pubs/static/logos/openweightllm.webp" alt="" width="32" height="32">Open Weight LLM</a>
+    <h1>AI Access Gets Squeezed Between Model Size and Hardware Prices</h1>
+<p class="lede">Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.</p>    <span class="badges"><time datetime="2026-12-09T03:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">6:00 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="360" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:00</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week on r/LocalLLaMA, a Qwen4 release offers smaller files with a separate memory requirement, a European price tracker shows the cost of buying GPU memory, and a conversation about AI's permanence turns toward what running a model locally actually looks like.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/01.jpg" alt="A dark robotic owl with glowing cyan eyes gestures toward a screen in a server room." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A watchful owl in the server room. <span><a href="https://lichforge.studio/pubs/openweightllm/" target="_blank" rel="noopener noreferrer nofollow">Open Weight LLM: brand art</a></span></figcaption></figure>
+<h2>Qwen4's Smaller Weights Still Need a Separate Table</h2>
+<p><a href="https://www.reddit.com/user/Loginhe" rel="noopener noreferrer nofollow" target="_blank">u/Loginhe</a> announced <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/release_qwen4_35b_a3b_gsqrco/" rel="noopener noreferrer nofollow" target="_blank">four Qwen4-35B-A3B quantizations</a> using GSQ and RCO. The sparse mixture-of-experts model has 35 billion parameters, with 3 billion active, and the release ranges from 2.75 to 3.50 bits per weight. The four GGUF files range from 13.39 GB to 16.61 GB. Their average bit widths exclude the token embedding, the n-gram table, and the MTP layer, so those figures are not a complete accounting of everything involved in running the model.</p>
+<p>The token embedding stays in system memory, as does a separately supplied n-gram lookup table. That table is available at 40.96 GB in BF16 or 21.76 GB in Q8_0; the release says its precision changes neither VRAM use nor speed. The optional MTP layer supports speculative decoding and was 1.1 to 1.3 times faster in a short test. In the reported benchmarks, IQ3_XXS retained 99.6% of the base model's task average, while IQ3_S retained 99.1%; the poster described the difference as noise.</p>
+<p><a href="https://www.reddit.com/user/dichtbringer" rel="noopener noreferrer nofollow" target="_blank">u/dichtbringer</a> reported using IQ3_XXS with 384k context and approximately 20–21 GB of VRAM, with the n-gram table in RAM. A later comparison reported 180.3 tokens per second for a full-file edit with MTP alone and 463.0 with MTP plus ngram-mod, while short code generation barely changed. The reported speedup depended on the task and settings. <a href="https://www.reddit.com/user/pennyfan87" rel="noopener noreferrer nofollow" target="_blank">u/pennyfan87</a> also reported a small quality sample and cautioned that thirty tasks would reveal only large gaps.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/02.jpg" alt="A dark robotic owl with glowing cyan eyes sits among server racks and a monitor." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>An owl watches over the hardware. <span><a href="https://lichforge.studio/pubs/openweightllm/" target="_blank" rel="noopener noreferrer nofollow">Open Weight LLM: Local Agents Need Better Budgets Before They Need More Code</a></span></figcaption></figure>
+<h2>A European GPU Price Tracker Finds a Wide Memory Gap</h2>
+<p><a href="https://www.reddit.com/user/egudegi" rel="noopener noreferrer nofollow" target="_blank">u/egudegi</a> shared <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye6quk/ai_boom_is_pricing_us_out_of_local_ai_the/" rel="noopener noreferrer nofollow" target="_blank">a European GPU price comparison</a> based on in-stock listings scraped every six hours since March, excluding Amazon. The cheapest in-stock RTX 5090 in the post was €7,500, compared with €3,283 in April. The poster estimated a median around €9,000 and listed the cheapest available cards across several countries. Those figures describe the tracked listings at the time of the post; they do not establish what every buyer paid or what a card costs now.</p>
+<p>The comparison becomes especially striking when expressed as memory per euro. The poster listed a 16 GB 9060 XT at €675 and a 32 GB 5090 at €7,500: two of the former would provide 32 GB for €1,350 in card prices. Four would provide 64 GB for €2,700. The post explicitly limited that comparison to price and acknowledged differences involving ROCm, CUDA, PCIe lanes, and power. Adding up memory across cards does not, by itself, settle how a particular workload will run.</p>
+<p><a href="https://www.reddit.com/user/unjustifiably_angry" rel="noopener noreferrer nofollow" target="_blank">u/unjustifiably_angry</a> argued that communication latency can eat into the performance gained by adding cards, particularly with a stack of 5060 Tis. That is a qualification to the arithmetic, though the comment is an argument about those setups rather than a test of the poster's 9060 XT comparison. <a href="https://www.reddit.com/user/Kahvana" rel="noopener noreferrer nofollow" target="_blank">u/Kahvana</a> supplied a separate purchase experience: a 16 GB 5060 Ti bought for €470 a year earlier was listed at €930 when they checked.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/03.jpg" alt="A small robotic owl spreads its wings on a bridge between server racks." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>An owl perched between server racks. <span><a href="https://lichforge.studio/pubs/openweightllm/" target="_blank" rel="noopener noreferrer nofollow">Open Weight LLM: brand art</a></span></figcaption></figure>
+<h2>The Debate Over Putting AI Back in the Box</h2>
+<p><a href="https://www.reddit.com/user/ForsookComparison" rel="noopener noreferrer nofollow" target="_blank">u/ForsookComparison</a> asked in <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycg9kj/have_any_of_you_also_had_to_explain_to_someone/" rel="noopener noreferrer nofollow" target="_blank">a thread about AI's permanence</a> whether others had tried to explain that Pandora cannot go back in the box. The supplied thread text contains no description of its original picture, so the discussion is the evidence available here. In a reply, the poster said the mixed-up reference was deliberate and also served as engagement bait. The question prompted both corrections to the metaphor and disagreements about what people might actually be able to restrict.</p>
+<p><a href="https://www.reddit.com/user/ergux" rel="noopener noreferrer nofollow" target="_blank">u/ergux</a> described an argument with their father, who believed humanity would get rid of AI if unemployment became too high. <a href="https://www.reddit.com/user/nelrond18" rel="noopener noreferrer nofollow" target="_blank">u/nelrond18</a> drew a distinction between shutting down AI labs and eliminating open models. Those are different claims about a difficult future, not a settled forecast. The exchange shows how quickly a broad question about technology becomes a more specific question about which systems exist, who can run them, and what it would mean to stop their use.</p>
+<p><a href="https://www.reddit.com/user/Kahvana" rel="noopener noreferrer nofollow" target="_blank">u/Kahvana</a> described a practical demonstration for friends, family, and colleagues: their AI continued working after they unplugged the network cable and restarted the PC. They also reported measuring less than 250 watts at the wall for the PC and monitors together. <a href="https://www.reddit.com/user/Macestudios32" rel="noopener noreferrer nofollow" target="_blank">u/Macestudios32</a> framed the concern differently, arguing that open-source models could face restrictions while online-only models remained available to powerful institutions. Both comments turn the metaphor into questions about access and control.</p>
+<p>This week brought a smaller way to package a model, a stark look at the price of hardware, and a debate about who gets to keep using AI. Which of those will shape your own local setup most?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/release_qwen4_35b_a3b_gsqrco/" rel="noopener noreferrer nofollow" target="_blank">Qwen4's Smaller Weights Still Need a Separate Table</a>, the blog's own art (<a href="/pubs/openweightllm/">Open Weight LLM: brand art</a>), <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye6quk/ai_boom_is_pricing_us_out_of_local_ai_the/" rel="noopener noreferrer nofollow" target="_blank">A European GPU Price Tracker Finds a Wide Memory Gap</a>, the blog's own art (<a href="/pubs/openweightllm/">Open Weight LLM: Local Agents Need Better Budgets Before They Need More Code</a>), <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ycg9kj/have_any_of_you_also_had_to_explain_to_someone/" rel="noopener noreferrer nofollow" target="_blank">The Debate Over Putting AI Back in the Box</a>, the blog's own art (<a href="/pubs/openweightllm/">Open Weight LLM: brand art</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/openweightllm/">Open Weight LLM</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk local AI access with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>What most shapes your local AI plans? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices" aria-label="Your reaction">
+    <fieldset class="poll"><legend>What most shapes your local AI plans?</legend>
+<button type="button" data-option="0"><span>Model size and quality</span><b></b></button>
+<button type="button" data-option="1"><span>GPU prices</span><b></b></button>
+<button type="button" data-option="2"><span>Offline access</span><b></b></button>
+<button type="button" data-option="3"><span>Something else</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Open Weight LLM by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="openweightllm" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Open Weight LLM</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/how-attention-changed-the-shape-of-ai" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/how-attention-changed-the-shape-of-ai/cc8d7a4d65e6/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/how-attention-changed-the-shape-of-ai">How Attention Changed the Shape of AI</a></h3>
+<p>Sequential models, the Transformer’s attention bet, and the cost of longer sequences.</p>    <span class="badges"><time datetime="2026-12-15T18:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">5:41 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/0f75b4305274/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table">AI Model Repairs, Local Control, and a Missing Lookup Table</a></h3>
+<p>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</p>    <span class="badges"><time datetime="2026-12-13T18:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:48 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/3ca869d3cba0/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes">AI Model Updates, Old Hardware Jokes, and Suspicious Likes</a></h3>
+<p>Qwen Unbound gets a targeted update, an old graphics card inspires jokes, and Hugging Face likes face scrutiny.</p>    <span class="badges"><time datetime="2026-12-12T18:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:35 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights/cdc372261267/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/qwen4s-ai-coding-leap-meets-bench-noise-and-bigger-weights">Qwen4’s AI Coding Leap Meets Bench Noise and Bigger Weights</a></h3>
+<p>A leaderboard jump, a nine-bug coding trial, and the extra storage behind Qwen4-35B-A3B.</p>    <span class="badges"><time datetime="2026-12-06T14:00:00Z">Dec 6, 2026</time><span>4 min read</span><span class="audio">6:12 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

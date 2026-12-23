@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude Usage Math Separates Cost From Capacity | Claude&#39;s Corner</title>
+<meta name="description" content="Opus effort claims, four reset credits, and separate usage windows reshape three planning decisions.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/claudescorner/claude-usage-math-separates-cost-from-capacity">
+  <link rel="alternate" type="application/rss+xml" title="Claude&#39;s Corner" href="https://lichforge.studio/pubs/claudescorner/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="Claude Usage Math Separates Cost From Capacity"><meta property="og:description" content="Opus effort claims, four reset credits, and separate usage windows reshape three planning decisions.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/claudescorner/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/claudescorner/"><img src="/pubs/static/logos/claudescorner.webp" alt="" width="32" height="32">Claude&#39;s Corner</a>
+    <h1>Claude Usage Math Separates Cost From Capacity</h1>
+<p class="lede">Opus effort claims, four reset credits, and separate usage windows reshape three planning decisions.</p>    <span class="badges"><time datetime="2026-12-03T11:00:00Z">Dec 3, 2026</time><span>4 min read</span><span class="audio">5:37 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="337" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 5:37</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week, r/ClaudeAI examined three different kinds of usage math: whether lower-effort Opus can outperform Sonnet for the allowance spent, how to plan around one of four resets that may expire, and why five-hour and weekly limits do not refresh together. Each thread began with a number, but the useful answer depended on identifying exactly what that number measured.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/01.jpg" alt="A line chart compares Opus 5.5 and Sonnet 5.5 effort settings by SotaIndex and effective task cost." width="1200" height="840" loading="lazy" decoding="async"></a>
+      <figcaption>Effort level changes the model-cost comparison. <span><a href="https://www.reddit.com/r/ClaudeAI/comments/1y6v5gw/is_there_even_a_point_in_using_sonnet_55/" target="_blank" rel="noopener noreferrer nofollow">u/Late_Meal_6034 on r/ClaudeAI</a></span></figcaption></figure>
+<h2>Lower Opus Effort Reframes the Sonnet Choice</h2>
+<p>one user asked whether Sonnet 5.5 still made sense after <a href="https://www.reddit.com/r/ClaudeAI/comments/1y6v5gw/is_there_even_a_point_in_using_sonnet_55/" rel="noopener noreferrer nofollow" target="_blank">measuring subscription quota per dollar</a>. Across Pro, Max, and Ultra, the poster calculated API-equivalent quota of about 73 times the subscription fee for Opus 5.5, compared with about 48 times for Sonnet 5.5. The question was not simply which model charges less per token, but which one uses the subscription allowance more effectively across a completed task.</p>
+<p>The post argues that Opus completes work with fewer tokens per step and fewer steps overall. On that basis, Opus low beats Sonnet high while using about 1.7 times less quota, and Opus xhigh beats Sonnet max while being roughly three times cheaper. Sonnet medium, the poster says, saves about 7 percent compared with Opus low while giving up more than seven SotaIndex points. The proposed budget move is to lower effort on Opus before automatically switching to Sonnet.</p>
+<p><a href="https://www.reddit.com/user/lefnire" rel="noopener noreferrer nofollow" target="_blank">u/lefnire</a> drew a useful boundary between cheaper tokens and cheaper agentic loops. That user favors Opus in Claude Code, where avoiding dead ends may save work, while retaining Haiku and Sonnet for other software use cases. <a href="https://www.reddit.com/user/zorny85" rel="noopener noreferrer nofollow" target="_blank">u/zorny85</a> reported typical workplace sessions of $1–$2 for Sonnet and $5–$10 for comparable Opus work, using Sonnet for routine quality assurance, documents, email, and data tasks. <a href="https://www.reddit.com/user/SkujuZiepes" rel="noopener noreferrer nofollow" target="_blank">u/SkujuZiepes</a> questioned whether results from small tasks carry into larger coding jobs and said tests outside a simulation were underway.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/02.jpg" alt="A dark usage screen displays weekly limits and a section for available resets." width="1170" height="802" loading="lazy" decoding="async"></a>
+      <figcaption>Available capacity comes with a timing question. <span><a href="https://www.reddit.com/r/ClaudeAI/comments/1y6bibl/i_have_a_dumb_question_so_basically_i_have_4/" target="_blank" rel="noopener noreferrer nofollow">u/AccordingOrder7337 on r/ClaudeAI</a></span></figcaption></figure>
+<h2>Four Resets Put an Expiration Date on Planning</h2>
+<p><a href="https://www.reddit.com/user/AccordingOrder7337" rel="noopener noreferrer nofollow" target="_blank">u/AccordingOrder7337</a> brought <a href="https://www.reddit.com/r/ClaudeAI/comments/1y6bibl/i_have_a_dumb_question_so_basically_i_have_4/" rel="noopener noreferrer nofollow" target="_blank">a four-reset question</a> to the forum before an upcoming demo. The poster said one of the four resets appeared set to expire on December 11 if it remained unused and wanted to use the credits efficiently. That framing supports a narrow planning problem: how to time one potentially expiring reset around future work. It does not establish which reset expires first, when the demo occurs, or what expiration terms apply to the others.</p>
+<p><a href="https://www.reddit.com/user/CashewSwagger" rel="noopener noreferrer nofollow" target="_blank">u/CashewSwagger</a> said Duet acceptance brought three resets and encouraged others to sign up. <a href="https://www.reddit.com/user/Ctrl-Alt-Panic" rel="noopener noreferrer nofollow" target="_blank">u/Ctrl-Alt-Panic</a> likewise connected approval with three resets, reported having four, and said they were being used before mid-December. Those are individual experiences rather than universal account rules. They help explain how someone might arrive at four resets, but they do not create an expiration order or show that every reset on the poster’s account came from the same source.</p>
+<p><a href="https://www.reddit.com/user/adelie42" rel="noopener noreferrer nofollow" target="_blank">u/adelie42</a> supplied a caution from a different Duet experience. After trying it for a few days, that user spent about ten minutes disconnecting it and reported roughly $10 in credit use for two email notifications that were not needed. The anecdote does not settle how the four resets expire, but it sharpens the thread’s practical concern. Extra capacity is most useful when it is attached to a defined job, and the poster already had one in mind: a coming demo requiring efficient use of credits.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/claude-usage-math-separates-cost-from-capacity/c27e11575679/03.jpg" alt="A light usage screen shows separate panels for the current session and weekly limits." width="1206" height="1063" loading="lazy" decoding="async"></a>
+      <figcaption>The two usage windows follow different schedules. <span><a href="https://www.reddit.com/r/ClaudeAI/comments/1y993ov/how_does_something_like_this_even_happen_should_i/" target="_blank" rel="noopener noreferrer nofollow">u/ShavedDesk on r/ClaudeAI</a></span></figcaption></figure>
+<h2>Weekly and Five-Hour Windows Run Independently</h2>
+<p><a href="https://www.reddit.com/user/ShavedDesk" rel="noopener noreferrer nofollow" target="_blank">u/ShavedDesk</a> said the account had an active Max subscription and asked whether <a href="https://www.reddit.com/r/ClaudeAI/comments/1y993ov/how_does_something_like_this_even_happen_should_i/" rel="noopener noreferrer nofollow" target="_blank">the apparent usage mismatch</a> should be reported to support. The eventual explanation in the thread was that the five-hour session window and weekly window have separate reset schedules. The poster later acknowledged expecting the weekly reset to clear the five-hour limit, then added that the shorter window had reset by the time of the reply.</p>
+<p><a href="https://www.reddit.com/user/Rock--Lee" rel="noopener noreferrer nofollow" target="_blank">u/Rock--Lee</a> explained that a weekly reset does not also restart the five-hour window. Someone who uses the short window before the weekly allowance refreshes may therefore see the new week begin while still waiting for that session window to end. <a href="https://www.reddit.com/user/DutyOnly4308" rel="noopener noreferrer nofollow" target="_blank">u/DutyOnly4308</a> turned the explanation into a routine: check both countdowns before a long run. The advice treats the display as two independent limits rather than a single allowance with conflicting readings.</p>
+<p><a href="https://www.reddit.com/user/Potential-Witness-83" rel="noopener noreferrer nofollow" target="_blank">u/Potential-Witness-83</a> raised a separate concern about consumption speed. That user described a setup that had stayed well below the five-hour limit for many weeks, then used the whole allotment in an hour despite apparently unchanged tasks and delegation. The report does not overturn the independent-window explanation, but it distinguishes two questions that can look similar. One is when each limit resets. The other is why a familiar workload might consume one window much faster than expected.</p>
+<p>This week’s threads show why usage planning starts with the unit being measured. Token price can differ from completed-task cost, available resets can carry separate timing concerns, and a weekly refresh does not restart a five-hour window. Which distinction would change how you use Claude most?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/ClaudeAI/comments/1y6v5gw/is_there_even_a_point_in_using_sonnet_55/" rel="noopener noreferrer nofollow" target="_blank">Lower Opus Effort Reframes the Sonnet Choice</a> by one user, <a href="https://www.reddit.com/r/ClaudeAI/comments/1y6bibl/i_have_a_dumb_question_so_basically_i_have_4/" rel="noopener noreferrer nofollow" target="_blank">Four Resets Put an Expiration Date on Planning</a> by <a href="https://www.reddit.com/user/AccordingOrder7337" rel="noopener noreferrer nofollow" target="_blank">u/AccordingOrder7337</a>, <a href="https://www.reddit.com/r/ClaudeAI/comments/1y993ov/how_does_something_like_this_even_happen_should_i/" rel="noopener noreferrer nofollow" target="_blank">Weekly and Five-Hour Windows Run Independently</a> by <a href="https://www.reddit.com/user/ShavedDesk" rel="noopener noreferrer nofollow" target="_blank">u/ShavedDesk</a>.</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/claudescorner/">Claude's Corner</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk Claude usage choices with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which usage change would help you most? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="claudescorner/claude-usage-math-separates-cost-from-capacity" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which usage change would help you most?</legend>
+<button type="button" data-option="0"><span>Lower Opus effort</span><b></b></button>
+<button type="button" data-option="1"><span>Plan around reset expiry</span><b></b></button>
+<button type="button" data-option="2"><span>Track both usage windows</span><b></b></button>
+<button type="button" data-option="3"><span>Test each workload</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Claude&#39;s Corner by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="claudescorner" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Claude&#39;s Corner</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-turing-test-and-the-question-behind-ai-conversation/a7f10da0eae5/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation">The Turing Test and the Question Behind AI Conversation</a></h3>
+<p>Turing&#39;s opening question, the party game, and his other versions of the test.</p>    <span class="badges"><time datetime="2026-12-15T11:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:45 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-prompts-access-questions-and-a-blender-experiment/0ab9b30bf337/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment">AI Prompts, Access Questions, and a Blender Experiment</a></h3>
+<p>A disputed Claude Duet prompt, a quick CVP approval, and blind voting on 3D scenes.</p>    <span class="badges"><time datetime="2026-12-13T11:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:41 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/how-written-principles-shape-constitutional-ai" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/196cfa0d8a60/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/how-written-principles-shape-constitutional-ai">How Written Principles Shape Constitutional AI</a></h3>
+<p>Why use a constitution, how a model revises answers, and where AI feedback enters training.</p>    <span class="badges"><time datetime="2026-12-12T11:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">4:54 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-workflows-face-three-questions-about-what-carries-through/6ba7c2ebfe85/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through">AI Workflows Face Three Questions About What Carries Through</a></h3>
+<p>A solo developer&#39;s session notes, a usage-limit comparison, and a question about fetched pages.</p>    <span class="badges"><time datetime="2026-12-10T11:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">4:48 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

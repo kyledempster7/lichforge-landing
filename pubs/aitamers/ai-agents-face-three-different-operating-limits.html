@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Agents Face Three Different Operating Limits | Ai_tamers</title>
+<meta name="description" content="Local DeepSeek queues, Microsoft’s full production bill, and a Copilot hierarchy tested one task at a time.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/aitamers/ai-agents-face-three-different-operating-limits">
+  <link rel="alternate" type="application/rss+xml" title="Ai_tamers" href="https://lichforge.studio/pubs/aitamers/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="AI Agents Face Three Different Operating Limits"><meta property="og:description" content="Local DeepSeek queues, Microsoft’s full production bill, and a Copilot hierarchy tested one task at a time.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/aitamers/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/aitamers/"><img src="/pubs/static/logos/aitamers.webp" alt="" width="32" height="32">Ai_tamers</a>
+    <h1>AI Agents Face Three Different Operating Limits</h1>
+<p class="lede">Local DeepSeek queues, Microsoft’s full production bill, and a Copilot hierarchy tested one task at a time.</p>    <span class="badges"><time datetime="2026-11-28T12:00:00Z">Nov 28, 2026</time><span>4 min read</span><span class="audio">6:21 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="381" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:21</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>These last two weeks on r/AI_Agents, three threads tested agent ambitions against different operating limits. Abundant local DeepSeek inference prompted a search for overnight work that produces inspectable results. A comparison of Microsoft and other platforms showed why credits and executions cannot represent the entire production bill. An advanced Excel user planned a Copilot operations hierarchy, encountered separate testing credits, and received a case for proving one controlled workflow first.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/01.jpg" alt="A DeepSeek chart compares the prefilling and decoding costs of DeepSeek-V3.1-Terminus and DeepSeek-V3.2-Exp across token positions." width="2400" height="1061" loading="lazy" decoding="async"></a>
+      <figcaption>DeepSeek costs across longer token positions. <span><a href="https://api-docs.deepseek.com/news/news250929" target="_blank" rel="noopener noreferrer nofollow">Image: DeepSeek, from https://api-docs.deepseek.com/news/news250929</a></span></figcaption></figure>
+<h2>DeepSeek’s Free-Token Question Becomes an Overnight Work Queue</h2>
+<p><a href="https://www.reddit.com/user/AbbreviationsLoud182" rel="noopener noreferrer nofollow" target="_blank">u/AbbreviationsLoud182</a> described <a href="https://www.reddit.com/r/AI_Agents/comments/1xwuu7w/i_have_basically_unlimited_access_to_a_locally/" rel="noopener noreferrer nofollow" target="_blank">a locally hosted DeepSeek setup</a> at work, where DeepSeek V4.1 Flash 1017 can run with little concern about token costs. Experiments with the Pi coding-agent harness, loops, and coding tasks had only begun to explore that capacity. The proposed queue included long-running coding work, repository audits, test generation, documentation maintenance, evaluations, and data labeling. The poster wanted practical routines that could run continuously or overnight, not another collection of theoretical agent use cases.</p>
+<p><a href="https://www.reddit.com/user/FunAd6672" rel="noopener noreferrer nofollow" target="_blank">u/FunAd6672</a> treated the available inference as a synthetic-data engine. Raw logs or messy internal documents could become cleaner fine-tuning datasets for smaller specialized models. <a href="https://www.reddit.com/user/Ok-Library1020" rel="noopener noreferrer nofollow" target="_blank">u/Ok-Library1020</a> suggested a more immediate overnight batch: read the day’s logs or CI failures, cluster recurring errors, and produce a short morning report with examples. Keeping that routine read-only limits what it can disturb while giving the team a straightforward way to see whether the report reduces morning triage work.</p>
+<p>The discussion also challenged the assumption that more available inference automatically creates useful work. <a href="https://www.reddit.com/user/Opening-Clock-7603" rel="noopener noreferrer nofollow" target="_blank">u/Opening-Clock-7603</a> proposed experimenting with prompts and agent systems to search for better results, while <a href="https://www.reddit.com/user/ManagingGenerally" rel="noopener noreferrer nofollow" target="_blank">u/ManagingGenerally</a> argued that many monitoring and updating ideas amount to churn rather than original output. That tension gives the local setup a practical standard: choose repeatable batch jobs with inspectable deliverables, such as datasets or clustered failure reports, and stop treating constant activity as evidence that the machine has found a valuable role.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/02.jpg" alt="A diagram labeled AG Ecosystem places Magentic-One under Apps and Extensions, AgentChat, and Core under Framework beside developer tools." width="2400" height="1593" loading="lazy" decoding="async"></a>
+      <figcaption>Microsoft’s layered agent ecosystem. <span><a href="https://www.microsoft.com/en-us/research/project/autogen/" target="_blank" rel="noopener noreferrer nofollow">Image: Microsoft, from https://www.microsoft.com/en-us/research/project/autogen/</a></span></figcaption></figure>
+<h2>Microsoft Copilot Credits Cover Only One Part of Production Cost</h2>
+<p><a href="https://www.reddit.com/user/AcanthaceaeLatter684" rel="noopener noreferrer nofollow" target="_blank">u/AcanthaceaeLatter684</a> asked <a href="https://www.reddit.com/r/AI_Agents/comments/1xvxjb3/how_much_does_it_actually_cost_to_run_ai_agents/" rel="noopener noreferrer nofollow" target="_blank">how production agent costs should be compared</a> when platforms meter different things. SimplAI uses credits and daily run limits, Salesforce Agentforce uses Flex Credits and conversations, Microsoft Copilot Studio uses Copilot Credits, and CrewAI and n8n use workflow executions. None of those units alone captures model tokens, hosting, API usage, integrations, or human review. Microsoft’s credit unit is therefore one line in the calculation, not a complete description of what an operating agent costs.</p>
+<p><a href="https://www.reddit.com/user/Normal-Knowledge-935" rel="noopener noreferrer nofollow" target="_blank">u/Normal-Knowledge-935</a> reported ten thousand CrewAI runs in one month at $1.80 per verified outcome before human evaluation time. Tokens accounted for only 30 percent of the total bill. <a href="https://www.reddit.com/user/krish_bhanderi" rel="noopener noreferrer nofollow" target="_blank">u/krish_bhanderi</a> supplied a broader calculation that includes model, tool, API, and hosting costs, adjusts them for retries, adds human-review time, and divides by correctly finished tasks. Their experience suggested that retries and review can cost more than tokens, making retry reduction a potentially cheaper intervention than changing platforms.</p>
+<p>The replies offered general accounting controls for anyone evaluating Microsoft or another platform. <a href="https://www.reddit.com/user/Packet-Exchange-Dev" rel="noopener noreferrer nofollow" target="_blank">u/Packet-Exchange-Dev</a> warned that a small slice of runs can loop on a failing tool call and spend many times the normal amount. The proposed safeguards were a hard step cap and attention to the ninety-fifth-percentile cost per task. <a href="https://www.reddit.com/user/Calm_Appearance357" rel="noopener noreferrer nofollow" target="_blank">u/Calm_Appearance357</a> added two separate clocks for difficult tasks: active human-review minutes and time waiting for approval. Copilot Credits belong on the dashboard, but so do retries, outlier runs, review work, and approval delays.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-face-three-different-operating-limits/7f87560f3cc9/03.jpg" alt="A GitHub Copilot interface flags a possible sessionCache race condition and shows a suggested Java change from HashMap to ConcurrentHashMap." width="2400" height="1493" loading="lazy" decoding="async"></a>
+      <figcaption>GitHub Copilot suggests a concurrency change. <span><a href="https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/" target="_blank" rel="noopener noreferrer nofollow">Image: GitHub Copilot, from https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/</a></span></figcaption></figure>
+<h2>GitHub Copilot Shows One Fix as Copilot Studio Starts With One Agent</h2>
+<p><a href="https://www.reddit.com/user/filopappa" rel="noopener noreferrer nofollow" target="_blank">u/filopappa</a> shared <a href="https://www.reddit.com/r/AI_Agents/comments/1xxc7bq/copilot_paid_agents/" rel="noopener noreferrer nofollow" target="_blank">a plan for a Copilot operations team</a> after an employer-funded subscription performed well with Excel, Power Query, and a complex multi-sheet workflow. The proposed hierarchy placed an Operations Director above specialists for supply chain, demand planning, and purchasing, with eventual connections to Outlook, SharePoint, and an ERP. The first custom Director was built in Microsoft Copilot Studio, but testing required credits. The poster abandoned that route and began investigating built-in agents believed to be included with the current subscription, though using less powerful models.</p>
+<p>The attached GitHub Copilot picture presents a narrowly defined intervention: it identifies a possible sessionCache race condition and suggests changing HashMap to ConcurrentHashMap. The thread’s operational plan received similarly focused advice. <a href="https://www.reddit.com/user/cuelark" rel="noopener noreferrer nofollow" target="_blank">u/cuelark</a> said Copilot Studio agent runs use separate credits that an ordinary Copilot seat does not cover. Instead of beginning with a Director and several sub-agents, the recommendation was one agent producing a weekly demand or purchasing report from one Excel file. Reliable performance there would show whether splitting the work is necessary.</p>
+<p><a href="https://www.reddit.com/user/HorusGodz" rel="noopener noreferrer nofollow" target="_blank">u/HorusGodz</a> warned that multiple agents do not automatically improve a system and can make debugging harder. <a href="https://www.reddit.com/user/Aware_Risk7076" rel="noopener noreferrer nofollow" target="_blank">u/Aware_Risk7076</a> made the first test precise: use only a copied weekly report, flag three discrepancies, cite each sheet and cell, and neither write back nor email anyone. <a href="https://www.reddit.com/user/my-aga" rel="noopener noreferrer nofollow" target="_blank">u/my-aga</a> identified a later concern involving connector identity. Maker-provided credentials can expose answers through the maker’s access, while end-user credentials preserve each person’s existing visibility. The larger hierarchy can wait until one read-only workflow and its permissions are understood.</p>
+<p>These last two weeks moved from abundant inference to incomplete cost meters and then to an ambitious hierarchy narrowed into one controlled assignment. DeepSeek still needs a worthwhile queue, Microsoft’s credits still need a fuller accounting frame, and Copilot Studio still needs proof that a bounded agent can perform reliably before a team is assembled. Which constraint would you tackle first: finding useful overnight work, measuring the whole bill, or proving one safe workflow?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/AI_Agents/comments/1xwuu7w/i_have_basically_unlimited_access_to_a_locally/" rel="noopener noreferrer nofollow" target="_blank">DeepSeek’s Free-Token Question Becomes an Overnight Work Que</a>, official picture of DeepSeek from <a href="https://api-docs.deepseek.com/news/news250929" rel="noopener noreferrer nofollow" target="_blank">api-docs.deepseek.com</a>, <a href="https://www.reddit.com/r/AI_Agents/comments/1xvxjb3/how_much_does_it_actually_cost_to_run_ai_agents/" rel="noopener noreferrer nofollow" target="_blank">Microsoft Copilot Credits Cover Only One Part of Production </a>, official picture of Microsoft from <a href="https://www.microsoft.com/en-us/research/project/autogen/" rel="noopener noreferrer nofollow" target="_blank">www.microsoft.com</a>, <a href="https://www.reddit.com/r/AI_Agents/comments/1xxc7bq/copilot_paid_agents/" rel="noopener noreferrer nofollow" target="_blank">GitHub Copilot Shows One Fix as Copilot Studio Starts With O</a>, official picture of GitHub Copilot from <a href="https://github.blog/news-insights/product-news/github-copilot-app-the-agent-native-desktop-experience/" rel="noopener noreferrer nofollow" target="_blank">github.blog</a>.</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/aitamers/">Ai_tamers</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk agent operating limits with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which agent constraint would you address first? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="aitamers/ai-agents-face-three-different-operating-limits" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which agent constraint would you address first?</legend>
+<button type="button" data-option="0"><span>Useful overnight work</span><b></b></button>
+<button type="button" data-option="1"><span>Full production cost</span><b></b></button>
+<button type="button" data-option="2"><span>Single-agent reliability</span><b></b></button>
+<button type="button" data-option="3"><span>Connector permissions</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Ai_tamers by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="aitamers" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Ai_tamers</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/what-makes-an-ai-agent-an-agent" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/what-makes-an-ai-agent-an-agent/7754a45af54a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/what-makes-an-ai-agent-an-agent">What Makes an AI Agent an Agent?</a></h3>
+<p>A broad definition, rational action, and the classic kinds of agents.</p>    <span class="badges"><time datetime="2026-12-15T15:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:53 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible">AI Builders Reconsider What Agents Leave Visible</a></h3>
+<p>Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</p>    <span class="badges"><time datetime="2026-12-13T15:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">6:12 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-workflows-seek-a-clearer-view/2f01d6c9b9c9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view">AI Agent Workflows Seek a Clearer View</a></h3>
+<p>Agent status alerts, shared development plans, and filtering team tasks.</p>    <span class="badges"><time datetime="2026-12-12T15:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:59 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agents-get-tested-at-the-handoff" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-get-tested-at-the-handoff/f4ca569e983a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agents-get-tested-at-the-handoff">AI Agents Get Tested at the Handoff</a></h3>
+<p>A two-model workflow, coding agents for business operations, and a vendor setup benchmark.</p>    <span class="badges"><time datetime="2026-12-10T15:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">5:29 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

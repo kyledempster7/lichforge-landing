@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Mac Apps Reveal Their Boundaries | Mac Automation Lab</title>
+<meta name="description" content="Ports traces local servers, SoundMarshal shapes Mac audio, and BookShelves organizes ebook libraries.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/macautomationlab/three-mac-apps-reveal-their-boundaries">
+  <link rel="alternate" type="application/rss+xml" title="Mac Automation Lab" href="https://lichforge.studio/pubs/macautomationlab/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="Three Mac Apps Reveal Their Boundaries"><meta property="og:description" content="Ports traces local servers, SoundMarshal shapes Mac audio, and BookShelves organizes ebook libraries.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/macautomationlab/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/macautomationlab/"><img src="/pubs/static/logos/macautomationlab.webp" alt="" width="32" height="32">Mac Automation Lab</a>
+    <h1>Three Mac Apps Reveal Their Boundaries</h1>
+<p class="lede">Ports traces local servers, SoundMarshal shapes Mac audio, and BookShelves organizes ebook libraries.</p>    <span class="badges"><time datetime="2026-11-28T13:00:00Z">Nov 28, 2026</time><span>5 min read</span><span class="audio">6:22 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="382" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:22</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week, three r/macapps releases tackle crowded corners of the Mac. Ports identifies the projects and launchers behind listening servers. SoundMarshal applies equalization across system audio while remembering output devices. BookShelves keeps expanding its native reader and library around user requests. Across all three threads, the revealing details emerged when people tested process ancestry, release packaging, audio routing, Calibre imports, PDF behavior, and sync boundaries.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/01.jpg" alt="Light and dark Ports panels show local servers grouped by project, with ports, launchers, containers, and expanded Redis process details." width="2160" height="1080" loading="lazy" decoding="async"></a>
+      <figcaption>Ports connects listening services to projects and launchers. <span><a href="https://www.reddit.com/r/macapps/comments/1y4wkjx/ports_a_menu_bar_app_that_shows_every_local/" target="_blank" rel="noopener noreferrer nofollow">u/AlteredStateOfMind on r/macapps</a></span></figcaption></figure>
+<h2>Ports Connects Every Listening Server to Its Origin</h2>
+<p><a href="https://www.reddit.com/user/AlteredStateOfMind" rel="noopener noreferrer nofollow" target="_blank">u/AlteredStateOfMind</a>, who identifies himself as developer Miko, introduced <a href="https://www.reddit.com/r/macapps/comments/1y4wkjx/ports_a_menu_bar_app_that_shows_every_local/" rel="noopener noreferrer nofollow" target="_blank">Ports and its automatic server discovery</a> after encountering too many development servers, including ones started by coding agents. The free menu-bar app finds listeners without setup, associates them with projects and frameworks, and identifies whether a terminal, editor, agent, Docker, or launch agent started them. It can stop or restart services, remember recently stopped commands, watch pinned ports, filter the list, and open projects in an editor or terminal. Ports requires macOS 26 and Apple silicon, remains closed source, and has no analytics or crash reporting.</p>
+<p><a href="https://www.reddit.com/user/Difficult_Duty2198" rel="noopener noreferrer nofollow" target="_blank">u/Difficult_Duty2198</a> asked whether containers and agent-started services appear. The developer explained that any container publishing a port to the Mac receives a row containing its name, image, and Compose project, plus stop and restart controls. A server listening only inside its container remains invisible because Ports examines listeners on the host. The launcher chain is intended to distinguish a server started by a person from one started by an agent. Ports can also show exact bind addresses and mark services reachable over a LAN or VPN, making accidental exposure easier to spot than a bare port number would.</p>
+<p><a href="https://www.reddit.com/user/Thiinad" rel="noopener noreferrer nofollow" target="_blank">u/Thiinad</a> reported that version 1.0.9 was rejected because an embedded Sparkle framework contained unsealed material. <a href="https://www.reddit.com/user/AlteredStateOfMind" rel="noopener noreferrer nofollow" target="_blank">u/AlteredStateOfMind</a> traced the problem to AppleDouble files carried inside the zip rather than the signing or notarization. Version 1.0.10 removed them, and the release process now unpacks each build before running codesign and spctl. The update also clarified guessed launchers, added a first-run login prompt, supplied a combined command-and-folder copy action, and offered to stop an idle watcher left behind after its server ends. A planned command-line tool would list servers as a table or JSON and control them by port.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/02.jpg" alt="A SoundMarshal promotional screen shows a dark Mac equalizer with presets, a glowing response curve, and ten frequency sliders on a purple-blue background." width="2400" height="1800" loading="lazy" decoding="async"></a>
+      <figcaption>SoundMarshal shapes system audio with device-specific presets. <span><a href="https://www.reddit.com/r/macapps/comments/1y5icpz/soundmarshal_a_free_systemwide_eq_for_mac_is_out/" target="_blank" rel="noopener noreferrer nofollow">u/Heuwzen on r/macapps</a></span></figcaption></figure>
+<h2>SoundMarshal Shapes One Equalizer Around Every Output</h2>
+<p><a href="https://www.reddit.com/user/Heuwzen" rel="noopener noreferrer nofollow" target="_blank">u/Heuwzen</a> announced <a href="https://www.reddit.com/r/macapps/comments/1y5icpz/soundmarshal_a_free_systemwide_eq_for_mac_is_out/" rel="noopener noreferrer nofollow" target="_blank">SoundMarshal’s system-wide equalizer</a> after a year of development. The free app applies equalization to anything the Mac plays, using either ten bands or a precise filter editor. Each output device keeps its own preset, which changes when the device changes. Individual apps can be lowered, muted, or assigned their own equalization. SoundMarshal uses facilities built into macOS, so there is no separate driver to install, and the developer says audio never leaves the Mac. Tips are optional, and there is no paid edition.</p>
+<p><a href="https://www.reddit.com/user/NeedleworkerThen297" rel="noopener noreferrer nofollow" target="_blank">u/NeedleworkerThen297</a> asked whether separate settings would survive frequent changes between AirPods and a USB DAC. That is the job of SoundMarshal’s per-device presets, although the discussion leaves several related details unresolved. Questions covered Bluetooth profile changes, virtual multi-output devices, switching delays, recording latency, and whether processing follows a DAC’s selected sample rate. Another question asked whether an app-specific curve stacks on top of the device curve or replaces it. The thread therefore moved quickly from the clarity of one system-wide equalizer to the varied device states and signal paths found in actual Mac setups.</p>
+<p><a href="https://www.reddit.com/user/Logged-In-Account" rel="noopener noreferrer nofollow" target="_blank">u/Logged-In-Account</a> requested Apple’s AUDynamicsProcessor across system audio, describing it as a live compressor for restraining abrupt nighttime sounds. <a href="https://www.reddit.com/user/Heuwzen" rel="noopener noreferrer nofollow" target="_blank">u/Heuwzen</a> returned with a narrower plan after initially resisting general plug-in hosting. SoundMarshal 1.2 was planned for this week with support for that Apple-provided effect. The developer’s distinction concerned security: arbitrary third-party plug-ins would require disabling a protection, while Apple’s included effects are signed by Apple and ship with macOS. SoundMarshal also includes AutoEq corrections for about 2,700 headphones and can import an EqualizerAPO ParametricEq file as a preset.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-reveal-their-boundaries/04376285774c/03.jpg" alt="A blue BookShelves banner pairs large library-focused text with a Mac displaying a dark grid of ebook and comic covers." width="2400" height="1500" loading="lazy" decoding="async"></a>
+      <figcaption>BookShelves combines native reading with library organization. <span><a href="https://www.reddit.com/r/macapps/comments/1y58p9t/calibres_ui_still_makes_me_cry_so_bookshelves/" target="_blank" rel="noopener noreferrer nofollow">u/Slight_Yesterday5484 on r/macapps</a></span></figcaption></figure>
+<h2>BookShelves Grows From Reader Into Library Manager</h2>
+<p><a href="https://www.reddit.com/user/Slight_Yesterday5484" rel="noopener noreferrer nofollow" target="_blank">u/Slight_Yesterday5484</a> returned with <a href="https://www.reddit.com/r/macapps/comments/1y58p9t/calibres_ui_still_makes_me_cry_so_bookshelves/" rel="noopener noreferrer nofollow" target="_blank">33 BookShelves updates since March</a>. Shipped requests include trackpad swipes, scrolling, margins, custom fonts, nested shelves, metadata editing, and page curls for books, PDFs, and comics. A Calibre library folder can be imported, while a Calibre wireless server communicates with KOReader. The Mac app also gained ordered series, two-page spreads, a reduced full-screen interface, catalog discovery, keyboard PDF navigation, several highlight-export formats, and 33 languages. The free tier permits ten books with every feature. A one-time $9.99 US Pro purchase adds unlimited books and the specified sync, sending, and export features.</p>
+<p>Long-term Calibre user <a href="https://www.reddit.com/user/MaxGaav" rel="noopener noreferrer nofollow" target="_blank">u/MaxGaav</a> tested those claims against more than 1,500 EPUBs and PDFs divided among seven virtual libraries. The developer said BookShelves provides All Books, built-in shelves, manual shelves, and tags that can be pinned to the sidebar. It does not generate shelves automatically from tag rules, so those virtual libraries would become shelves or pinned tags. Search covers fields including title, author, series, tags, and publisher, with prefixes for narrowing results, but it does not search the books’ text. Calibre import is also one-way: BookShelves copies books and metadata into its own library without writing later edits back to the Calibre source.</p>
+<p>Reading behavior remains as important as catalog structure. <a href="https://www.reddit.com/user/OfAnOldRepublic" rel="noopener noreferrer nofollow" target="_blank">u/OfAnOldRepublic</a> requested a status-bar option for pages remaining in a chapter and said auto-scroll was necessary before purchasing. The developer added the status option to the feature list but offered no date for auto-scroll. <a href="https://www.reddit.com/user/Disastrous_Seat1118" rel="noopener noreferrer nofollow" target="_blank">u/Disastrous_Seat1118</a> wanted PDF reading mode and page-turn animation. Version 1.0.45 subsequently brought page curl to PDFs on Mac, iPhone, and iPad, although continuous PDF scrolling remains absent. KOReader support has another boundary: BookShelves can send books and retrieve reading position when KOReader connects, but it does not yet include a KOSync client or continuous KOSync behavior.</p>
+<p>This week’s apps become most interesting at their boundaries. Ports must explain process ancestry and network exposure, SoundMarshal must preserve a clear signal path across changing devices, and BookShelves must balance a friendly native library with Calibre imports and varied reading habits. Which boundary would you test first on your own Mac?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/macapps/comments/1y4wkjx/ports_a_menu_bar_app_that_shows_every_local/" rel="noopener noreferrer nofollow" target="_blank">Ports Connects Every Listening Server to Its Origin</a> by <a href="https://www.reddit.com/user/AlteredStateOfMind" rel="noopener noreferrer nofollow" target="_blank">u/AlteredStateOfMind</a>, <a href="https://www.reddit.com/r/macapps/comments/1y5icpz/soundmarshal_a_free_systemwide_eq_for_mac_is_out/" rel="noopener noreferrer nofollow" target="_blank">SoundMarshal Shapes One Equalizer Around Every Output</a> by <a href="https://www.reddit.com/user/Heuwzen" rel="noopener noreferrer nofollow" target="_blank">u/Heuwzen</a>, <a href="https://www.reddit.com/r/macapps/comments/1y58p9t/calibres_ui_still_makes_me_cry_so_bookshelves/" rel="noopener noreferrer nofollow" target="_blank">BookShelves Grows From Reader Into Library Manager</a> by <a href="https://www.reddit.com/user/Slight_Yesterday5484" rel="noopener noreferrer nofollow" target="_blank">u/Slight_Yesterday5484</a>.</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/macautomationlab/">Mac Automation Lab</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk focused Mac utilities with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which app would make the biggest difference on your Mac? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="macautomationlab/three-mac-apps-reveal-their-boundaries" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which app would make the biggest difference on your Mac?</legend>
+<button type="button" data-option="0"><span>Ports</span><b></b></button>
+<button type="button" data-option="1"><span>SoundMarshal</span><b></b></button>
+<button type="button" data-option="2"><span>BookShelves</span><b></b></button>
+<button type="button" data-option="3"><span>None of these yet</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Mac Automation Lab by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="macautomationlab" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Mac Automation Lab</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images/280ddcf78f18/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images">Mac Apps Revisit Music, Paid Upgrades, and Local AI Images</a></h3>
+<p>MacAmp brings back Winamp, Boom 3D&#39;s padlocks draw scrutiny, and Radiant Canvas expands local image tools.</p>    <span class="badges"><time datetime="2026-12-15T12:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">5:57 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach/4d0805612fac/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach">Mac Apps Put Radar, Downloads, and Saved Deals Within Reach</a></h3>
+<p>Dreadcast opens on the weather map, Firelink combines download queues, and Solitaire Sessions improves saved deals.</p>    <span class="badges"><time datetime="2026-12-13T12:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:45 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-make-time-books-and-processes-visible/d5c155cc2463/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible">Three Mac Apps Make Time, Books, and Processes Visible</a></h3>
+<p>Hikage tracks activity, Biblio shelves books, and Steg maps narrated processes.</p>    <span class="badges"><time datetime="2026-12-12T12:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:35 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions">A Second Life for iMacs and Two Mac App Questions</a></h3>
+<p>Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.</p>    <span class="badges"><time datetime="2026-12-10T12:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">4:55 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

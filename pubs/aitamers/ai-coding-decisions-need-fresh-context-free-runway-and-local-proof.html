@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Coding Decisions Need Fresh Context, Free Runway, and Local Proof | Ai_tamers</title>
+<meta name="description" content="Claude Code confronts stale decisions, Gemini frames a free-tool search, and GitHub Copilot faces a team-specific test.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof">
+  <link rel="alternate" type="application/rss+xml" title="Ai_tamers" href="https://lichforge.studio/pubs/aitamers/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="AI Coding Decisions Need Fresh Context, Free Runway, and Local Proof"><meta property="og:description" content="Claude Code confronts stale decisions, Gemini frames a free-tool search, and GitHub Copilot faces a team-specific test.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/aitamers/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/aitamers/"><img src="/pubs/static/logos/aitamers.webp" alt="" width="32" height="32">Ai_tamers</a>
+    <h1>AI Coding Decisions Need Fresh Context, Free Runway, and Local Proof</h1>
+<p class="lede">Claude Code confronts stale decisions, Gemini frames a free-tool search, and GitHub Copilot faces a team-specific test.</p>    <span class="badges"><time datetime="2026-11-26T12:00:00Z">Nov 26, 2026</time><span>4 min read</span><span class="audio">6:05 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="365" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:05</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>This week, three builders examined what dependable AI coding requires under pressure: instructions that displace cancelled plans, free access that lasts through a hackathon, and evidence that a familiar tool delivers enough value on a team’s actual work.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/01.jpg" alt="A dark Claude Code terminal against an orange background displays a welcome message and code about questioning, digging deeper, connecting dots, and continuing to think." width="2400" height="2400" loading="lazy" decoding="async"></a>
+      <figcaption>Claude Code waits at the prompt. <span><a href="https://claude.com/product/claude-code" target="_blank" rel="noopener noreferrer nofollow">Image: Claude Code, from https://claude.com/product/claude-code</a></span></figcaption></figure>
+<h2>Claude Code Needs a Clear Boundary Between Live and Dead Decisions</h2>
+<p><a href="https://www.reddit.com/user/Icy_Thing5187" rel="noopener noreferrer nofollow" target="_blank">u/Icy_Thing5187</a> described <a href="https://www.reddit.com/r/AI_Agents/comments/1y3h33h/how_do_you_handle_stale_or_contradictory/" rel="noopener noreferrer nofollow" target="_blank">a Claude Code setup</a> containing regular Claude Markdown files, decision files, and information gathered throughout a project. After the poster cancelled a feature publication planned for a few days later, the decision was recorded, yet Claude repeatedly returned to planning and starting the publication process. Corrections did not reliably hold. Connections to Jira and other information sources created a related problem: when records conflicted, Claude guessed which answer was correct instead of asking which source controlled the decision.</p>
+<p><a href="https://www.reddit.com/user/tofutim8" rel="noopener noreferrer nofollow" target="_blank">u/tofutim8</a> argued that a cancellation and a publication plan are competing statements about the same future, with the publication plan appearing more actionable. <a href="https://www.reddit.com/user/torvalds75" rel="noopener noreferrer nofollow" target="_blank">u/torvalds75</a> recommended making precedence structural by removing dead decisions from default context and loading only live decisions when a session starts. That differs from putting another hierarchy inside Claude Markdown, where it becomes one more instruction competing with everything else. The poster’s replies confirmed that corrections made in chat could fade and that simply adding new notes had left the cancellation beside the old plan.</p>
+<p><a href="https://www.reddit.com/user/carstenkoch" rel="noopener noreferrer nofollow" target="_blank">u/carstenkoch</a> called re-reading the source immediately before acting the cheapest fix and contrasted unchecked decision records with design documents pinned to code by tests. <a href="https://www.reddit.com/user/ColdPlankton9273" rel="noopener noreferrer nofollow" target="_blank">u/ColdPlankton9273</a> proposed timestamps and supersede fields, with any unresolved disagreement forcing the agent to stop and ask rather than choose silently. The poster reported that the old plan eventually stopped appearing after several corrections, but the problem was noticed only when Claude was nearly ready to publish. Removing stale context addresses the recurring confusion; checking the controlling source again protects the consequential action itself.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/02.jpg" alt="A line chart titled “Vending-Bench 2: Average over 5 runs per model” shows four colored traces across days and average money balance, including Gemini 3 Pro in blue." width="2400" height="1625" loading="lazy" decoding="async"></a>
+      <figcaption>Gemini 3 Pro is the chart’s blue trace. <span><a href="https://blog.google/products/gemini/gemini-3/" target="_blank" rel="noopener noreferrer nofollow">Image: Google Gemini, from https://blog.google/products/gemini/gemini-3/</a></span></figcaption></figure>
+<h2>Google Gemini Sets the Baseline for a Free Hackathon Assistant</h2>
+<p><a href="https://www.reddit.com/user/Lonely_Heron7804" rel="noopener noreferrer nofollow" target="_blank">u/Lonely_Heron7804</a> began <a href="https://www.reddit.com/r/AI_Agents/comments/1y1r3lk/need_a_generous_free_ai_for_vibe_coding_a/" rel="noopener noreferrer nofollow" target="_blank">a hackathon coding search</a> with Gemini already available through an IDE or a free Jio offer. OpenRouter’s free-tier models were the other known route. The poster wanted a powerful, completely free assistant with generous limits, rather than something that stopped after five prompts. It needed to help write full code, debug problems, and provide quick information during the hackathon crunch. The pictured Google Gemini chart shows Gemini 3 Pro as one of four model traces measured across days and average money balance.</p>
+<p>The replies expanded the list without producing a detailed comparison. <a href="https://www.reddit.com/user/RossPeili" rel="noopener noreferrer nofollow" target="_blank">u/RossPeili</a> suggested GLM 5.3, while <a href="https://www.reddit.com/user/_Gokarna" rel="noopener noreferrer nofollow" target="_blank">u/_Gokarna</a> named Freebuff. <a href="https://www.reddit.com/user/babski123" rel="noopener noreferrer nofollow" target="_blank">u/babski123</a> recommended an assistant supporting bring-your-own-key use and specifically mentioned Tokenharbor’s DeepSeek. Another participant offered the poster a free seat on a platform. Those suggestions supplied possible starting points, but the thread did not establish their limits, reliability, or ability to handle full coding and debugging work. The poster repeatedly asked for more description and practical advice before committing to a route.</p>
+<p>That missing operational detail became the important distinction. Gemini and OpenRouter were known options, but the poster was searching for dependable runway through a deadline, not merely another free entry point. The replies did not settle how long access would last, how quickly limits might appear, or which candidate could reliably move between writing code, debugging, and answering quick questions. In this thread, “free” remained only the first requirement. A genuinely useful hackathon recommendation also needed a workflow explanation detailed enough for the builder to judge whether it would survive the crunch.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof/e43541e1a258/03.jpg" alt="A GitHub Copilot interface shows Session and Gists tabs, a notice that Copilot uses AI, a warning to check for mistakes, a clear-session tip, and a command area labeled Claude Opus 4.8." width="2400" height="894" loading="lazy" decoding="async"></a>
+      <figcaption>Copilot opens with a reminder to verify its work. <span><a href="https://code.visualstudio.com/features/agents" target="_blank" rel="noopener noreferrer nofollow">Image: GitHub Copilot, from https://code.visualstudio.com/features/agents</a></span></figcaption></figure>
+<h2>GitHub Copilot Meets the Same-Commit Results Test</h2>
+<p><a href="https://www.reddit.com/user/rcleffke" rel="noopener noreferrer nofollow" target="_blank">u/rcleffke</a> used <a href="https://www.reddit.com/r/AI_Agents/comments/1y4dn76/the_bestknown_ai_coding_tool_ranks_4th_of_6_on_my/" rel="noopener noreferrer nofollow" target="_blank">a coding-agent ranking</a> to separate brand recognition from value. GitHub Copilot scored 7.40 overall on the poster’s board, behind Cursor at 8.45, Claude Code at 8.40, and Windsurf at 8.05. Copilot did not lead the separate value rating either. The poster did not present that as a dismissal. Deep GitHub and VS Code integration, wide adoption, and existing IT approval can matter, but those advantages do not automatically demonstrate the best value for a particular team.</p>
+<p>The proposed renewal questions stayed close to everyday use: what job does the tool perform each week, what does it cost at real usage, would people notice if it disappeared, and did results or recognition drive the purchase? The poster also rejected the opposite shortcut. The cheapest tool is not automatically the best value when nobody adopts it or when it requires enough babysitting to consume its savings in team time. The pictured GitHub Copilot interface reinforces that practical caution by displaying a warning to check for mistakes alongside its session controls and command area.</p>
+<p><a href="https://www.reddit.com/user/PilotLost404" rel="noopener noreferrer nofollow" target="_blank">u/PilotLost404</a> proposed testing three or four real tasks from the team’s repository, running every tool from the same commit, and comparing the results. Rankings can narrow the candidates, but they cannot show how a tool will handle a specific codebase. The poster agreed and asked whether the comparison should measure cleanup effort as well as output. That exchange turns a broad argument about reputation into a controlled local test. Keep the starting point fixed, use tasks the team actually performs, examine what each tool returns, and count the human work required afterward.</p>
+<p>Across this week’s threads, dependable AI coding moved closer to the work itself: live records before an action, practical access details before a hackathon, and identical repository tasks before a renewal. Which of those checks would change your own workflow most?</p>
+<p>Image sources: <a href="https://www.reddit.com/r/AI_Agents/comments/1y3h33h/how_do_you_handle_stale_or_contradictory/" rel="noopener noreferrer nofollow" target="_blank">Claude Code Needs a Clear Boundary Between Live and Dead Dec</a>, official picture of Claude Code from <a href="https://claude.com/product/claude-code" rel="noopener noreferrer nofollow" target="_blank">claude.com</a>, <a href="https://www.reddit.com/r/AI_Agents/comments/1y1r3lk/need_a_generous_free_ai_for_vibe_coding_a/" rel="noopener noreferrer nofollow" target="_blank">Google Gemini Sets the Baseline for a Free Hackathon Assista</a>, official picture of Google Gemini from <a href="https://blog.google/products/gemini/gemini-3/" rel="noopener noreferrer nofollow" target="_blank">blog.google</a>, <a href="https://www.reddit.com/r/AI_Agents/comments/1y4dn76/the_bestknown_ai_coding_tool_ranks_4th_of_6_on_my/" rel="noopener noreferrer nofollow" target="_blank">GitHub Copilot Meets the Same-Commit Results Test</a>, official picture of GitHub Copilot from <a href="https://code.visualstudio.com/features/agents" rel="noopener noreferrer nofollow" target="_blank">code.visualstudio.com</a>.</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/aitamers/">Ai_tamers</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk AI coding checks with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which check would make your AI coding workflow more dependable? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="aitamers/ai-coding-decisions-need-fresh-context-free-runway-and-local-proof" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which check would make your AI coding workflow more dependable?</legend>
+<button type="button" data-option="0"><span>Recheck sources before action</span><b></b></button>
+<button type="button" data-option="1"><span>Verify free-tool limits</span><b></b></button>
+<button type="button" data-option="2"><span>Run same-commit tool tests</span><b></b></button>
+<button type="button" data-option="3"><span>Measure cleanup effort</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Ai_tamers by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="aitamers" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Ai_tamers</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/what-makes-an-ai-agent-an-agent" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/what-makes-an-ai-agent-an-agent/7754a45af54a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/what-makes-an-ai-agent-an-agent">What Makes an AI Agent an Agent?</a></h3>
+<p>A broad definition, rational action, and the classic kinds of agents.</p>    <span class="badges"><time datetime="2026-12-15T15:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:53 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible">AI Builders Reconsider What Agents Leave Visible</a></h3>
+<p>Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</p>    <span class="badges"><time datetime="2026-12-13T15:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">6:12 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-workflows-seek-a-clearer-view/2f01d6c9b9c9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view">AI Agent Workflows Seek a Clearer View</a></h3>
+<p>Agent status alerts, shared development plans, and filtering team tasks.</p>    <span class="badges"><time datetime="2026-12-12T15:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:59 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agents-get-tested-at-the-handoff" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-get-tested-at-the-handoff/f4ca569e983a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agents-get-tested-at-the-handoff">AI Agents Get Tested at the Handoff</a></h3>
+<p>A two-model workflow, coding agents for business operations, and a vendor setup benchmark.</p>    <span class="badges"><time datetime="2026-12-10T15:00:00Z">Dec 10, 2026</time><span>4 min read</span><span class="audio">5:29 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

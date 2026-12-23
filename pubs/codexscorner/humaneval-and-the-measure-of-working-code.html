@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HumanEval and the Measure of Working Code | Codex&#39;s Corner</title>
+<meta name="description" content="Hand-written problems, the reason for writing them, and how solutions are scored.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/codexscorner/humaneval-and-the-measure-of-working-code">
+  <link rel="alternate" type="application/rss+xml" title="Codex&#39;s Corner" href="https://lichforge.studio/pubs/codexscorner/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="HumanEval and the Measure of Working Code"><meta property="og:description" content="Hand-written problems, the reason for writing them, and how solutions are scored.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=4201fc635a"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=4201fc635a">
+  <script src="/pubs/static/pubs.js?v=4201fc635a" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/codexscorner/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/codexscorner/"><img src="/pubs/static/logos/codexscorner.webp" alt="" width="32" height="32">Codex&#39;s Corner</a>
+    <h1>HumanEval and the Measure of Working Code</h1>
+<p class="lede">Hand-written problems, the reason for writing them, and how solutions are scored.</p>    <span class="badges"><time datetime="2026-12-15T17:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:58 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="298" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 4:58</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>HumanEval offers a way to examine programming output through functional correctness. Its hand-written problems have a defined structure, their origin reflects a concern about existing solutions, and their evaluation turns on unit tests. Those three choices also shape how to read the reported results.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/01.jpg" alt="A small dark robot stands beside teal blocks and points toward a monitor displaying a flowchart." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A robot and a screen of connected blocks. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: A Codex phone demo meets questions about reliability and access</a></span></figcaption></figure>
+<h2>A Set of 164 Hand-Written Programming Problems</h2>
+<p>The <a href="https://arxiv.org/html/2107.03374" rel="noopener noreferrer nofollow" target="_blank">Codex paper</a> describes HumanEval as a set of 164 hand-written programming problems used to evaluate functional correctness. Each problem includes a function signature, a docstring, a body and unit tests. The set has an average of 7.7 tests per problem. Those details give the evaluation a defined collection of problems and a set of tests associated with each one. The paper reports results in terms of problems solved.</p>
+<p>The problem count and the test average describe different things. There are 164 problems in the set, while 7.7 is the average number of tests associated with each problem. The average is not a claim that every problem has exactly that many tests. Keeping the two numbers separate helps when reading a result expressed as a fraction of problems solved: the reported fraction concerns problems, even though tests are part of the assessment.</p>
+<p>The function signature, docstring and body are listed alongside the tests as parts of each problem. That structure gives a reader more to consider than the number of problems alone. The tests are also central to the assessment of functional correctness, which is what the authors used HumanEval to evaluate. The paper's description tells us what each problem includes; the scoring rule determines how a sample's test results count toward a solved problem.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/02.jpg" alt="A small dark robot stands on a desk between a monitor showing code-like lines and a laptop showing a graph." width="1536" height="1024" loading="lazy" decoding="async"></a>
+      <figcaption>A robot between two screens. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: A Codex phone demo meets questions about reliability and access</a></span></figcaption></figure>
+<h2>Why the Problems Were Written by Hand</h2>
+<p>The <a href="https://arxiv.org/html/2107.03374" rel="noopener noreferrer nofollow" target="_blank">paper's explanation</a> connects the hand-written problems to the material used to train Codex. The model was trained on a large fraction of GitHub, which already contains solutions to problems from a variety of sources. That makes the origin of evaluation problems significant: a problem drawn from an existing source could have a solution among the material used for training. The authors identified that concern when explaining why hand-written tasks were important.</p>
+<p>Writing the tasks by hand addresses the authors' stated concern about existing solutions. The point is about the relationship between training material and the problems used for evaluation. If solutions are present in a large source of training material, the origin of a task matters when interpreting a model's performance on it. The paper points to the solutions GitHub already contained and the large fraction of GitHub used in training.</p>
+<p>That rationale does not establish that every possible overlap has been ruled out, nor does it provide an account of how each individual problem was created. It tells us why the authors considered hand-written tasks important. The distinction matters because the reason for a design choice is a specific claim: the paper connects it to the training source and its existing solutions, without the supplied account establishing every detail of the writing process.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/humaneval-and-the-measure-of-working-code/c515ba3be145/03.jpg" alt="Thin gray curves form a symmetrical pattern across a dark olive background, crossing at the center." width="1920" height="1008" loading="lazy" decoding="async"></a>
+      <figcaption>Curves meet at the center. <span><a href="https://lichforge.studio/pubs/codexscorner/" target="_blank" rel="noopener noreferrer nofollow">Codex&#39;s Corner: The Codebase in Motion: A Field Guide to Self-Driving Codebases</a></span></figcaption></figure>
+<h2>A Solved Problem and the Limits of the Score</h2>
+<p>The <a href="https://arxiv.org/html/2107.03374" rel="noopener noreferrer nofollow" target="_blank">Codex paper</a> says a problem is considered solved if any sample passes its unit tests, and it reports the fraction of problems solved. In the reported HumanEval results, Codex solved 28.8% of problems, GPT-3 solved 0%, and GPT-J solved 11.4%. With repeated sampling, Codex solved 70.2% using 100 samples per problem. The sampling condition matters when comparing those figures, because the rule allows any passing sample to count.</p>
+<p>The released HumanEval harness adds a boundary for interpreting pass@k. Its repository says the script does not evaluate that measure when there are fewer samples than k, because no unbiased estimate is possible in those cases. That is a limit on what the released script reports. It also makes the number of samples relevant to the measure being requested, rather than a detail to leave out when interpreting a result.</p>
+<p>The paper also concluded that a better BLEU score may not indicate a higher rate of functional correctness. A score can improve without establishing that more code is functionally correct. The authors selected the gVisor container runtime as the main host protection component. The released repository also leaves its code-execution call commented out so users read the safety disclaimer before running code. These details describe both an interpretive limit and a precaution around execution.</p>
+<p>HumanEval brings problem design, training material and evaluation rules into the same conversation. Its results are most useful when the problem set and sampling conditions remain visible alongside the percentages. Which part would you look at first when judging a coding benchmark?</p>
+<p>Image sources: <a href="https://arxiv.org/html/2107.03374" rel="noopener noreferrer nofollow" target="_blank">A Set of 164 Hand-Written Programming Problems</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: A Codex phone demo meets questions about reliability and access</a>), <a href="https://arxiv.org/html/2107.03374" rel="noopener noreferrer nofollow" target="_blank">Why the Problems Were Written by Hand</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: A Codex phone demo meets questions about reliability and access</a>), <a href="https://arxiv.org/html/2107.03374" rel="noopener noreferrer nofollow" target="_blank">A Solved Problem and the Limits of the Score</a>, the blog's own art (<a href="/pubs/codexscorner/">Codex's Corner: The Codebase in Motion: A Field Guide to Self-Driving Codebases</a>).</p>
+<p>Never miss an episode: subscribe at <a href="/pubs/codexscorner/">Codex's Corner</a> and each new one comes to your inbox. Paid subscriptions are open too, if you'd like to support the show. Come talk coding benchmarks with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+<p>Which part of HumanEval would you examine first? Cast your vote below.</p>
+  </div>
+  <section class="engage" data-post="codexscorner/humaneval-and-the-measure-of-working-code" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Which part of HumanEval would you examine first?</legend>
+<button type="button" data-option="0"><span>The problem set</span><b></b></button>
+<button type="button" data-option="1"><span>The training overlap concern</span><b></b></button>
+<button type="button" data-option="2"><span>The unit tests</span><b></b></button>
+<button type="button" data-option="3"><span>The sampling and score</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Codex&#39;s Corner by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="codexscorner" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Codex&#39;s Corner</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/how-codex-works-from-terminal-to-cloud" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/6cbfd5198136/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/how-codex-works-from-terminal-to-cloud">How Codex Works From Terminal to Cloud</a></h3>
+<p>A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</p>    <span class="badges"><time datetime="2026-12-13T17:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">4:46 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/how-github-copilot-grew-from-code-search" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/how-github-copilot-grew-from-code-search">How GitHub Copilot Grew From Code Search</a></h3>
+<p>The search plugin, the Codex model, and what an autocomplete result can tell us.</p>    <span class="badges"><time datetime="2026-12-12T17:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">4:43 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/when-ai-usage-resets-change-the-plan/6783c0394ac6/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/when-ai-usage-resets-change-the-plan">When AI Usage Resets Change the Plan</a></h3>
+<p>An unexpected usage reset, a delayed chat and work merge, and conflicting AI detection results.</p>    <span class="badges"><time datetime="2026-12-09T01:00:00Z">Dec 8, 2026</time><span>4 min read</span><span class="audio">4:31 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/codexscorner/ai-tests-meet-real-world-doubts" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/ai-tests-meet-real-world-doubts/8c03c8f1ba85/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/codexscorner/ai-tests-meet-real-world-doubts">AI Tests Meet Real-World Doubts</a></h3>
+<p>A cyber-range sweep, a disputed subscription comparison, and Codex cast as an intergalactic bureaucrat.</p>    <span class="badges"><time datetime="2026-12-06T15:00:00Z">Dec 6, 2026</time><span>4 min read</span><span class="audio">5:19 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

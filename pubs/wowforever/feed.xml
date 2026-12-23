@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>WoW Forever Explorer</title>
+  <link>https://lichforge.studio/pubs/wowforever/</link>
+  <atom:link href="https://lichforge.studio/pubs/wowforever/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Issues and podcast episodes from WoW Forever Explorer.</description>
+  <language>en-us</language>
+  <itunes:author>Lichforge</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+
+  <itunes:type>episodic</itunes:type>
+  <itunes:image href="https://lichforge.studio/pubs/static/covers/wowforever.jpg"/>
+  <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+<lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0000</lastBuildDate>
+  <item>
+    <title>A Holy Priest Rabbit, a Small Egg Fortune and a Crochet Orc</title>
+    <link>https://lichforge.studio/pubs/wowforever/a-holy-priest-rabbit-a-small-egg-fortune-and-a-crochet-orc</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/a-holy-priest-rabbit-a-small-egg-fortune-and-a-crochet-orc</guid>
+    <pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate>
+    <description>A gank-proof rabbit, an egg flip, a tank economics fight, Skyborne models, a crochet orc and a long pug search.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/a-holy-priest-rabbit-a-small-egg-fortune-and-a-crochet-orc/517645e4c77f/episode.mp3" length="8361525" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>348</itunes:duration>
+  </item>
+  <item>
+    <title>Hats, Hair and a Winterspring Whiteout</title>
+    <link>https://lichforge.studio/pubs/wowforever/hats-hair-and-a-winterspring-whiteout</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/hats-hair-and-a-winterspring-whiteout</guid>
+    <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A wish for hair under hats, an undead hairstyle joke, and weather that transforms the view.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/hats-hair-and-a-winterspring-whiteout/4df750c3bb3c/episode.mp3" length="6849348" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>285</itunes:duration>
+  </item>
+  <item>
+    <title>Zul&#39;Gurub and the Arrival of Hakkar</title>
+    <link>https://lichforge.studio/pubs/wowforever/zulgurub-and-the-arrival-of-hakkar</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/zulgurub-and-the-arrival-of-hakkar</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A jungle capital, a broken empire, and the summoning of the blood god.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/zulgurub-and-the-arrival-of-hakkar/8ca8234f710b/episode.mp3" length="7408577" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>308</itunes:duration>
+  </item>
+  <item>
+    <title>A Level Two Milestone, Mulgore Chat, and Quests in Flight</title>
+    <link>https://lichforge.studio/pubs/wowforever/a-level-two-milestone-mulgore-chat-and-quests-in-flight</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/a-level-two-milestone-mulgore-chat-and-quests-in-flight</guid>
+    <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A painted journey begins, a bigger cow enters chat, and a player manages quests on a plane.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/a-level-two-milestone-mulgore-chat-and-quests-in-flight/9509dfeded19/episode.mp3" length="6949032" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>289</itunes:duration>
+  </item>
+  <item>
+    <title>Inside Blackwing Lair, Nefarian&#39;s Dragon Laboratories in Blackrock Spire</title>
+    <link>https://lichforge.studio/pubs/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>Where the lair sits, why Nefarian built it, and what his laboratories made.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire/97fcc5efe9af/episode.mp3" length="7731451" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>322</itunes:duration>
+  </item>
+  <item>
+    <title>Model Shock, Shaman Plans, and the AI Slop Question</title>
+    <link>https://lichforge.studio/pubs/wowforever/model-shock-shaman-plans-and-the-ai-slop-question</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/model-shock-shaman-plans-and-the-ai-slop-question</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Model mismatches, Enhancement worries, and a visual guide to class tuning.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/model-shock-shaman-plans-and-the-ai-slop-question/6de6f406ad6d/episode.mp3" length="8053697" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>335</itunes:duration>
+  </item>
+  <item>
+    <title>Onyxia Math, Long Horizons, and a Mountless Warrior</title>
+    <link>https://lichforge.studio/pubs/wowforever/onyxia-math-long-horizons-and-a-mountless-warrior</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/onyxia-math-long-horizons-and-a-mountless-warrior</guid>
+    <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A disputed raid roster, Shimmering Flats at full distance, and level 60 without a mount.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/onyxia-math-long-horizons-and-a-mountless-warrior/816d6153e293/episode.mp3" length="8259960" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>344</itunes:duration>
+  </item>
+  <item>
+    <title>The Blue Square, Ghost Ships, and a Pirate Torch</title>
+    <link>https://lichforge.studio/pubs/wowforever/the-blue-square-ghost-ships-and-a-pirate-torch</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/the-blue-square-ghost-ships-and-a-pirate-torch</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A mystery marker, empty ship decks, and one wonderfully strange transformation.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/the-blue-square-ghost-ships-and-a-pirate-torch/a45e362fda94/episode.mp3" length="8802889" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>366</itunes:duration>
+  </item>
+  <item>
+    <title>Three Rogues, One Peacebloom, and Shadowfang’s Smart Rooms</title>
+    <link>https://lichforge.studio/pubs/wowforever/three-rogues-one-peacebloom-and-shadowfangs-smart-rooms</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/three-rogues-one-peacebloom-and-shadowfangs-smart-rooms</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A healer pitch embraces loot competition, an herb prompts outrage, and Shadowfang Keep makes compact spaces memorable.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/three-rogues-one-peacebloom-and-shadowfangs-smart-rooms/94cbfdae6bbd/episode.mp3" length="8743329" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>364</itunes:duration>
+  </item>
+  <item>
+    <title>Alterac Valley&#39;s Horde Rush, a Level 21 Ring at Level 51, and Hunters With a Stable Full of New Pets</title>
+    <link>https://lichforge.studio/pubs/wowforever/alterac-valleys-horde-rush-a-level-21-ring-at-level-51-and-hunters-with-a</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/alterac-valleys-horde-rush-a-level-21-ring-at-level-51-and-hunters-with-a</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+    <description>r/wowforever this week on the race to the general in Alterac Valley, caster gear that stops getting better after level 30, and why hunters in Forever no longer all walk the same pet.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/alterac-valleys-horde-rush-a-level-21-ring-at-level-51-and-hunters-with-a/f66931e5dd28/episode.mp3" length="9002883" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>375</itunes:duration>
+  </item>
+</channel>
+</rss>
