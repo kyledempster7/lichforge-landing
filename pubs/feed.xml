@@ -15,6 +15,18 @@
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
+    <title>Mars in Space Engineers: Thin Air, Red Rock and Olympus Mons</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Why the red planet&#39;s thin atmosphere, constant cold and rich ground make it a survival start unlike any other.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons/b58399528071/episode.mp3" length="6266195" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>391</itunes:duration>
+  </item>
+  <item>
     <title>RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</title>
     <link>https://lichforge.studio/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</link>
     <guid isPermaLink="false">lichforge-pubs:aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>360</itunes:duration>
-  </item>
-  <item>
-    <title>Inside Blackwing Lair, Nefarian&#39;s Dragon Laboratories in Blackrock Spire</title>
-    <link>https://lichforge.studio/pubs/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</link>
-    <guid isPermaLink="false">lichforge-pubs:wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</guid>
-    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
-    <description>Where the lair sits, why Nefarian built it, and what his laboratories made.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire/97fcc5efe9af/episode.mp3" length="7731451" type="audio/mpeg"/>
-    <itunes:author>WoW Forever Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>322</itunes:duration>
   </item>
 </channel>
 </rss>
