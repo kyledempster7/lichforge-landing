@@ -27,6 +27,18 @@
     <itunes:duration>389</itunes:duration>
   </item>
   <item>
+    <title>The Colossus of Rhodes, in Civilization VI and in History</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A statue cast from an invader&#39;s weapons, a short life, a refused rebuild and a famous pose that scholars say never happened.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history/6ba26c2568a8/episode.mp3" length="7043179" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>440</itunes:duration>
+  </item>
+  <item>
     <title>Mars in Space Engineers: Thin Air, Red Rock and Olympus Mons</title>
     <link>https://lichforge.studio/pubs/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</link>
     <guid isPermaLink="false">lichforge-pubs:spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>315</itunes:duration>
-  </item>
-  <item>
-    <title>AI Workflows Face Three Questions About What Carries Through</title>
-    <link>https://lichforge.studio/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-workflows-face-three-questions-about-what-carries-through</guid>
-    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A solo developer&#39;s session notes, a usage-limit comparison, and a question about fetched pages.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-workflows-face-three-questions-about-what-carries-through/6ba7c2ebfe85/episode.mp3" length="6928969" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>288</itunes:duration>
   </item>
 </channel>
 </rss>
