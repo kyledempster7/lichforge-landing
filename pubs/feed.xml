@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/network.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>How Time Machine Decides What Your Mac Keeps, and Why It Looks Like a Tunnel</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Hourly, daily and weekly backups, hard links and APFS snapshots, and the time-tunnel interface that ties them all together.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel/4f1ceaac5f37/episode.mp3" length="6239455" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>389</itunes:duration>
+  </item>
   <item>
     <title>Mars in Space Engineers: Thin Air, Red Rock and Olympus Mons</title>
     <link>https://lichforge.studio/pubs/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</link>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>288</itunes:duration>
-  </item>
-  <item>
-    <title>AI Access Gets Squeezed Between Model Size and Hardware Prices</title>
-    <link>https://lichforge.studio/pubs/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</guid>
-    <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
-    <description>Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/episode.mp3" length="8650542" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>360</itunes:duration>
   </item>
 </channel>
 </rss>
