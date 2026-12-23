@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/jumpingspiderexplorer.jpg"/>
   <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>How the Bold Jumping Spider Hears Without Ears</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Experiments with Phidippus audax found freezing to an 80 Hz tone, brain responses past 3 metres and foreleg hairs that do an ear&#39;s job.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears/810f87611f77/episode.mp3" length="10774705" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>673</itunes:duration>
+  </item>
   <item>
     <title>Thorn’s Big Meal and JoJo’s Hammock</title>
     <link>https://lichforge.studio/pubs/jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock</link>
