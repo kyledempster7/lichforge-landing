@@ -387,6 +387,18 @@
     <itunes:duration>683</itunes:duration>
   </item>
   <item>
+    <title>How Emotions Stack, Weigh and Turn Into Wants in Paralives</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/how-emotions-stack-weigh-and-turn-into-wants-in-paralives</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/how-emotions-stack-weigh-and-turn-into-wants-in-paralives</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Paras can feel several emotions at once, some heavier than others, and each one can become a goal before bedtime.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/how-emotions-stack-weigh-and-turn-into-wants-in-paralives/7390fa2ae8a6/episode.mp3" length="6100256" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>381</itunes:duration>
+  </item>
+  <item>
     <title>The Delano Grape Strike: How Filipino and Mexican Farmworkers Won a Contract</title>
     <link>https://lichforge.studio/pubs/proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract</link>
     <guid isPermaLink="false">lichforge-pubs:proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>329</itunes:duration>
-  </item>
-  <item>
-    <title>The Core and the World Around It</title>
-    <link>https://lichforge.studio/pubs/corekeeper/the-core-and-the-world-around-it</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/the-core-and-the-world-around-it</guid>
-    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
-    <description>A silent starting point, the relics that charge it, and the civilization its voice recalls.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/the-core-and-the-world-around-it/4b306aa8e44f/episode.mp3" length="7308895" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>304</itunes:duration>
   </item>
 </channel>
 </rss>
