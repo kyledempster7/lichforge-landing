@@ -495,6 +495,18 @@
     <itunes:duration>364</itunes:duration>
   </item>
   <item>
+    <title>Stellaris AI Personalities: Why Some Neighbours Court You and Others Want You Gone</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How ethics, traits and government give every AI empire a temperament, and how to read it before you send an envoy.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you/94e2e63d4f70/episode.mp3" length="6221075" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>388</itunes:duration>
+  </item>
+  <item>
     <title>Concrete Without Water: Sulfur, Regolith and the Science Behind Surviving Mars</title>
     <link>https://lichforge.studio/pubs/survivingmarsexplorer/concrete-without-water-sulfur-regolith-and-the-science-behind-surviving-mars</link>
     <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/concrete-without-water-sulfur-regolith-and-the-science-behind-surviving-mars</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>288</itunes:duration>
-  </item>
-  <item>
-    <title>An Icy Giant, Hidden Citadels, and a Stability Mystery</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery</guid>
-    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A planet-sized asteroid, formidable defenses, and an unexplained empire penalty.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery/feff59236b6e/episode.mp3" length="7649322" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>318</itunes:duration>
   </item>
 </channel>
 </rss>
