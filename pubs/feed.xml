@@ -327,6 +327,18 @@
     <itunes:duration>372</itunes:duration>
   </item>
   <item>
+    <title>Stonehenge in Civilization VI: The Wonder That Starts a Religion</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/stonehenge-in-civilization-vi-the-wonder-that-starts-a-religion</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/stonehenge-in-civilization-vi-the-wonder-that-starts-a-religion</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Why one of Civ VI&#39;s very first wonders hands you a Great Prophet, and the real story of the stones that inspired it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/stonehenge-in-civilization-vi-the-wonder-that-starts-a-religion/10ba28c00ad4/episode.mp3" length="10715375" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>669</itunes:duration>
+  </item>
+  <item>
     <title>Theseus: Claude Shannon&#39;s Maze Mouse That Learned Its Way</title>
     <link>https://lichforge.studio/pubs/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</link>
     <guid isPermaLink="false">lichforge-pubs:claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>294</itunes:duration>
-  </item>
-  <item>
-    <title>A Red Jumper, a First Enclosure, and a Warm Place to Wait</title>
-    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/a-red-jumper-a-first-enclosure-and-a-warm-place-to-wait</link>
-    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/a-red-jumper-a-first-enclosure-and-a-warm-place-to-wait</guid>
-    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A Texas identification, a habitat built ahead of its resident, and a Colorado houseguest.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/a-red-jumper-a-first-enclosure-and-a-warm-place-to-wait/b980a049e53e/episode.mp3" length="7239931" type="audio/mpeg"/>
-    <itunes:author>Jumping Spider Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>301</itunes:duration>
   </item>
 </channel>
 </rss>
