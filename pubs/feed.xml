@@ -327,6 +327,18 @@
     <itunes:duration>663</itunes:duration>
   </item>
   <item>
+    <title>The Clay Caves in Core Keeper: Tin, Torch-Hunting Larvae and Ghorm the Devourer</title>
+    <link>https://lichforge.studio/pubs/corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A field guide to the clay biome around the Undergrounds: what you mine there, what hunts you there, and the giant grub that circles through it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer/8c889251cf55/episode.mp3" length="5538547" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>346</itunes:duration>
+  </item>
+  <item>
     <title>Arasaka&#39;s Origins in Cyberpunk 2077: From Wartime Manufacturer to Megacorp</title>
     <link>https://lichforge.studio/pubs/cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp</link>
     <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>286</itunes:duration>
-  </item>
-  <item>
-    <title>A City-State’s Manhattan Project and Two Stubborn Maps</title>
-    <link>https://lichforge.studio/pubs/civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps</link>
-    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps</guid>
-    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
-    <description>Hamdullahi builds a project, Shengle holds its ground, and Olympia disappears from a trade list.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps/5ec847afed46/episode.mp3" length="7910129" type="audio/mpeg"/>
-    <itunes:author>The Civilization Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>329</itunes:duration>
   </item>
 </channel>
 </rss>
