@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/witcherexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 14:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Noonwraith, a Polish Folk Spirit Who Haunts the Witcher&#39;s Fields</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a traditional Polish folk creature became one of the Witcher&#39;s eeriest monsters, and why a ring in the grass is best left alone.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields/2700b4f98cbb/episode.mp3" length="6164635" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>385</itunes:duration>
+  </item>
   <item>
     <title>Iorweth Returns as Ciri’s Future Sparks Debate</title>
     <link>https://lichforge.studio/pubs/witcherexplorer/iorweth-returns-as-ciris-future-sparks-debate</link>
