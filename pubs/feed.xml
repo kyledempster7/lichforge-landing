@@ -27,6 +27,18 @@
     <itunes:duration>389</itunes:duration>
   </item>
   <item>
+    <title>Goro Takemura: From the Slums of Chiba-11 to Saburo Arasaka&#39;s Bodyguard</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A boy who washed his shirt in a polluted canal became Arasaka&#39;s most loyal shield, and the developers made sure we would care about him.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard/5093931c122e/episode.mp3" length="6223150" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>388</itunes:duration>
+  </item>
+  <item>
     <title>The Colossus of Rhodes, in Civilization VI and in History</title>
     <link>https://lichforge.studio/pubs/civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history</link>
     <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>321</itunes:duration>
-  </item>
-  <item>
-    <title>A Pop-Can Visitor, Thistle’s Update, and Ghosty’s Surprise</title>
-    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/a-pop-can-visitor-thistles-update-and-ghostys-surprise</link>
-    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/a-pop-can-visitor-thistles-update-and-ghostys-surprise</guid>
-    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A small face on a can, a quick spider named Thistle, and an unexpected sack.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/a-pop-can-visitor-thistles-update-and-ghostys-surprise/025fce6c34bd/episode.mp3" length="8730165" type="audio/mpeg"/>
-    <itunes:author>Jumping Spider Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>363</itunes:duration>
   </item>
 </channel>
 </rss>
