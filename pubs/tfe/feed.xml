@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/fableexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Demon Doors: How Albion&#39;s Talking Gates Work and What They Want</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A guide to Fable&#39;s Old Kingdom doors, their challenges, their changing faces and their oddly theatrical personalities.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want/d59e425640bf/episode.mp3" length="9942143" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>621</itunes:duration>
+  </item>
   <item>
     <title>Bloodstone at the Edge of Albion</title>
     <link>https://lichforge.studio/pubs/fableexplorer/bloodstone-at-the-edge-of-albion</link>
