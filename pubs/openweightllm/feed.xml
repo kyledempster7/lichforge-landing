@@ -20,11 +20,11 @@
     <guid isPermaLink="false">lichforge-pubs:openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</guid>
     <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
     <description>A chip designed to accelerate computer graphics turned out to suit neural networks, thanks to its parallel structure and a platform called CUDA.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/57519e0bd835/episode.mp3" length="11711368" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/dc7e83025147/episode.mp3" length="11741879" type="audio/mpeg"/>
     <itunes:author>Open Weight LLM</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>731</itunes:duration>
+    <itunes:duration>733</itunes:duration>
   </item>
   <item>
     <title>How Attention Changed the Shape of AI</title>
@@ -44,7 +44,7 @@
     <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</guid>
     <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
     <description>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/0f75b4305274/episode.mp3" length="8357136" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/e81a9e7be336/episode.mp3" length="8357136" type="audio/mpeg"/>
     <itunes:author>Open Weight LLM</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
@@ -56,7 +56,7 @@
     <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</guid>
     <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
     <description>Qwen Unbound gets a targeted update, an old graphics card inspires jokes, and Hugging Face likes face scrutiny.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/3ca869d3cba0/episode.mp3" length="8049936" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/1e57cfbd60dc/episode.mp3" length="8049936" type="audio/mpeg"/>
     <itunes:author>Open Weight LLM</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
@@ -68,7 +68,7 @@
     <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</guid>
     <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
     <description>Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/036ba6f1eaa5/episode.mp3" length="8650542" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/e070da1bbdea/episode.mp3" length="8650542" type="audio/mpeg"/>
     <itunes:author>Open Weight LLM</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
