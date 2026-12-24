@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/wowforever.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Blackfathom Deeps: How Elune&#39;s Sunken Temple Became a Hydra&#39;s Lair</title>
+    <link>https://lichforge.studio/pubs/wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair</guid>
+    <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A temple to the moon goddess, sunk in the Great Sundering, came to host a cult raising a three-headed hydra for the Old Gods.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair/2548f75d25a6/episode.mp3" length="9279682" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>579</itunes:duration>
+  </item>
   <item>
     <title>A Holy Priest Rabbit, a Small Egg Fortune and a Crochet Orc</title>
     <link>https://lichforge.studio/pubs/wowforever/a-holy-priest-rabbit-a-small-egg-fortune-and-a-crochet-orc</link>
