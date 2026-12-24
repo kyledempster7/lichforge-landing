@@ -183,6 +183,18 @@
     <itunes:duration>403</itunes:duration>
   </item>
   <item>
+    <title>Parrot or Crow? How Often GitHub Copilot Recited Its Training Code</title>
+    <link>https://lichforge.studio/pubs/codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>GitHub studied an internal Copilot trial and found that 453,780 Python suggestions contained only 41 verbatim recitations.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code/03264a2efae6/episode.mp3" length="8197998" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>512</itunes:duration>
+  </item>
+  <item>
     <title>Omoroth the Sea Titan: The Core Keeper Boss You Summon With a Fishing Rod</title>
     <link>https://lichforge.studio/pubs/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</link>
     <guid isPermaLink="false">lichforge-pubs:corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>330</itunes:duration>
-  </item>
-  <item>
-    <title>Suramar: A City Built Around Magic</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/suramar-a-city-built-around-magic</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/suramar-a-city-built-around-magic</guid>
-    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A famous hometown, the Nightwell, and the cost of relying on it for nourishment.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/suramar-a-city-built-around-magic/58d492ec10f0/episode.mp3" length="6375382" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>265</itunes:duration>
   </item>
 </channel>
 </rss>
