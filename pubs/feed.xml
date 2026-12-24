@@ -327,6 +327,18 @@
     <itunes:duration>663</itunes:duration>
   </item>
   <item>
+    <title>The Arcane Sanctuary: Horazon&#39;s Floating Workshop in Diablo II</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A mage&#39;s hideout that drifted into its own dimension, a maze of impossible stairs, and the first game&#39;s Sorcerer waiting at its heart.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii/42aedb588f0e/episode.mp3" length="6053450" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>378</itunes:duration>
+  </item>
+  <item>
     <title>Knowledge Distillation: How a Big Model Teaches a Small One</title>
     <link>https://lichforge.studio/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</link>
     <guid isPermaLink="false">lichforge-pubs:openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>335</itunes:duration>
-  </item>
-  <item>
-    <title>A Spaceport Takes Shape, a Tunneler Makes Roads, and a Fighter Finds Its Range</title>
-    <link>https://lichforge.studio/pubs/spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range</link>
-    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range</guid>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A crater spaceport seeks ideas, the Mole Cricket tackles terrain, and the Paladin enters the fighter discussion.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range/faf48512fbbc/episode.mp3" length="8164038" type="audio/mpeg"/>
-    <itunes:author>Space Engineers Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>340</itunes:duration>
   </item>
 </channel>
 </rss>
