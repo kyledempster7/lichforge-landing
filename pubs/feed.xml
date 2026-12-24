@@ -423,6 +423,18 @@
     <itunes:duration>411</itunes:duration>
   </item>
   <item>
+    <title>Monarch Butterflies&#39; Long Migration to Mexico and the Relay Back North</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>One long-lived generation flies up to 3,000 miles to Mexico&#39;s fir forests, a relay of shorter lives returns north, and how they find the way is still debated.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north/e34ea09f5654/episode.mp3" length="6665766" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>416</itunes:duration>
+  </item>
+  <item>
     <title>The Finder: How the Mac&#39;s File Manager Went From Spatial Windows to Quick Look</title>
     <link>https://lichforge.studio/pubs/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</link>
     <guid isPermaLink="false">lichforge-pubs:macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>318</itunes:duration>
-  </item>
-  <item>
-    <title>Val&#39;sharah: A Forest Shaped by Druids and Memory</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory</guid>
-    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-    <description>The beginnings of druidism, Ashamane&#39;s crater, and the story of Black Rook Hold.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory/519ba44ec478/episode.mp3" length="6196078" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>258</itunes:duration>
   </item>
 </channel>
 </rss>
