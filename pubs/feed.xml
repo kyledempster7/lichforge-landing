@@ -387,6 +387,18 @@
     <itunes:duration>364</itunes:duration>
   </item>
   <item>
+    <title>Springtails: The Spring-Loaded Janitors Under Every Terrarium Leaf</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Six legs, a folded spring and an appetite for fungus: a guide to the tiny hexapods that help keep terrariums clean.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf/0a9b26e9c85b/episode.mp3" length="6655319" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>415</itunes:duration>
+  </item>
+  <item>
     <title>Gnomeregan: How the Gnomes Lost Their Capital</title>
     <link>https://lichforge.studio/pubs/wowforever/gnomeregan-how-the-gnomes-lost-their-capital</link>
     <guid isPermaLink="false">lichforge-pubs:wowforever/gnomeregan-how-the-gnomes-lost-their-capital</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>282</itunes:duration>
-  </item>
-  <item>
-    <title>A Memorial Highway Exit, a Bleak UK High Street and a Night-Shift Island City</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city</guid>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A road renamed for a friend&#39;s late father, UK shop signs that hit close to home, and a city built during 12 hour night shifts.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city/683f68d36443/episode.mp3" length="8255571" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>343</itunes:duration>
   </item>
 </channel>
 </rss>
