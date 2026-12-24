@@ -339,6 +339,18 @@
     <itunes:duration>391</itunes:duration>
   </item>
   <item>
+    <title>Stellaris Archaeological Sites: How Chapters, Clues and Relics Work</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A field guide to finding sites, working through a dig, losing one to a rival, and what the ground can give back.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work/5bcf43cdca2c/episode.mp3" length="6562951" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>410</itunes:duration>
+  </item>
+  <item>
     <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
     <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
     <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>337</itunes:duration>
-  </item>
-  <item>
-    <title>Niko Bellic&#39;s Long Fall from Astronaut Dreams to Liberty City</title>
-    <link>https://lichforge.studio/pubs/gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city</link>
-    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city</guid>
-    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
-    <description>A boy who dreamed of space, an ambush that took his friends, and the long run that ended in Liberty City.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city/43a9587c9c69/episode.mp3" length="7556535" type="audio/mpeg"/>
-    <itunes:author>The GTA Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>314</itunes:duration>
   </item>
 </channel>
 </rss>
