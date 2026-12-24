@@ -39,6 +39,18 @@
     <itunes:duration>621</itunes:duration>
   </item>
   <item>
+    <title>Alderney: How GTA IV Built Its Own Version of New Jersey</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A guide to the state west of Liberty City: its real-world model, its scrapped origins, its invented founder and the crime groups that run it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey/9e72650fc4f1/episode.mp3" length="9025967" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>564</itunes:duration>
+  </item>
+  <item>
     <title>The Arctic Tern: How a 100-Gram Seabird Makes the Longest Migration</title>
     <link>https://lichforge.studio/pubs/lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</link>
     <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>289</itunes:duration>
-  </item>
-  <item>
-    <title>A Passage Map, Room Designs and Oxygen Theories</title>
-    <link>https://lichforge.studio/pubs/corekeeper/a-passage-map-room-designs-and-oxygen-theories</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-passage-map-room-designs-and-oxygen-theories</guid>
-    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-    <description>An explored map, a builder&#39;s decorating choices, and speculation sparked by an oxygen bar.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-passage-map-room-designs-and-oxygen-theories/03f341abec31/episode.mp3" length="7095735" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>295</itunes:duration>
   </item>
 </channel>
 </rss>

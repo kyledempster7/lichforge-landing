@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/gtaexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Alderney: How GTA IV Built Its Own Version of New Jersey</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A guide to the state west of Liberty City: its real-world model, its scrapped origins, its invented founder and the crime groups that run it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey/9e72650fc4f1/episode.mp3" length="9025967" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>564</itunes:duration>
+  </item>
   <item>
     <title>Quiet Shotguns, Fake Documentaries and a Matching Tattoo in GTA VI</title>
     <link>https://lichforge.studio/pubs/gtaexplorer/quiet-shotguns-fake-documentaries-and-a-matching-tattoo-in-gta-vi</link>
