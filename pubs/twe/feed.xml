@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/wowexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Silvermoon City: Seven Thousand Years, One Fall, Two Rebuilds</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a stolen vial, a shield called Ban&#39;dinoriel and one traitor shaped the long story of the blood elf capital.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds/57b7925af5ce/episode.mp3" length="6039654" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>377</itunes:duration>
+  </item>
   <item>
     <title>Stormheim&#39;s Holy Land and the Fate of Its Warriors</title>
     <link>https://lichforge.studio/pubs/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</link>

@@ -87,6 +87,18 @@
     <itunes:duration>389</itunes:duration>
   </item>
   <item>
+    <title>Silvermoon City: Seven Thousand Years, One Fall, Two Rebuilds</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a stolen vial, a shield called Ban&#39;dinoriel and one traitor shaped the long story of the blood elf capital.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds/57b7925af5ce/episode.mp3" length="6039654" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>377</itunes:duration>
+  </item>
+  <item>
     <title>Omoroth the Sea Titan: The Core Keeper Boss You Summon With a Fishing Rod</title>
     <link>https://lichforge.studio/pubs/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</link>
     <guid isPermaLink="false">lichforge-pubs:corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>319</itunes:duration>
-  </item>
-  <item>
-    <title>A Passage Map, Room Designs and Oxygen Theories</title>
-    <link>https://lichforge.studio/pubs/corekeeper/a-passage-map-room-designs-and-oxygen-theories</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-passage-map-room-designs-and-oxygen-theories</guid>
-    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-    <description>An explored map, a builder&#39;s decorating choices, and speculation sparked by an oxygen bar.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-passage-map-room-designs-and-oxygen-theories/03f341abec31/episode.mp3" length="7095735" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>295</itunes:duration>
   </item>
 </channel>
 </rss>
