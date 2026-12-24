@@ -555,6 +555,18 @@
     <itunes:duration>618</itunes:duration>
   </item>
   <item>
+    <title>Highmountain: Tauren Tribes, Thunder Totem and Neltharion&#39;s Lair</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A guide from a hero&#39;s summit to a dragon&#39;s vault, and the stolen hammer that linked them.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair/2ef3dadc1587/episode.mp3" length="10347144" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>646</itunes:duration>
+  </item>
+  <item>
     <title>Gnomeregan: How the Gnomes Lost Their Capital</title>
     <link>https://lichforge.studio/pubs/wowforever/gnomeregan-how-the-gnomes-lost-their-capital</link>
     <guid isPermaLink="false">lichforge-pubs:wowforever/gnomeregan-how-the-gnomes-lost-their-capital</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>301</itunes:duration>
-  </item>
-  <item>
-    <title>No Grid Required: Building in Paralives</title>
-    <link>https://lichforge.studio/pubs/paralivesgazette/no-grid-required-building-in-paralives</link>
-    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/no-grid-required-building-in-paralives</guid>
-    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-    <description>Build Mode&#39;s scope, freely placed walls, and floors with changing heights.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/no-grid-required-building-in-paralives/59f1c35320bb/episode.mp3" length="6914550" type="audio/mpeg"/>
-    <itunes:author>Paralives Gazette</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>288</itunes:duration>
   </item>
 </channel>
 </rss>
