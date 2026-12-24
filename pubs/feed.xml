@@ -447,6 +447,18 @@
     <itunes:duration>415</itunes:duration>
   </item>
   <item>
+    <title>Nuclear Winter: Fallout 76&#39;s Battle Royale and the Vault That Had No Overseer</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a short-lived battle royale mode put players inside Vault 51, where a supercomputer manufactured crises to pick a leader.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer/a33bb244276d/episode.mp3" length="5903832" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>368</itunes:duration>
+  </item>
+  <item>
     <title>Gnomeregan: How the Gnomes Lost Their Capital</title>
     <link>https://lichforge.studio/pubs/wowforever/gnomeregan-how-the-gnomes-lost-their-capital</link>
     <guid isPermaLink="false">lichforge-pubs:wowforever/gnomeregan-how-the-gnomes-lost-their-capital</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>293</itunes:duration>
-  </item>
-  <item>
-    <title>Raid Rewards, Favorite Places, and a Damage Chart Debate</title>
-    <link>https://lichforge.studio/pubs/wowforever/raid-rewards-favorite-places-and-a-damage-chart-debate</link>
-    <guid isPermaLink="false">lichforge-pubs:wowforever/raid-rewards-favorite-places-and-a-damage-chart-debate</guid>
-    <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
-    <description>An incomplete epic loot list, memorable zones, and a closer look at boss damage rankings.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/raid-rewards-favorite-places-and-a-damage-chart-debate/48c2a9b54d67/episode.mp3" length="6865022" type="audio/mpeg"/>
-    <itunes:author>WoW Forever Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>286</itunes:duration>
   </item>
 </channel>
 </rss>
