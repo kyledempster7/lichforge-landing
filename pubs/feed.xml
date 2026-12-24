@@ -219,6 +219,18 @@
     <itunes:duration>383</itunes:duration>
   </item>
   <item>
+    <title>Mephisto in Diablo II: The Lord of Hatred, the Zakarum and the Moat</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/mephisto-in-diablo-ii-the-lord-of-hatred-the-zakarum-and-the-moat</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/mephisto-in-diablo-ii-the-lord-of-hatred-the-zakarum-and-the-moat</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a leaking soulstone turned a church, what waits in the Durance of Hate, and why a pool of blood can decide the Act III fight.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/mephisto-in-diablo-ii-the-lord-of-hatred-the-zakarum-and-the-moat/c6420858f362/episode.mp3" length="6622716" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>413</itunes:duration>
+  </item>
+  <item>
     <title>Labyrinthian: Bromjunaar, the Ruined Dragon Cult Capital of Skyrim</title>
     <link>https://lichforge.studio/pubs/elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</link>
     <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>322</itunes:duration>
-  </item>
-  <item>
-    <title>Mac Apps Put Radar, Downloads, and Saved Deals Within Reach</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach</guid>
-    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-    <description>Dreadcast opens on the weather map, Firelink combines download queues, and Solitaire Sessions improves saved deals.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach/3cd4f255959f/episode.mp3" length="8291934" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>345</itunes:duration>
   </item>
 </channel>
 </rss>
