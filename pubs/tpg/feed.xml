@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/paralivesgazette.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>How a Para&#39;s Personality Works in Paralives: Vibes, Talents and Perks</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A guide to the Vibe, Stats, Talents, Social perks and Lifestyles that shape every Para, and how they grow through play.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks/77952a89ab1b/episode.mp3" length="9690118" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>605</itunes:duration>
+  </item>
   <item>
     <title>Family Histories and a Townhouse With a Tricky Grid</title>
     <link>https://lichforge.studio/pubs/paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid</link>

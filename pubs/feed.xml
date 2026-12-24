@@ -231,6 +231,18 @@
     <itunes:duration>673</itunes:duration>
   </item>
   <item>
+    <title>How a Para&#39;s Personality Works in Paralives: Vibes, Talents and Perks</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A guide to the Vibe, Stats, Talents, Social perks and Lifestyles that shape every Para, and how they grow through play.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks/77952a89ab1b/episode.mp3" length="9690118" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>605</itunes:duration>
+  </item>
+  <item>
     <title>Mars in Space Engineers: Thin Air, Red Rock and Olympus Mons</title>
     <link>https://lichforge.studio/pubs/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</link>
     <guid isPermaLink="false">lichforge-pubs:spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>265</itunes:duration>
-  </item>
-  <item>
-    <title>A Vault Expedition, Crafting Tools, and the Odds of Loot</title>
-    <link>https://lichforge.studio/pubs/tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot</guid>
-    <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-    <description>A campaign investigates a sister vault, a companion app adds crafting, and a loot table gets a mathematical rethink.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot/8d7697ee8025/episode.mp3" length="7999780" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>333</itunes:duration>
   </item>
 </channel>
 </rss>
