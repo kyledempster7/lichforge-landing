@@ -27,6 +27,18 @@
     <itunes:duration>733</itunes:duration>
   </item>
   <item>
+    <title>Knowledge Distillation: How a Big Model Teaches a Small One</title>
+    <link>https://lichforge.studio/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Teacher and student models, soft outputs and temperature, and why distilling a model is not the same as compressing it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one/32fec422c08d/episode.mp3" length="10937714" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>683</itunes:duration>
+  </item>
+  <item>
     <title>How Attention Changed the Shape of AI</title>
     <link>https://lichforge.studio/pubs/openweightllm/how-attention-changed-the-shape-of-ai</link>
     <guid isPermaLink="false">lichforge-pubs:openweightllm/how-attention-changed-the-shape-of-ai</guid>
