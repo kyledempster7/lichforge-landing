@@ -15,6 +15,18 @@
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
+    <title>How Stellaris Space Combat Works: Shields, Evasion and Knowing When to Run</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Why the bigger fleet does not always win, from damage layers and hit chances to force disparity and the rules of retreat.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run/e56898004c70/episode.mp3" length="5885446" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>367</itunes:duration>
+  </item>
+  <item>
     <title>Fallout&#39;s Divergence and the American 1950s That Never Ended</title>
     <link>https://lichforge.studio/pubs/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</link>
     <guid isPermaLink="false">lichforge-pubs:tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>325</itunes:duration>
-  </item>
-  <item>
-    <title>A Second Life for iMacs and Two Mac App Questions</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-    <description>Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/c50a20840d92/episode.mp3" length="7101377" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>295</itunes:duration>
   </item>
 </channel>
 </rss>
