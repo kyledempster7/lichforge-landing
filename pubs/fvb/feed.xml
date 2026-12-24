@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/vaultbroadcast.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A real giant ground sloth, a cave in West Virginia, three large claws and a gentle wasteland creature with mushrooms in its fur.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth/d39b6808b4b7/episode.mp3" length="6143736" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>383</itunes:duration>
+  </item>
   <item>
     <title>Big Shots, Packed Stashes and a Gold Axolotl</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl</link>
