@@ -375,6 +375,18 @@
     <itunes:duration>364</itunes:duration>
   </item>
   <item>
+    <title>Gnomeregan: How the Gnomes Lost Their Capital</title>
+    <link>https://lichforge.studio/pubs/wowforever/gnomeregan-how-the-gnomes-lost-their-capital</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/gnomeregan-how-the-gnomes-lost-their-capital</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The mechanical city of World of Warcraft, the order that poisoned it, the madman who crowned himself king, and the dungeon left behind.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/gnomeregan-how-the-gnomes-lost-their-capital/23afc5a33382/episode.mp3" length="6392399" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>399</itunes:duration>
+  </item>
+  <item>
     <title>Blackfathom Deeps: How Elune&#39;s Sunken Temple Became a Hydra&#39;s Lair</title>
     <link>https://lichforge.studio/pubs/wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair</link>
     <guid isPermaLink="false">lichforge-pubs:wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>310</itunes:duration>
-  </item>
-  <item>
-    <title>Three Mac Apps Make Time, Books, and Processes Visible</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/three-mac-apps-make-time-books-and-processes-visible</guid>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-    <description>Hikage tracks activity, Biblio shelves books, and Steg maps narrated processes.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-make-time-books-and-processes-visible/d5c155cc2463/episode.mp3" length="8044920" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>335</itunes:duration>
   </item>
 </channel>
 </rss>
