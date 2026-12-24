@@ -543,6 +543,18 @@
     <itunes:duration>415</itunes:duration>
   </item>
   <item>
+    <title>Brahmin: The Two-Headed Cattle That Carry Fallout&#39;s Wasteland Economy</title>
+    <link>https://lichforge.studio/pubs/tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a mutated cow became caravan, dairy, fuel and industry across the Fallout series, and why it was very nearly a giant gopher.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy/9ef3fef54dc6/episode.mp3" length="6292136" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>393</itunes:duration>
+  </item>
+  <item>
     <title>Nuclear Winter: Fallout 76&#39;s Battle Royale and the Vault That Had No Overseer</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</link>
     <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>341</itunes:duration>
-  </item>
-  <item>
-    <title>Gaga, Keanu and the Romance Mod Debate</title>
-    <link>https://lichforge.studio/pubs/cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate</link>
-    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate</guid>
-    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-    <description>Celebrity casting, a Cyberpunk wish and a menu full of romance mods.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate/1eb253103436/episode.mp3" length="7066896" type="audio/mpeg"/>
-    <itunes:author>Cyberpunk Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>294</itunes:duration>
   </item>
 </channel>
 </rss>
