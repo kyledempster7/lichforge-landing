@@ -303,6 +303,18 @@
     <itunes:duration>377</itunes:duration>
   </item>
   <item>
+    <title>The Wailing Caverns: Naralex and the Nightmare Under the Barrens</title>
+    <link>https://lichforge.studio/pubs/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How one druid&#39;s plan to green the Barrens left caves full of deviate beasts, the Druids of the Fang and a colossal albino murloc.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens/e01299a6cb96/episode.mp3" length="6206844" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>387</itunes:duration>
+  </item>
+  <item>
     <title>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules</title>
     <link>https://lichforge.studio/pubs/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</link>
     <guid isPermaLink="false">lichforge-pubs:aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>325</itunes:duration>
-  </item>
-  <item>
-    <title>The Responders and the Christmas Flood</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/the-responders-and-the-christmas-flood</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-responders-and-the-christmas-flood</guid>
-    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A volunteer relief organization, its work in Charleston and Flatwoods, and the flood that displaced its survivors.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-responders-and-the-christmas-flood/33d8153609cf/episode.mp3" length="6672552" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>277</itunes:duration>
   </item>
 </channel>
 </rss>

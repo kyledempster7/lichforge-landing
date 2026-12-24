@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/wowforever.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Thu, 24 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Wailing Caverns: Naralex and the Nightmare Under the Barrens</title>
+    <link>https://lichforge.studio/pubs/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How one druid&#39;s plan to green the Barrens left caves full of deviate beasts, the Druids of the Fang and a colossal albino murloc.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens/e01299a6cb96/episode.mp3" length="6206844" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>387</itunes:duration>
+  </item>
   <item>
     <title>Gnomeregan: How the Gnomes Lost Their Capital</title>
     <link>https://lichforge.studio/pubs/wowforever/gnomeregan-how-the-gnomes-lost-their-capital</link>
