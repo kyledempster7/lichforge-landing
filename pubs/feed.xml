@@ -267,6 +267,18 @@
     <itunes:duration>391</itunes:duration>
   </item>
   <item>
+    <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The glittering drops on a sundew are a working trap, and the plant moves to close it around its prey.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects/5b97794f43ce/episode.mp3" length="10705339" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>669</itunes:duration>
+  </item>
+  <item>
     <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
     <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>303</itunes:duration>
-  </item>
-  <item>
-    <title>How Much Stellaris Fits in a Galaxy?</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/how-much-stellaris-fits-in-a-galaxy</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-much-stellaris-fits-in-a-galaxy</guid>
-    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A long tutorial joke, a rare achievement, and a galaxy with sixteen stars.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/how-much-stellaris-fits-in-a-galaxy/9b2820128446/episode.mp3" length="7933325" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>330</itunes:duration>
   </item>
 </channel>
 </rss>

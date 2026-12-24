@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/terrariumexplorer.jpg"/>
   <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The glittering drops on a sundew are a working trap, and the plant moves to close it around its prey.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects/5b97794f43ce/episode.mp3" length="10705339" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>669</itunes:duration>
+  </item>
   <item>
     <title>Doors, Lids, and White Blobs</title>
     <link>https://lichforge.studio/pubs/terrariumexplorer/doors-lids-and-white-blobs</link>
