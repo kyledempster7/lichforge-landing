@@ -327,6 +327,18 @@
     <itunes:duration>663</itunes:duration>
   </item>
   <item>
+    <title>Arasaka&#39;s Origins in Cyberpunk 2077: From Wartime Manufacturer to Megacorp</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a hidden family fortune, a vision in a cherry grove and a 1970 security division built the Arasaka Corporation.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp/4d391f7e37c8/episode.mp3" length="10476723" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>654</itunes:duration>
+  </item>
+  <item>
     <title>The Arcane Sanctuary: Horazon&#39;s Floating Workshop in Diablo II</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>343</itunes:duration>
-  </item>
-  <item>
-    <title>Methane Leaks, Fish Welfare, and Pollution in the Mississippi</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi</guid>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-    <description>Satellite observations in New Mexico, questions about fish suffering, and a Dow pollution report.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi/cd474fe230d4/episode.mp3" length="7443686" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>310</itunes:duration>
   </item>
 </channel>
 </rss>
