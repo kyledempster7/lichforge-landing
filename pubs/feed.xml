@@ -243,6 +243,18 @@
     <itunes:duration>383</itunes:duration>
   </item>
   <item>
+    <title>Balverines in Fable: The Balvorn Myth, the Bite and the Howl</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Where Fable&#39;s werewolf-like enemies come from, how their curse is said to spread, and how to survive their vanishing leap.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl/4d41c1ed9f8b/episode.mp3" length="6420416" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>401</itunes:duration>
+  </item>
+  <item>
     <title>How the Bold Jumping Spider Hears Without Ears</title>
     <link>https://lichforge.studio/pubs/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</link>
     <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>306</itunes:duration>
-  </item>
-  <item>
-    <title>Crowded Lakes, a Monkey Remembered, and Data Center Pollution</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution</guid>
-    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-    <description>Visitor caps at Canadian lakes, Punch&#39;s death, and questions about a power plant&#39;s emissions.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution/b105dc54b38a/episode.mp3" length="7747124" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>322</itunes:duration>
   </item>
 </channel>
 </rss>
