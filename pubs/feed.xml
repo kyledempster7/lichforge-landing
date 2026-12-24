@@ -27,6 +27,18 @@
     <itunes:duration>389</itunes:duration>
   </item>
   <item>
+    <title>Labyrinthian: Bromjunaar, the Ruined Dragon Cult Capital of Skyrim</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Once a grand temple to the dragons and the capital of Skyrim, Labyrinthian now holds masks, a mage&#39;s maze and a part of the Staff of Chaos.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim/f4ac279b3205/episode.mp3" length="6118241" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>382</itunes:duration>
+  </item>
+  <item>
     <title>Goro Takemura: From the Slums of Chiba-11 to Saburo Arasaka&#39;s Bodyguard</title>
     <link>https://lichforge.studio/pubs/cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard</link>
     <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>311</itunes:duration>
-  </item>
-  <item>
-    <title>New Neighbors and Two Places Full of Personality</title>
-    <link>https://lichforge.studio/pubs/paralivesgazette/new-neighbors-and-two-places-full-of-personality</link>
-    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/new-neighbors-and-two-places-full-of-personality</guid>
-    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A townie family’s names, a seaside restaurant build, and a colorful bed nook.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/new-neighbors-and-two-places-full-of-personality/982c0a8a6103/episode.mp3" length="7707000" type="audio/mpeg"/>
-    <itunes:author>Paralives Gazette</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>321</itunes:duration>
   </item>
 </channel>
 </rss>
