@@ -351,6 +351,18 @@
     <itunes:duration>378</itunes:duration>
   </item>
   <item>
+    <title>Inside GTA&#39;s Epsilon Program: Cris Formage&#39;s Cult in GTA V and Online</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>From a taxed headquarters in Rockford Hills to Michael&#39;s tract hunt and a robe earned by tipping 577 times in one session.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online/c58e6f3a293c/episode.mp3" length="6053036" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>378</itunes:duration>
+  </item>
+  <item>
     <title>The Finder: How the Mac&#39;s File Manager Went From Spatial Windows to Quick Look</title>
     <link>https://lichforge.studio/pubs/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</link>
     <guid isPermaLink="false">lichforge-pubs:macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>304</itunes:duration>
-  </item>
-  <item>
-    <title>GTA 6&#39;s Awards Record, a Parody Snub and a Case Nobody Can Open</title>
-    <link>https://lichforge.studio/pubs/gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open</link>
-    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open</guid>
-    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
-    <description>A disputed Game Awards record, a joke thread about a robbed Tenebrae Lux, and a mystery case from Little Cuba.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open/9189dda9f931/episode.mp3" length="8367167" type="audio/mpeg"/>
-    <itunes:author>The GTA Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>348</itunes:duration>
   </item>
 </channel>
 </rss>
