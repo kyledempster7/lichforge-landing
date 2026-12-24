@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/corekeeper.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Omoroth the Sea Titan: The Core Keeper Boss You Summon With a Fishing Rod</title>
+    <link>https://lichforge.studio/pubs/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The second of Core Keeper&#39;s six titans answers a cast into a whirlpool, then fights back with whirlwinds, dives, tentacles and a temper.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod/09bc847e8d58/episode.mp3" length="6317617" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>394</itunes:duration>
+  </item>
   <item>
     <title>A Wormy Worksite, a Cicada Grave and Vanishing Copper</title>
     <link>https://lichforge.studio/pubs/corekeeper/a-wormy-worksite-a-cicada-grave-and-vanishing-copper</link>

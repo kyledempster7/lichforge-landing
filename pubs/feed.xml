@@ -75,6 +75,18 @@
     <itunes:duration>389</itunes:duration>
   </item>
   <item>
+    <title>Omoroth the Sea Titan: The Core Keeper Boss You Summon With a Fishing Rod</title>
+    <link>https://lichforge.studio/pubs/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The second of Core Keeper&#39;s six titans answers a cast into a whirlpool, then fights back with whirlwinds, dives, tentacles and a temper.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod/09bc847e8d58/episode.mp3" length="6317617" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>394</itunes:duration>
+  </item>
+  <item>
     <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
     <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>304</itunes:duration>
-  </item>
-  <item>
-    <title>A Wobbly Mining Rover and a Base Bound for Space</title>
-    <link>https://lichforge.studio/pubs/spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space</link>
-    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A folding drill arm, Space Battleship Yamato replicas, and the challenge of lifting an existing base.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space/b907caca9431/episode.mp3" length="7806057" type="audio/mpeg"/>
-    <itunes:author>Space Engineers Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>325</itunes:duration>
   </item>
 </channel>
 </rss>
