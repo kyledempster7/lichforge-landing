@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/survivingmarsexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 14:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Geoscape Dome, Sanity on Mars and the Overview Effect</title>
+    <link>https://lichforge.studio/pubs/survivingmarsexplorer/the-geoscape-dome-sanity-on-mars-and-the-overview-effect</link>
+    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/the-geoscape-dome-sanity-on-mars-and-the-overview-effect</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Why Surviving Mars sells a dome that imitates Earth, and what astronauts report when they look back at their home planet.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/the-geoscape-dome-sanity-on-mars-and-the-overview-effect/46c3f46cf196/episode.mp3" length="5872055" type="audio/mpeg"/>
+    <itunes:author>Surviving Mars Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>366</itunes:duration>
+  </item>
   <item>
     <title>When Mars Turns Against the Colony</title>
     <link>https://lichforge.studio/pubs/survivingmarsexplorer/when-mars-turns-against-the-colony</link>
