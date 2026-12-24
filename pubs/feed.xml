@@ -351,6 +351,18 @@
     <itunes:duration>663</itunes:duration>
   </item>
   <item>
+    <title>The Codex: How the Book Beat the Scroll</title>
+    <link>https://lichforge.studio/pubs/codexscorner/the-codex-how-the-book-beat-the-scroll</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/the-codex-how-the-book-beat-the-scroll</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Where the word codex comes from, how folded and sewn pages overtook the scroll, and the reading tools that change made possible.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/the-codex-how-the-book-beat-the-scroll/eaa35107d8e7/episode.mp3" length="6211829" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>388</itunes:duration>
+  </item>
+  <item>
     <title>The Clay Caves in Core Keeper: Tin, Torch-Hunting Larvae and Ghorm the Devourer</title>
     <link>https://lichforge.studio/pubs/corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer</link>
     <guid isPermaLink="false">lichforge-pubs:corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>277</itunes:duration>
-  </item>
-  <item>
-    <title>AI Prompts, Access Questions, and a Blender Experiment</title>
-    <link>https://lichforge.studio/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-prompts-access-questions-and-a-blender-experiment</guid>
-    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A disputed Claude Duet prompt, a quick CVP approval, and blind voting on 3D scenes.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-prompts-access-questions-and-a-blender-experiment/85fcb0f9bd0b/episode.mp3" length="8184728" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>341</itunes:duration>
   </item>
 </channel>
 </rss>

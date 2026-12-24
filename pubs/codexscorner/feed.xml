@@ -27,6 +27,18 @@
     <itunes:duration>512</itunes:duration>
   </item>
   <item>
+    <title>The Codex: How the Book Beat the Scroll</title>
+    <link>https://lichforge.studio/pubs/codexscorner/the-codex-how-the-book-beat-the-scroll</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/the-codex-how-the-book-beat-the-scroll</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Where the word codex comes from, how folded and sewn pages overtook the scroll, and the reading tools that change made possible.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/the-codex-how-the-book-beat-the-scroll/eaa35107d8e7/episode.mp3" length="6211829" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>388</itunes:duration>
+  </item>
+  <item>
     <title>HumanEval and the Measure of Working Code</title>
     <link>https://lichforge.studio/pubs/codexscorner/humaneval-and-the-measure-of-working-code</link>
     <guid isPermaLink="false">lichforge-pubs:codexscorner/humaneval-and-the-measure-of-working-code</guid>
