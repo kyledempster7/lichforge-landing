@@ -387,6 +387,18 @@
     <itunes:duration>430</itunes:duration>
   </item>
   <item>
+    <title>The Northern Wastes: The Frozen North of Fable: The Lost Chapters</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>From silent Cullis Gates and the Snowspire Oracle to the Necropolis, a lost town where many ghosts have not realised they are dead.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters/a6943dcefe7c/episode.mp3" length="6381550" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>398</itunes:duration>
+  </item>
+  <item>
     <title>Inside GTA&#39;s Epsilon Program: Cris Formage&#39;s Cult in GTA V and Online</title>
     <link>https://lichforge.studio/pubs/gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online</link>
     <guid isPermaLink="false">lichforge-pubs:gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>258</itunes:duration>
-  </item>
-  <item>
-    <title>AI Model Updates, Old Hardware Jokes, and Suspicious Likes</title>
-    <link>https://lichforge.studio/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</guid>
-    <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-    <description>Qwen Unbound gets a targeted update, an old graphics card inspires jokes, and Hugging Face likes face scrutiny.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/1e57cfbd60dc/episode.mp3" length="8049936" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>335</itunes:duration>
   </item>
 </channel>
 </rss>
