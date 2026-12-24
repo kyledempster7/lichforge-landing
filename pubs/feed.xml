@@ -315,6 +315,18 @@
     <itunes:duration>405</itunes:duration>
   </item>
   <item>
+    <title>Zoning and the RCI Meter: What Demand Really Means in Cities: Skylines</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The three bars track workers, commercial staff and unemployment. Here is how they connect to zoning, land value and building levels.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines/47f9e3ef4f97/episode.mp3" length="5959005" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>372</itunes:duration>
+  </item>
+  <item>
     <title>Theseus: Claude Shannon&#39;s Maze Mouse That Learned Its Way</title>
     <link>https://lichforge.studio/pubs/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</link>
     <guid isPermaLink="false">lichforge-pubs:claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>335</itunes:duration>
-  </item>
-  <item>
-    <title>How GitHub Copilot Grew From Code Search</title>
-    <link>https://lichforge.studio/pubs/codexscorner/how-github-copilot-grew-from-code-search</link>
-    <guid isPermaLink="false">lichforge-pubs:codexscorner/how-github-copilot-grew-from-code-search</guid>
-    <pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
-    <description>The search plugin, the Codex model, and what an autocomplete result can tell us.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/9d6d322341a9/episode.mp3" length="6802954" type="audio/mpeg"/>
-    <itunes:author>Codex&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>283</itunes:duration>
   </item>
 </channel>
 </rss>
