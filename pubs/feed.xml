@@ -15,6 +15,18 @@
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
+    <title>Fallout&#39;s Divergence and the American 1950s That Never Ended</title>
+    <link>https://lichforge.studio/pubs/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How Fallout&#39;s history split from ours, why its America kept the look of the 1950s, and what retrofuturism gives a game master.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended/b3907b491814/episode.mp3" length="6957518" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>434</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>295</itunes:duration>
-  </item>
-  <item>
-    <title>Roadless Forests, Polluted Rivers, and Warming Alligator Nests</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A forest rule fight, a Kansas settlement, and concern for alligator nests.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests/026591c69f35/episode.mp3" length="7080062" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>294</itunes:duration>
   </item>
 </channel>
 </rss>
