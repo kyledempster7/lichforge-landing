@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/openweightllm.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Tue, 15 Dec 2026 18:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>From GeForce 256 to Tensor Cores: How Graphics Chips Became AI Engines</title>
+    <link>https://lichforge.studio/pubs/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A chip designed to accelerate computer graphics turned out to suit neural networks, thanks to its parallel structure and a platform called CUDA.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/9dd6eef09c43/episode.mp3" length="11720145" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>732</itunes:duration>
+  </item>
   <item>
     <title>How Attention Changed the Shape of AI</title>
     <link>https://lichforge.studio/pubs/openweightllm/how-attention-changed-the-shape-of-ai</link>

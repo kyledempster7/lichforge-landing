@@ -75,6 +75,18 @@
     <itunes:duration>389</itunes:duration>
   </item>
   <item>
+    <title>From GeForce 256 to Tensor Cores: How Graphics Chips Became AI Engines</title>
+    <link>https://lichforge.studio/pubs/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A chip designed to accelerate computer graphics turned out to suit neural networks, thanks to its parallel structure and a platform called CUDA.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/9dd6eef09c43/episode.mp3" length="11720145" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>732</itunes:duration>
+  </item>
+  <item>
     <title>How Stellaris Space Combat Works: Shields, Evasion and Knowing When to Run</title>
     <link>https://lichforge.studio/pubs/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</link>
     <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>329</itunes:duration>
-  </item>
-  <item>
-    <title>Cards, Consequences, and Geralt’s Artistic Reputation</title>
-    <link>https://lichforge.studio/pubs/witcherexplorer/cards-consequences-and-geralts-artistic-reputation</link>
-    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/cards-consequences-and-geralts-artistic-reputation</guid>
-    <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
-    <description>A Gwent invitation, a first ending, and a troll’s take on Geralt’s art.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/cards-consequences-and-geralts-artistic-reputation/331c956b6eef/episode.mp3" length="6849975" type="audio/mpeg"/>
-    <itunes:author>The Witcher Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>285</itunes:duration>
   </item>
 </channel>
 </rss>
