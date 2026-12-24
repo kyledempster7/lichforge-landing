@@ -15,6 +15,18 @@
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
+    <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>An archangel&#39;s world of refuge, a secret claim on the Worldstone, a son struck down, and the statues that rose inside his Cathedral.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power/6680614ec5fb/episode.mp3" length="6538703" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>408</itunes:duration>
+  </item>
+  <item>
     <title>The Noonwraith, a Polish Folk Spirit Who Haunts the Witcher&#39;s Fields</title>
     <link>https://lichforge.studio/pubs/witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields</link>
     <guid isPermaLink="false">lichforge-pubs:witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>294</itunes:duration>
-  </item>
-  <item>
-    <title>A Mysterious Helper and Two Gear Questions</title>
-    <link>https://lichforge.studio/pubs/diabloexplorer/a-mysterious-helper-and-two-gear-questions</link>
-    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/a-mysterious-helper-and-two-gear-questions</guid>
-    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A Warlock companion, Mythic transfiguration, and a midseason wishlist.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/a-mysterious-helper-and-two-gear-questions/a66e678fc189/episode.mp3" length="7338360" type="audio/mpeg"/>
-    <itunes:author>The Diablo Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>305</itunes:duration>
   </item>
 </channel>
 </rss>
