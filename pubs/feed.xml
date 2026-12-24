@@ -291,6 +291,18 @@
     <itunes:duration>411</itunes:duration>
   </item>
   <item>
+    <title>The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family</title>
+    <link>https://lichforge.studio/pubs/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/episode.mp3" length="7281008" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>455</itunes:duration>
+  </item>
+  <item>
     <title>How a Para&#39;s Personality Works in Paralives: Vibes, Talents and Perks</title>
     <link>https://lichforge.studio/pubs/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</link>
     <guid isPermaLink="false">lichforge-pubs:paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>292</itunes:duration>
-  </item>
-  <item>
-    <title>How Snowfall Taught Cities: Skylines to Heat, Plow and Power a Winter City</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city</guid>
-    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-    <description>Permanent snow inspired by Finland, a power grid strained by cold homes, and the choice between oil boilers and geothermal heat.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city/fe9ab5eaf8cc/episode.mp3" length="7491333" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>312</itunes:duration>
   </item>
 </channel>
 </rss>

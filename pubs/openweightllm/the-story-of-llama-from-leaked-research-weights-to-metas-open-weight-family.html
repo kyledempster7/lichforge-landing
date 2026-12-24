@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family | Open Weight LLM</title>
+<meta name="description" content="How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family">
+  <link rel="alternate" type="application/rss+xml" title="Open Weight LLM" href="https://lichforge.studio/pubs/openweightllm/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family"><meta property="og:description" content="How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=238c11f242"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=238c11f242">
+  <script src="/pubs/static/pubs.js?v=238c11f242" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/openweightllm/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/openweightllm/"><img src="/pubs/static/logos/openweightllm.webp" alt="" width="32" height="32">Open Weight LLM</a>
+    <h1>The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family</h1>
+<p class="lede">How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.</p>    <span class="badges"><time datetime="2026-12-25T15:00:00Z">Dec 25, 2026</time><span>5 min read</span><span class="audio">7:35 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="455" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 7:35</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>In February 2023, Meta offered a new language model to researchers who applied and were approved, one case at a time. A week later, a torrent of its weights was loose on the internet, linked from an online imageboard. That model was Llama. We follow it from a guarded research release, through the leak and a piece of software that let computers without a powerful GPU run it, to Llama 2 and its chat versions. And we end on a quarrel over two words that Meta uses for Llama and others refuse to grant it: open source.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/01.jpg" alt="A white llama with a red tassel at its neck stands in tall dry grass behind a wire fence below a green hillside." width="1600" height="1200" loading="lazy" decoding="async"></a>
+      <figcaption>Meta&#39;s model shares its name with an Andean animal: a llama standing in tall grass behind a wire fence, photographed in 2025. <span><a href="https://www.inaturalist.org/photos/490737816" target="_blank" rel="noopener noreferrer nofollow">iNaturalist user diegocarau (CC0)</a></span></figcaption></figure>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/02.jpg" alt="A cream-colored clay vessel shaped like a llama&#39;s head, with pointed ears, a curved stirrup handle and spout, and orange painted stripes." width="1686" height="2197" loading="lazy" decoding="async"></a>
+      <figcaption>Long before the language model, the llama was a subject for makers: a Moche ceramic vessel in the form of a llama&#39;s head, 100 BCE–500 CE. <span><a href="https://www.artic.edu/artworks/6304" target="_blank" rel="noopener noreferrer nofollow">Moche (100 BCE–500 CE), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+<h2>A research model that got out in a week</h2>
+<p>The first Llama was <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">announced on February 24, 2023</a>, with a blog post and a paper describing its training, architecture and performance. Meta trained it only on publicly available information, and at several model sizes, with the intention of making it more accessible to different hardware. Meta AI reported that its 13 billion parameter version beat the much larger GPT-3, with 175 billion parameters, on most natural language processing benchmarks. The inference code used to run the model was released under an open-source licence. The weights themselves were handled very differently.</p>
+<p>Access ran through an application process, with weights granted, in the words of Meta's announcement, &quot;on a case-by-case basis to academic researchers&quot;, along with people in government, civil society and industry research laboratories, under a non-commercial licence. It did not hold. On March 3, 2023, <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">a torrent containing Llama's weights</a> was uploaded, a link to it was shared on an online imageboard, and from there it spread through online AI communities. That same day, someone opened a pull request on the main Llama repository asking to add the magnet link to the official documentation. We have to admire the nerve, if not the method.</p>
+<p>Meta pushed back. On March 6 it filed takedown requests against HuggingFace repositories linked in a later pull request, calling them &quot;unauthorized distribution&quot;, and HuggingFace complied. But on March 10, exactly one week after the torrent, software developer Georgi Gerganov <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">released llama.cpp as open source</a>. It was a re-implementation of Llama in C++, and it let systems without a powerful GPU run the model locally. Simon Willison was one of several people who compared Llama to Stable Diffusion, an openly distributed text-to-image model that set off a rapid proliferation of tools, techniques and software.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/03.jpg" alt="Water rushes over large rocks below a hill with a timber-framed church and a tall spire, under heavy clouds." width="2000" height="2586" loading="lazy" decoding="async"></a>
+      <figcaption>A torrent of a different kind: Jacob van Ruisdael&#39;s Landscape with a Church by a Torrent, oil on canvas, painted about 1670. <span><a href="https://clevelandart.org/art/1962.256" target="_blank" rel="noopener noreferrer nofollow">Jacob van Ruisdael (Dutch, 1628/29–1682) (c. 1670), Cleveland Museum of Art (CC0)</a></span></figcaption></figure>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/04.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/04.jpg" alt="A painted mountain gorge with tall rock cliffs, pine trees, a large waterfall feeding a foaming river, and small travellers with carts on a road beside it." width="2000" height="1289" loading="lazy" decoding="async"></a>
+      <figcaption>One week after release, the weights were running free: Torrent and Waterfall in the Alps, a gouache drawing by Louis Bélanger, 1792. <span><a href="https://clevelandart.org/art/1996.251" target="_blank" rel="noopener noreferrer nofollow">Louis Bélanger (French, 1756–1816) (1792), Cleveland Museum of Art (CC0)</a></span></figcaption></figure>
+<h2>Llama 2 arrives with chat versions</h2>
+<p>The next chapter came on July 18, 2023, when, in partnership with Microsoft, Meta <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">announced Llama 2</a>. It came in three sizes: 7, 13 and 70 billion parameters. The architecture stayed largely unchanged from the first Llama, but 40 percent more data went into training the foundation models, which saw two trillion tokens, and that data set was curated to remove websites that often disclose personal data. In a further departure, all the models were released with weights and could be used for many commercial use cases. The case-by-case gate of February had given way to something far wider.</p>
+<p>For anyone who wanted to talk to the model, the bigger change was the chat versions. Llama 1 models were available only as foundation models, trained with self-supervised learning and without fine-tuning, although the original paper did contain examples of instruction-tuned versions. Starting with Llama 2, Meta released <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">instruction fine-tuned versions alongside the foundation models</a>. Llama 2 Chat was derived from the foundation models. For alignment, human annotators wrote prompts and compared two model outputs, giving confidence levels and separate safety labels, and two reward models were trained from those preferences, one for safety and one for helpfulness.</p>
+<p>The detail we find most telling is a fairly small number. Llama 2 Chat was additionally fine-tuned on 27,540 prompt-response pairs created for the project, and those performed better than larger but lower-quality third-party datasets. This was not a lean operation overall: the human feedback stage drew on 1,418,091 Meta examples plus seven smaller datasets. But in that supervised step, a purpose-built set beat bigger, sloppier ones. Our reading, and it is only a reading, is that what went into those examples mattered more than how many there were.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/05.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/05.jpg" alt="A clay jug with an arched spout, shaped like a llama carrying a woman stretched out on its back." width="1686" height="1812" loading="lazy" decoding="async"></a>
+      <figcaption>Llama 2 came with chat versions; this llama came with a rider: a Moche stirrup spout vessel of a woman lying on a llama&#39;s back, ceramic and pigment, 100 BCE–500 CE. <span><a href="https://www.artic.edu/artworks/9154" target="_blank" rel="noopener noreferrer nofollow">Moche (100 BCE–500 CE), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/06.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/06.jpg" alt="A smooth black stone container carved as a lying alpaca, with a round hole in its back." width="1686" height="1265" loading="lazy" decoding="async"></a>
+      <figcaption>An Andean relative in black stone: an Inca offering vessel in the form of an alpaca, probably from near Cuzco, Peru, 1450–1532. <span><a href="https://www.artic.edu/artworks/91768" target="_blank" rel="noopener noreferrer nofollow">Inca; Probably vicinity of Cuzco, Peru (1450–1532), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+<h2>Open weights or open source?</h2>
+<p>Since Llama 2, Meta has presented Llama as open source. <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">The Open Source Initiative disputes that label</a>, as do some academics and journalists. The sticking point is the licence. It enforces an acceptable use policy that prohibits Llama from being used for some purposes, and so it is not open source. The OSI said Llama's licences fall short of The Open Source Definition, which forbids discriminating against &quot;persons or groups&quot; and &quot;fields of endeavor&quot;. By its account, Llama 2's licence restricted use in fields including controlled substances and critical infrastructure.</p>
+<p>Others reached the same place by different roads. Ars Technica first echoed Meta's wording, then revised its reporting to describe Llama as &quot;source-available&quot;, &quot;openly licensed&quot; and &quot;weights available&quot;, after recognising that Llama 2's licence barred entities with over 700 million daily active users and disallowed using the model's outputs to improve other models. In July 2023, Radboud University researchers gave Llama 2 the second-lowest openness ranking in a comparison of 20 language models, with ChatGPT ranked lowest. One of the researchers called Meta's use of the term &quot;positively misleading&quot;, according to the <a href="https://en.wikipedia.org/wiki/Llama_%28language_model%29" rel="noopener noreferrer nofollow" target="_blank">Wikipedia entry on Llama</a>.</p>
+<p>So what is the honest name? One candidate is open weights, a cousin of Ars Technica's &quot;weights available&quot;. Under the OSI's Open Source AI Definition, published in October 2024, open-source AI must come with details about its training data, which Meta does not disclose for Llama, and a Meta spokesperson told The Verge the company disagrees with that definition. Whatever side you take, open weights at least describes what is actually handed over: a model that can be downloaded and run, on terms Meta writes. That is a lot. Whether that is enough to earn the older label is the open question.</p>
+<p>Here is the thought we keep returning to. The first Llama was meant for a gated circle, and its weights got out anyway, within a week. Llama 2 opened the gate on purpose, but with rules attached. Between the leak Meta tried to take down and the licence it wrote, which did more to put language models on people's own machines? And if a model can be downloaded but not used for every purpose, how much weight should the word open carry?</p>
+<p>Tell us whether a model like Llama has earned the open source label by voting in the poll that closes the piece.</p>
+<p>Never miss an episode: follow us at <a href="https://lichforge.studio/pubs/openweightllm/" rel="noopener noreferrer nofollow" target="_blank">Open Weight LLM</a>. Come talk Meta's Llama with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+  </div>
+  <section class="engage" data-post="openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family" data-poll="782f53d6401c" aria-label="Your reaction">
+    <fieldset class="poll"><legend>Should a model with downloadable weights but an acceptable use policy, like Llama, be called open source?</legend>
+<button type="button" data-option="0"><span>Yes, the weights are what matter</span><b></b></button>
+<button type="button" data-option="1"><span>No, use limits rule it out</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="talk" data-talk data-brand="openweightllm" data-slug="the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family" aria-labelledby="talk-title">
+  <h2 id="talk-title">Comments</h2>
+  <p class="note count" role="status"></p>
+  <noscript><p class="note">Comments need JavaScript.</p></noscript>
+  <ol class="said"></ol>
+  <form novalidate hidden>
+    <label for="talk-name">Name <span>(optional)</span></label>
+    <input id="talk-name" name="who" type="text" autocomplete="nickname" maxlength="60">
+    <label for="talk-text">Comment</label>
+    <textarea id="talk-text" name="text" rows="4" maxlength="2000" required aria-describedby="talk-hint"></textarea>
+    <p id="talk-hint">No account needed. Your comment appears right away, and anyone can read it.</p>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button type="submit">Post comment</button>
+    <p class="note answer" role="status"></p>
+  </form>
+</section>
+
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Open Weight LLM by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="openweightllm" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Open Weight LLM</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/dc7e83025147/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines">From GeForce 256 to Tensor Cores: How Graphics Chips Became AI Engines</a></h3>
+<p>A chip designed to accelerate computer graphics turned out to suit neural networks, thanks to its parallel structure and a platform called CUDA.</p>    <span class="badges"><time datetime="2026-12-26T15:00:00Z">Dec 26, 2026</time><span>9 min read</span><span class="audio">12:13 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one/a42bbbfb44b5/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one">Knowledge Distillation: How a Big Model Teaches a Small One</a></h3>
+<p>Teacher and student models, soft outputs and temperature, and why distilling a model is not the same as compressing it.</p>    <span class="badges"><time datetime="2026-12-24T15:00:00Z">Dec 24, 2026</time><span>8 min read</span><span class="audio">11:11 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/how-attention-changed-the-shape-of-ai" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/how-attention-changed-the-shape-of-ai/8f8a21807702/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/how-attention-changed-the-shape-of-ai">How Attention Changed the Shape of AI</a></h3>
+<p>Sequential models, the Transformer’s attention bet, and the cost of longer sequences.</p>    <span class="badges"><time datetime="2026-12-15T18:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">5:41 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/e235b640842e/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table">AI Model Repairs, Local Control, and a Missing Lookup Table</a></h3>
+<p>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</p>    <span class="badges"><time datetime="2026-12-13T18:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">5:48 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

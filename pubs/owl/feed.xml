@@ -27,6 +27,18 @@
     <itunes:duration>733</itunes:duration>
   </item>
   <item>
+    <title>The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family</title>
+    <link>https://lichforge.studio/pubs/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/episode.mp3" length="7281008" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>455</itunes:duration>
+  </item>
+  <item>
     <title>Knowledge Distillation: How a Big Model Teaches a Small One</title>
     <link>https://lichforge.studio/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</link>
     <guid isPermaLink="false">lichforge-pubs:openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</guid>
