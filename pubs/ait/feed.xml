@@ -27,6 +27,18 @@
     <itunes:duration>743</itunes:duration>
   </item>
   <item>
+    <title>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules</title>
+    <link>https://lichforge.studio/pubs/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Early AI found its first real success by writing down what experts know, then ran into the limits of doing that by hand.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/episode.mp3" length="6486449" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>405</itunes:duration>
+  </item>
+  <item>
     <title>What Makes an AI Agent an Agent?</title>
     <link>https://lichforge.studio/pubs/aitamers/what-makes-an-ai-agent-an-agent</link>
     <guid isPermaLink="false">lichforge-pubs:aitamers/what-makes-an-ai-agent-an-agent</guid>

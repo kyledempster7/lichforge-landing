@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-api="https://pubs.srv1117892.hstgr.cloud">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules | Ai_tamers</title>
+<meta name="description" content="Early AI found its first real success by writing down what experts know, then ran into the limits of doing that by hand.">
+  <link rel="canonical" href="https://lichforge.studio/pubs/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules">
+  <link rel="alternate" type="application/rss+xml" title="Ai_tamers" href="https://lichforge.studio/pubs/aitamers/feed.xml">
+  <meta property="og:type" content="article"><meta property="og:title" content="Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules"><meta property="og:description" content="Early AI found its first real success by writing down what experts know, then ran into the limits of doing that by hand.">
+<meta property="og:image" content="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/01.jpg">  <link rel="icon" type="image/png" href="/pubs/static/favicon.png">
+  <script src="/pubs/static/theme.js?v=238c11f242"></script>
+  <link rel="stylesheet" href="/pubs/static/pubs.css?v=238c11f242">
+  <script src="/pubs/static/pubs.js?v=238c11f242" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="mark" href="/pubs/"><img src="/pubs/static/lichforge-logo.webp" alt="" width="64" height="40"><span>Publications</span></a>
+    <nav aria-label="Site">
+      <a href="/pubs/#publications">All titles</a>
+      <a href="/pubs/aitamers/feed.xml">RSS</a>
+      <button type="button" id="theme" class="quiet" aria-pressed="false">Light</button>
+    </nav>
+  </header>
+  <main id="main"><article class="read">
+  <header>
+    <a class="from" href="/pubs/aitamers/"><img src="/pubs/static/logos/aitamers.webp" alt="" width="32" height="32">Ai_tamers</a>
+    <h1>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules</h1>
+<p class="lede">Early AI found its first real success by writing down what experts know, then ran into the limits of doing that by hand.</p>    <span class="badges"><time datetime="2026-12-24T15:00:00Z">Dec 24, 2026</time><span>5 min read</span><span class="audio">6:45 audio</span></span>
+  </header>
+  <section class="player" data-player aria-label="Podcast episode">
+    <audio preload="metadata" src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/episode.mp3" controls></audio>
+    <div class="controls" hidden>
+      <button type="button" class="play" aria-label="Play">▶</button>
+      <input type="range" class="seek" min="0" max="405" value="0" step="1" aria-label="Position">
+      <output class="time">0:00 / 6:45</output>
+      <button type="button" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+    <a class="download" href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/episode.mp3?download=1" download>Download MP3</a>
+  </section>
+  <div class="body">
+<p>Before AI meant anything mysterious, one of its most successful forms was strikingly easy to read: hundreds of carefully written rules. Expert systems tried to capture the judgment of a specialist, such as a chemist or a physician, and replay it on demand. For a while they were the field's success story, spreading from Stanford's labs into the daily business of major companies. Their design can be explained in a sentence, and that clarity is why they still reward attention. They show what happens when knowledge has to be written down by hand, and where that approach eventually runs out of road.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/01.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/01.jpg" alt="A brown wash drawing of a young man seated in a tent holding a cup, a helmeted soldier leaning behind him and an old robed man reading a paper before him." width="1686" height="1254" loading="lazy" decoding="async"></a>
+      <figcaption>Trusting a physician&#39;s judgment is an old theme: Alexander&#39;s Confidence with his Physician Philip, a wash drawing by Benjamin West, c. 1770. <span><a href="https://www.artic.edu/artworks/151462" target="_blank" rel="noopener noreferrer nofollow">Benjamin West (c. 1770), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+<h2>A Rule Book and an Engine: The Stanford Beginnings</h2>
+<p>At its heart, <a href="https://en.wikipedia.org/wiki/Expert_system" rel="noopener noreferrer nofollow" target="_blank">an expert system</a> is a computer system that emulates the decision-making ability of a human expert. The interesting part is how that emulation is organized. The design splits into two subsystems: a knowledge base that holds facts and rules, and an inference engine that applies the rules to the known facts to deduce new ones. We find that division quietly radical. It separates what the expert knows from the machinery of reasoning, so in principle you could swap in another field's rules and keep the same engine running.</p>
+<p>The idea took shape at Stanford. Expert systems were formally introduced around 1965 by the Stanford Heuristic Programming Project, led by Edward Feigenbaum, who is sometimes called the father of expert systems. The nickname says more about the group's ambition than about any single program. As we read it, Feigenbaum's group was betting that intelligence in a narrow domain might come less from clever general reasoning and more from capturing what specialists actually know, rule by rule, and letting a modest engine do the rest.</p>
+<p>The first proof came from chemistry. <a href="https://en.wikipedia.org/wiki/Dendral" rel="noopener noreferrer nofollow" target="_blank">Dendral is considered the first expert system</a> because it automated the decision-making process and problem-solving behavior of organic chemists. The choice of domain seems telling to us. Chemistry appears to offer structured problems where an expert's reasoning can plausibly be spelled out, which makes it a natural testing ground for the rule-book approach. If a program could imitate how organic chemists work through a problem, the bigger claim gained weight: expertise might be something you could write down, not something that existed only inside a trained mind.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/02.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/02.jpg" alt="A bearded saint in a black habit sits inside a large decorated letter O on gold, handing open books to monks on either side." width="1686" height="2043" loading="lazy" decoding="async"></a>
+      <figcaption>Expertise handed down as written rules: Saint Benedict presenting his Rule to monks, in an initial &#39;O&#39; by Martino di Bartolomeo di Biagio, 1394/95. <span><a href="https://www.artic.edu/artworks/10927" target="_blank" rel="noopener noreferrer nofollow">Martino di Bartolomeo di Biagio (1394/95), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/03.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/03.jpg" alt="A black and white print of a man in a tailcoat at a bench of glass flasks, reaching toward a seated man in glasses as rows of spectators watch." width="1686" height="2180" loading="lazy" decoding="async"></a>
+      <figcaption>The chemist&#39;s judgment on show before an audience: a lecturer among his flasks in Honoré-Victorin Daumier&#39;s lithograph from Émotions Parisiennes, 1841. <span><a href="https://www.artic.edu/artworks/75214" target="_blank" rel="noopener noreferrer nofollow">Honoré-Victorin Daumier (1841), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+<h2>MYCIN: Six Hundred Rules That Could Explain Themselves</h2>
+<p>Another Stanford system carried the idea into medicine. <a href="https://en.wikipedia.org/wiki/Mycin" rel="noopener noreferrer nofollow" target="_blank">MYCIN</a> was developed over five or six years in the early 1970s at Stanford University. It was written in Lisp as the doctoral dissertation of Edward Shortliffe, which is striking in itself: one of the landmark systems of early AI began as a student's thesis. MYCIN ran on a fairly simple inference engine and a knowledge base of about 600 rules. That modest engine is the point. Most of the program's power sat in its rules, not in any elaborate machinery for thinking.</p>
+<p>In our view, what set MYCIN apart was that it could talk about its own reasoning. It could answer physicians who asked why it had asked a certain question, how it had reached a conclusion, and why it had not considered certain factors. That is a remarkable feature for software of its time, and it follows naturally from the rule-based design. When every step is a written rule being applied, the trail of reasoning already exists, and the system only has to read it back. Trust was built into the architecture.</p>
+<p>One way expert systems could reason is a strategy called backward chaining. In backward chaining, the system looks at possible conclusions and works backward to see if they might be true. It resembles a careful clinician testing a hunch: start with a candidate answer, ask which facts would have to hold for it to stand, then go looking for them. We suspect this is also why a rule-based system's questions can be explained so cleanly. Each question exists because some conclusion under consideration depends on its answer.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/04.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/04.jpg" alt="Three men in colourful tunics work under a leafy tree, stirring a pot, leaning over a blue basin and pouring from a jug, between lines of Arabic script." width="2400" height="3264" loading="lazy" decoding="async"></a>
+      <figcaption>Medical know-how set down step by step: three physicians preparing medicine, from an Arabic translation of Dioscorides by Abdallah ibn al-Fadl, 1224. <span><a href="https://clevelandart.org/art/1977.91.b" target="_blank" rel="noopener noreferrer nofollow">Abdallah ibn al-Fadl (Iraq) (1224), Cleveland Museum of Art (CC0)</a></span></figcaption></figure>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/05.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/05.jpg" alt="A tall radiant robed figure holds up a glass flask in a busy sickroom where people care for patients, with medical books and tools on the floor." width="1686" height="1378" loading="lazy" decoding="async"></a>
+      <figcaption>The physician&#39;s judgment, once revered as near divine: The Physician Considered as God, engraved by Hendrick Goltzius, 1587. <span><a href="https://www.artic.edu/artworks/51100" target="_blank" rel="noopener noreferrer nofollow">Hendrick Goltzius (1587), Art Institute of Chicago (CC0)</a></span></figcaption></figure>
+<h2>Boom, Lisp Machines and the Knowledge Bottleneck</h2>
+<p>For a stretch, the approach looked unstoppable. <a href="https://en.wikipedia.org/wiki/Expert_system" rel="noopener noreferrer nofollow" target="_blank">Expert systems were among the first truly successful forms of AI software</a>, created in the 1970s before they proliferated in the 1980s. In that decade, universities offered expert system courses, and two-thirds of the Fortune 500 companies applied the technology in their daily business activities. That figure deserves a moment's thought. It means the idea left the laboratory and became ordinary corporate machinery, which is exactly what the phrase first truly successful signals.</p>
+<p>The hardware of the era tells its own story. The main development environment for expert systems had been high-end Lisp machines from Xerox, Symbolics, and Texas Instruments. Specialized premium workstations suggest a field that took itself seriously but also stood somewhat apart from everyday computing. As we read it, depending on such machines hints at a fragility. A technology tied to particular hardware is exposed whenever the wider computing world moves in another direction, however good the ideas running on that hardware happen to be.</p>
+<p>Another limit was human rather than mechanical. The disadvantage of expert systems cited most often in the academic literature is the knowledge acquisition problem. The same design choice that made them so clear, keeping knowledge in hand-written rules, made them hard to build and to grow. Someone had to draw out what experts knew and translate it into rules one at a time. Yet across the life cycle of systems in actual use, integration, access to large databases, and performance seem at least as critical. Hundreds of rules were manageable; the open question was how far that labor could scale.</p>
+    <figure><a href="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/06.jpg" data-zoom><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/06.jpg" alt="Two grey rack-mounted computer units with green handles, labelled data ports and yellow-capped connectors, fixed in a metal rack." width="2400" height="1600" loading="lazy" decoding="async"></a>
+      <figcaption>Software lives on particular hardware: the rack-mounted units of Spaceborne Computer-2, photographed by NASA in 2021. <span><a href="https://images.nasa.gov/details/iss065e009492" target="_blank" rel="noopener noreferrer nofollow">NASA (Public domain)</a></span></figcaption></figure>
+<p>Dendral and MYCIN showed that a narrow slice of expertise could be written down, handed to a simple engine, and made to reason in ways a chemist or physician could follow and question. That transparency was their gift; writing every rule by hand was one burden among several. That leaves a question that still feels open: when a machine makes a decision, is it more valuable for it to know a great deal, or to be able to explain exactly why it decided as it did?</p>
+<p>Tell us where you stand by voting in the poll that closes the piece.</p>
+<p>Never miss an episode: follow us at <a href="https://lichforge.studio/pubs/aitamers/" rel="noopener noreferrer nofollow" target="_blank">Ai_tamers</a>. Come talk expert systems with us in the Lichforge Explorer's League on Discord: <a href="https://discord.gg/7vEH8VWEWU" rel="noopener noreferrer nofollow" target="_blank">discord.gg/7vEH8VWEWU</a>.</p>
+  </div>
+  <section class="engage" data-post="aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules" data-poll="8a1a0628f538" aria-label="Your reaction">
+    <fieldset class="poll"><legend>What was the most important legacy of early expert systems?</legend>
+<button type="button" data-option="0"><span>Explaining their own reasoning</span><b></b></button>
+<button type="button" data-option="1"><span>Capturing real human expertise</span><b></b></button>
+<button type="button" data-option="2"><span>Proving AI could work in business</span><b></b></button>
+<button type="button" data-option="3"><span>Separating knowledge from reasoning</span><b></b></button>
+<p class="note total" role="status"></p></fieldset>
+    <button type="button" class="like" aria-pressed="false"><span aria-hidden="true">♥</span> Like <b></b></button>
+    <p class="note fault" role="status"></p>
+  </section>
+</article>
+<section class="talk" data-talk data-brand="aitamers" data-slug="expert-systems-how-dendral-and-mycin-turned-expertise-into-rules" aria-labelledby="talk-title">
+  <h2 id="talk-title">Comments</h2>
+  <p class="note count" role="status"></p>
+  <noscript><p class="note">Comments need JavaScript.</p></noscript>
+  <ol class="said"></ol>
+  <form novalidate hidden>
+    <label for="talk-name">Name <span>(optional)</span></label>
+    <input id="talk-name" name="who" type="text" autocomplete="nickname" maxlength="60">
+    <label for="talk-text">Comment</label>
+    <textarea id="talk-text" name="text" rows="4" maxlength="2000" required aria-describedby="talk-hint"></textarea>
+    <p id="talk-hint">No account needed. Your comment appears right away, and anyone can read it.</p>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button type="submit">Post comment</button>
+    <p class="note answer" role="status"></p>
+  </form>
+</section>
+
+<section class="signup" id="subscribe" aria-labelledby="signup-title">
+  <h2 id="signup-title">Get Ai_tamers by email</h2>
+  <p>Leave your address and we will add you to the list for when email editions start.</p>
+  <form data-subscribe data-scope="aitamers" novalidate>
+    <label for="email">Email address</label>
+    <div class="row">
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+      <button type="submit">Subscribe</button>
+    </div>
+    <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="note" role="status"></p>
+  </form>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">More from Ai_tamers</h2><div class="entries"><article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams/5201822cd998/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams">RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</a></h3>
+<p>Founded in 1996, RoboCup aims for autonomous humanoid robots to beat a World Cup champion by the middle of the 21st century.</p>    <span class="badges"><time datetime="2026-12-25T15:00:00Z">Dec 25, 2026</time><span>9 min read</span><span class="audio">12:23 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/what-makes-an-ai-agent-an-agent" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/what-makes-an-ai-agent-an-agent/7754a45af54a/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/what-makes-an-ai-agent-an-agent">What Makes an AI Agent an Agent?</a></h3>
+<p>A broad definition, rational action, and the classic kinds of agents.</p>    <span class="badges"><time datetime="2026-12-15T15:00:00Z">Dec 15, 2026</time><span>4 min read</span><span class="audio">4:53 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/69291ef3dbae/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible">AI Builders Reconsider What Agents Leave Visible</a></h3>
+<p>Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</p>    <span class="badges"><time datetime="2026-12-13T15:00:00Z">Dec 13, 2026</time><span>4 min read</span><span class="audio">6:12 audio</span></span>
+  </div>
+</article>
+<article class="entry" data-category="ai">
+<a class="thumb" href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view" tabindex="-1" aria-hidden="true"><img src="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-workflows-seek-a-clearer-view/2f01d6c9b9c9/01.jpg" alt="" loading="lazy" decoding="async"></a>  <div>
+    <h3><a href="/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view">AI Agent Workflows Seek a Clearer View</a></h3>
+<p>Agent status alerts, shared development plans, and filtering team tasks.</p>    <span class="badges"><time datetime="2026-12-12T15:00:00Z">Dec 12, 2026</time><span>4 min read</span><span class="audio">5:59 audio</span></span>
+  </div>
+</article>
+</div></section><dialog id="lightbox" aria-label="Full-size picture"><button type="button" autofocus>Close</button><img alt=""><p></p></dialog>
+</main>
+  <footer class="foot">
+    <p><a href="https://lichforge.studio/">Lichforge</a> <a href="https://lichforge.studio/guide">Guild charter</a> <a href="/pubs/feed.xml">Podcast and RSS feed</a></p>
+  </footer>
+</body>
+</html>

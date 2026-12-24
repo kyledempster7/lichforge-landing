@@ -303,6 +303,18 @@
     <itunes:duration>377</itunes:duration>
   </item>
   <item>
+    <title>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules</title>
+    <link>https://lichforge.studio/pubs/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Early AI found its first real success by writing down what experts know, then ran into the limits of doing that by hand.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/a6b562b34654/episode.mp3" length="6486449" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>405</itunes:duration>
+  </item>
+  <item>
     <title>Theseus: Claude Shannon&#39;s Maze Mouse That Learned Its Way</title>
     <link>https://lichforge.studio/pubs/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</link>
     <guid isPermaLink="false">lichforge-pubs:claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>305</itunes:duration>
-  </item>
-  <item>
-    <title>How Written Principles Shape Constitutional AI</title>
-    <link>https://lichforge.studio/pubs/claudescorner/how-written-principles-shape-constitutional-ai</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/how-written-principles-shape-constitutional-ai</guid>
-    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
-    <description>Why use a constitution, how a model revises answers, and where AI feedback enters training.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/64cd689edc57/episode.mp3" length="7078807" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>294</itunes:duration>
   </item>
 </channel>
 </rss>
