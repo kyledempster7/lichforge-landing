@@ -375,6 +375,18 @@
     <itunes:duration>378</itunes:duration>
   </item>
   <item>
+    <title>Meet the Salticidae: How Jumping Spiders Jump, Sleep and Reach Everest</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/meet-the-salticidae-how-jumping-spiders-jump-sleep-and-reach-everest</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/meet-the-salticidae-how-jumping-spiders-jump-sleep-and-reach-everest</guid>
+    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Hydraulic legs, a silk safety line, sleeping tents and a spider on Everest: an introduction to the largest spider family.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/meet-the-salticidae-how-jumping-spiders-jump-sleep-and-reach-everest/8ce1b0cd0cbf/episode.mp3" length="6591794" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>411</itunes:duration>
+  </item>
+  <item>
     <title>The Finder: How the Mac&#39;s File Manager Went From Spatial Windows to Quick Look</title>
     <link>https://lichforge.studio/pubs/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</link>
     <guid isPermaLink="false">lichforge-pubs:macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>300</itunes:duration>
-  </item>
-  <item>
-    <title>Robot Shifts, an Early Milestone and the Lights on Mars</title>
-    <link>https://lichforge.studio/pubs/survivingmarsexplorer/robot-shifts-an-early-milestone-and-the-lights-on-mars</link>
-    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/robot-shifts-an-early-milestone-and-the-lights-on-mars</guid>
-    <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
-    <description>Four robots cover extractor shifts, a workshop milestone arrives early, and landing pads get personal touches.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/robot-shifts-an-early-milestone-and-the-lights-on-mars/3e3b08252337/episode.mp3" length="7063134" type="audio/mpeg"/>
-    <itunes:author>Surviving Mars Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>294</itunes:duration>
   </item>
 </channel>
 </rss>
