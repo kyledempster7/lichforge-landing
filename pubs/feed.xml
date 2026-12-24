@@ -387,6 +387,18 @@
     <itunes:duration>664</itunes:duration>
   </item>
   <item>
+    <title>Vault-Tec: How Fallout&#39;s Shelter Company Turned Its Vaults Into Experiments</title>
+    <link>https://lichforge.studio/pubs/tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A defense contractor won the Vault contracts for 122 commissioned shelters and kept only 17 as controls. Every other Vault is a mystery for your table.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments/f1a3fc5f2c7f/episode.mp3" length="6634033" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>414</itunes:duration>
+  </item>
+  <item>
     <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
     <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>308</itunes:duration>
-  </item>
-  <item>
-    <title>A Scotland Mod Dispute, a Desert City, and AI Cover Art</title>
-    <link>https://lichforge.studio/pubs/civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art</link>
-    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art</guid>
-    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
-    <description>A Workshop complaint, an Egyptian desert city, and a Civ VII cover art debate.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art/b37dafa647ac/episode.mp3" length="7794772" type="audio/mpeg"/>
-    <itunes:author>The Civilization Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>324</itunes:duration>
   </item>
 </channel>
 </rss>
