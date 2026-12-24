@@ -363,6 +363,18 @@
     <itunes:duration>410</itunes:duration>
   </item>
   <item>
+    <title>The Omega Telescope in Surviving Mars and the Real Wow! Signal</title>
+    <link>https://lichforge.studio/pubs/survivingmarsexplorer/the-omega-telescope-in-surviving-mars-and-the-real-wow-signal</link>
+    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/the-omega-telescope-in-surviving-mars-and-the-real-wow-signal</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How a Martian wonder unlocks Breakthrough Technologies, and how real radio dishes have listened to the sky since a back yard build in 1937.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/the-omega-telescope-in-surviving-mars-and-the-real-wow-signal/36c5caf5e5b3/episode.mp3" length="6520315" type="audio/mpeg"/>
+    <itunes:author>Surviving Mars Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>407</itunes:duration>
+  </item>
+  <item>
     <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
     <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
     <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>324</itunes:duration>
-  </item>
-  <item>
-    <title>A Paradise Forest and Two Handy Cheat Sheets</title>
-    <link>https://lichforge.studio/pubs/corekeeper/a-paradise-forest-and-two-handy-cheat-sheets</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-paradise-forest-and-two-handy-cheat-sheets</guid>
-    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
-    <description>A creative-world forest, a Blue Hole guide and a summoner build.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-paradise-forest-and-two-handy-cheat-sheets/949b6580af35/episode.mp3" length="7353407" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>306</itunes:duration>
   </item>
 </channel>
 </rss>
