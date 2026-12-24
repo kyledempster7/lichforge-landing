@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/terrariumexplorer.jpg"/>
   <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Spikemosses: Selaginella&#39;s Peacock-Blue Leaves and the Resurrection Plant</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Meet the lycophyte genus with iridescent blue leaves in deep shade and a desert species that survives almost complete desiccation.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant/19d55093487e/episode.mp3" length="7213719" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>450</itunes:duration>
+  </item>
   <item>
     <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
     <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
