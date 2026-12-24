@@ -105,6 +105,47 @@
     fetch(`${api}/api/pubs/engagement?` + new URLSearchParams({ post })).then((r) => r.ok ? r.json() : null).then((d) => d && draw(d)).catch(() => {});
   }
 
+  // Comments are other people's words: they only ever go in through textContent.
+  const talk = $("[data-talk]");
+  if (talk) {
+    const { brand, slug } = talk.dataset, count = $(".count", talk), said = $(".said", talk), f = $("form", talk), answer = $(".answer", talk), button = $("button", f);
+    const { who, text, website } = f.elements;
+    let load = 0;
+    const line = (d) => {
+      const li = document.createElement("li"), by = document.createElement("p"), name = document.createElement("strong"), at = document.createElement("time"), body = document.createElement("p");
+      const day = new Date(d.at);
+      name.textContent = d.name; at.dateTime = d.at; at.textContent = day.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+      body.className = "words"; body.textContent = d.body;
+      by.append(name, " ", at); li.append(by, body); return li;
+    };
+    const show = async () => {
+      const mine = ++load;
+      try {
+        const r = await fetch(`${api}/api/pubs/comments?` + new URLSearchParams({ brand, slug }));
+        if (!r.ok) throw new Error(r.status);
+        const d = await r.json();
+        if (mine !== load) return;
+        said.replaceChildren(...d.comments.map(line));
+        count.textContent = !d.count ? "No comments yet." : d.count > d.comments.length ? `The newest ${d.comments.length} of ${d.count} comments` : `${d.count} ${d.count === 1 ? "comment" : "comments"}`;
+      } catch (e) { if (mine === load) count.textContent = "The comments did not load. Try again in a minute."; }
+    };
+    f.hidden = false;
+    show();
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!text.value.trim()) { answer.textContent = "Write a comment first."; text.focus(); return; }
+      button.disabled = true; answer.textContent = "";
+      try {
+        const r = await fetch(`${api}/api/pubs/comments`, { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ brand, slug, name: who.value, body: text.value, website: website.value }) });
+        const d = await r.json();
+        if (r.ok) { text.value = ""; await show(); }
+        answer.textContent = r.ok ? "Your comment is up." : d.error || "That did not go through. Try again in a minute.";
+      } catch (err) { answer.textContent = "That did not go through. Your text is still here, so try again in a minute."; }
+      button.disabled = false;
+    });
+  }
+
   const view = $("#lightbox");
   if (view) {
     $$("[data-zoom]").forEach((link) => link.addEventListener("click", (e) => {
