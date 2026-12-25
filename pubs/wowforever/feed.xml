@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/wowforever.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Moonglade: The Druids&#39; Fertile Vale With No Useful Herbs and a Spell to Reach It</title>
+    <link>https://lichforge.studio/pubs/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>In World of Warcraft, a fertile vale behind the mountains offers almost nothing to gather, yet druids are taught a spell that carries them there.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it/9a9a72dfe9dd/episode.mp3" length="6402047" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>400</itunes:duration>
+  </item>
   <item>
     <title>The Wailing Caverns: Naralex and the Nightmare Under the Barrens</title>
     <link>https://lichforge.studio/pubs/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</link>

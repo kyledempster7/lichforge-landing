@@ -171,6 +171,18 @@
     <itunes:duration>385</itunes:duration>
   </item>
   <item>
+    <title>Moonglade: The Druids&#39; Fertile Vale With No Useful Herbs and a Spell to Reach It</title>
+    <link>https://lichforge.studio/pubs/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>In World of Warcraft, a fertile vale behind the mountains offers almost nothing to gather, yet druids are taught a spell that carries them there.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it/9a9a72dfe9dd/episode.mp3" length="6402047" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>400</itunes:duration>
+  </item>
+  <item>
     <title>RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</title>
     <link>https://lichforge.studio/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</link>
     <guid isPermaLink="false">lichforge-pubs:aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>284</itunes:duration>
-  </item>
-  <item>
-    <title>AI Builders Reconsider What Agents Leave Visible</title>
-    <link>https://lichforge.studio/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-builders-reconsider-what-agents-leave-visible</guid>
-    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/1a21e5605484/episode.mp3" length="8933293" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>372</itunes:duration>
   </item>
 </channel>
 </rss>
