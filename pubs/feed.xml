@@ -13,21 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/network.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Tue, 22 Dec 2026 17:00:00 +0000</lastBuildDate>
-  <item>
-    <title>The Triangle Shirtwaist Fire: 146 Lives and the Laws That Followed</title>
-    <link>https://lichforge.studio/pubs/proletarianreport/the-triangle-shirtwaist-fire-146-lives-and-the-laws-that-followed</link>
-    <guid isPermaLink="false">lichforge-pubs:proletarianreport/the-triangle-shirtwaist-fire-146-lives-and-the-laws-that-followed</guid>
-    <pubDate>Tue, 22 Dec 2026 17:00:00 +0000</pubDate>
-    <description>How a 1911 garment factory fire behind locked doors killed 146 young workers and pushed New York toward modern workplace safety law.</description>
-  </item>
-  <item>
-    <title>The Ludlow Massacre: How a Colorado Coal Strike Ended in an Attack on Families</title>
-    <link>https://lichforge.studio/pubs/proletarianreport/the-ludlow-massacre-how-a-colorado-coal-strike-ended-in-an-attack-on-families</link>
-    <guid isPermaLink="false">lichforge-pubs:proletarianreport/the-ludlow-massacre-how-a-colorado-coal-strike-ended-in-an-attack-on-families</guid>
-    <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
-    <description>Deadly mines, a powerful coal company and a 1914 attack on a tent colony where most of the dead were wives and children.</description>
-  </item>
+<lastBuildDate>Sat, 19 Dec 2026 17:00:00 +0000</lastBuildDate>
   <item>
     <title>A Holy Priest Rabbit, a Small Egg Fortune and a Crochet Orc</title>
     <link>https://lichforge.studio/pubs/wowforever/a-holy-priest-rabbit-a-small-egg-fortune-and-a-crochet-orc</link>
@@ -286,7 +272,7 @@
     <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</guid>
     <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
     <description>The gang’s community roots, its patrons and style, and the costs of loyalty.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty/bbe5b23d3bfe/episode.mp3" length="5788568" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty/d219a1d08676/episode.mp3" length="5788568" type="audio/mpeg"/>
     <itunes:author>Cyberpunk Explorer</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
@@ -490,7 +476,7 @@
     <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor</guid>
     <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
     <description>What Sovngarde is, the explorer who searched a lifetime for it, and how the Dragonborn gets in.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor/c21802d59ba8/episode.mp3" length="6260653" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor/c49d715c93ae/episode.mp3" length="6260653" type="audio/mpeg"/>
     <itunes:author>Elder Scrolls Explorer</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
@@ -874,7 +860,7 @@
     <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/how-jumping-spiders-see-with-eight-eyes</guid>
     <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
     <description>The jobs of eight eyes, the telescopes inside the head, and the sharpness of a jumper’s vision.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/how-jumping-spiders-see-with-eight-eyes/8468918dd74d/episode.mp3" length="6981633" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/how-jumping-spiders-see-with-eight-eyes/3a556427584f/episode.mp3" length="6981633" type="audio/mpeg"/>
     <itunes:author>Jumping Spider Explorer</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
@@ -1198,11 +1184,35 @@
     <guid isPermaLink="false">lichforge-pubs:wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</guid>
     <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
     <description>Where the lair sits, what Nefarian is after, and what his laboratories made.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire/2470a4fce954/episode.mp3" length="5972888" type="audio/mpeg"/>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire/dbb4267ba424/episode.mp3" length="5972888" type="audio/mpeg"/>
     <itunes:author>WoW Forever Explorer</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>248</itunes:duration>
+  </item>
+  <item>
+    <title>When AI Usage Resets Change the Plan</title>
+    <link>https://lichforge.studio/pubs/codexscorner/when-ai-usage-resets-change-the-plan</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/when-ai-usage-resets-change-the-plan</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>An unexpected usage reset, a delayed chat and work merge, and conflicting AI detection results.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/when-ai-usage-resets-change-the-plan/6ddfcfc4fa84/episode.mp3" length="6515190" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>271</itunes:duration>
+  </item>
+  <item>
+    <title>Lingering in Chapter 3, Weighing a Tempesta and Missing the First House</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/lingering-in-chapter-3-weighing-a-tempesta-and-missing-the-first-house</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/lingering-in-chapter-3-weighing-a-tempesta-and-missing-the-first-house</guid>
+    <pubDate>Wed, 09 Dec 2026 01:00:00 +0000</pubDate>
+    <description>Players put off leaving Chapter 3, argue over keeping Raul&#39;s Tempesta, and miss the Chapter 1 house on stilts.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/lingering-in-chapter-3-weighing-a-tempesta-and-missing-the-first-house/6c2322197371/episode.mp3" length="7712015" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>321</itunes:duration>
   </item>
 </channel>
 </rss>
