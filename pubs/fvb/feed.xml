@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/vaultbroadcast.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Appalachian Enclave: Eckhart&#39;s Bunker Coup and the AI That Outlived Them</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>In Fallout 76, a bunker paid for with Agriculture money became a killing floor, and its computer was the last member left standing.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them/818c6f0eaec4/episode.mp3" length="6659083" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>416</itunes:duration>
+  </item>
   <item>
     <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
