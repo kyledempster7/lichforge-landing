@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/paralivesgazette.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Tall Like His Mom: How Genetics Work in Paralives</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Paralives runs colors and hair texture on dominant and recessive genes and faces on a parent coin flip, while personality is mostly player choice.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives/2145984cb7b8/episode.mp3" length="6762712" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>422</itunes:duration>
+  </item>
   <item>
     <title>How a Para&#39;s Personality Works in Paralives: Vibes, Talents and Perks</title>
     <link>https://lichforge.studio/pubs/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</link>

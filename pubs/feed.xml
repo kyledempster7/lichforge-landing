@@ -195,6 +195,18 @@
     <itunes:duration>733</itunes:duration>
   </item>
   <item>
+    <title>Tall Like His Mom: How Genetics Work in Paralives</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Paralives runs colors and hair texture on dominant and recessive genes and faces on a parent coin flip, while personality is mostly player choice.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives/2145984cb7b8/episode.mp3" length="6762712" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>422</itunes:duration>
+  </item>
+  <item>
     <title>The Alien Planet in Space Engineers: Toxic Haze, High Gravity and Sabiroids</title>
     <link>https://lichforge.studio/pubs/spaceengineers/the-alien-planet-in-space-engineers-toxic-haze-high-gravity-and-sabiroids</link>
     <guid isPermaLink="false">lichforge-pubs:spaceengineers/the-alien-planet-in-space-engineers-toxic-haze-high-gravity-and-sabiroids</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>285</itunes:duration>
-  </item>
-  <item>
-    <title>The Valentinos’ Barrio: Belonging, Faith and Loyalty</title>
-    <link>https://lichforge.studio/pubs/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</link>
-    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</guid>
-    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-    <description>The gang’s community roots, its patrons and style, and the costs of loyalty.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty/bbe5b23d3bfe/episode.mp3" length="5788568" type="audio/mpeg"/>
-    <itunes:author>Cyberpunk Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>241</itunes:duration>
   </item>
 </channel>
 </rss>
