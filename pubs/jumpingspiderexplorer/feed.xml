@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/jumpingspiderexplorer.jpg"/>
   <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Jumping Spiders in Ant Costume, and Toxeus magnus, the Spider That Makes Milk</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Why many jumping spiders look and walk like ants, and how one ant mimic nurses its young with milk droplets for weeks.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk/463982a33020/episode.mp3" length="6646136" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>415</itunes:duration>
+  </item>
   <item>
     <title>How the Bold Jumping Spider Hears Without Ears</title>
     <link>https://lichforge.studio/pubs/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</link>

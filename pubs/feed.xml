@@ -51,6 +51,18 @@
     <itunes:duration>564</itunes:duration>
   </item>
   <item>
+    <title>Jumping Spiders in Ant Costume, and Toxeus magnus, the Spider That Makes Milk</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Why many jumping spiders look and walk like ants, and how one ant mimic nurses its young with milk droplets for weeks.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk/463982a33020/episode.mp3" length="6646136" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>415</itunes:duration>
+  </item>
+  <item>
     <title>The Arctic Tern: How a 100-Gram Seabird Makes the Longest Migration</title>
     <link>https://lichforge.studio/pubs/lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</link>
     <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>249</itunes:duration>
-  </item>
-  <item>
-    <title>A Mars Patch, a Sale Decision and a Train Traffic Divide</title>
-    <link>https://lichforge.studio/pubs/survivingmarsexplorer/a-mars-patch-a-sale-decision-and-a-train-traffic-divide</link>
-    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/a-mars-patch-a-sale-decision-and-a-train-traffic-divide</guid>
-    <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
-    <description>Players weigh maintenance changes, the value of Relaunched and a new approach to train traffic.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/a-mars-patch-a-sale-decision-and-a-train-traffic-divide/38ff53a15115/episode.mp3" length="7954014" type="audio/mpeg"/>
-    <itunes:author>Surviving Mars Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>331</itunes:duration>
   </item>
 </channel>
 </rss>
