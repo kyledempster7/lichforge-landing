@@ -291,6 +291,18 @@
     <itunes:duration>385</itunes:duration>
   </item>
   <item>
+    <title>Drustvar in World of Warcraft: Witches, Wicker and a White Stag</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How an old war with the Drust, a family called Waycrest and one desperate plea shaped the westernmost region of Kul Tiras.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag/8c6295f88083/episode.mp3" length="6626053" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>414</itunes:duration>
+  </item>
+  <item>
     <title>Moonglade: The Druids&#39; Fertile Vale With No Useful Herbs and a Spell to Reach It</title>
     <link>https://lichforge.studio/pubs/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</link>
     <guid isPermaLink="false">lichforge-pubs:wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>324</itunes:duration>
-  </item>
-  <item>
-    <title>The Turing Test and the Question Behind AI Conversation</title>
-    <link>https://lichforge.studio/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/the-turing-test-and-the-question-behind-ai-conversation</guid>
-    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-    <description>Turing&#39;s opening question, the party game, and his other versions of the test.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-turing-test-and-the-question-behind-ai-conversation/d865c76e7876/episode.mp3" length="6849975" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>285</itunes:duration>
   </item>
 </channel>
 </rss>
