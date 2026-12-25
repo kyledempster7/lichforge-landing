@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/elderscrollsexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>What Is an Elder Scroll? The Prophetic Artifacts Behind the Series&#39; Name</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Prophecies that harden into history, a reading that can cost your sight, and the moths and machines used to read them.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name/9d8d9522e2d4/episode.mp3" length="6457630" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>403</itunes:duration>
+  </item>
   <item>
     <title>Labyrinthian: Bromjunaar, the Ruined Dragon Cult Capital of Skyrim</title>
     <link>https://lichforge.studio/pubs/elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</link>

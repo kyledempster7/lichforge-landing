@@ -99,6 +99,18 @@
     <itunes:duration>415</itunes:duration>
   </item>
   <item>
+    <title>What Is an Elder Scroll? The Prophetic Artifacts Behind the Series&#39; Name</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Prophecies that harden into history, a reading that can cost your sight, and the moths and machines used to read them.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name/9d8d9522e2d4/episode.mp3" length="6457630" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>403</itunes:duration>
+  </item>
+  <item>
     <title>Demon Doors: How Albion&#39;s Talking Gates Work and What They Want</title>
     <link>https://lichforge.studio/pubs/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</link>
     <guid isPermaLink="false">lichforge-pubs:fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>358</itunes:duration>
-  </item>
-  <item>
-    <title>Stormheim&#39;s Holy Land and the Fate of Its Warriors</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</guid>
-    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A vrykul holy land, Magnar&#39;s attack, and the opposing fates of Valor and Helheim.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors/c2a23e6f02ba/episode.mp3" length="6692614" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>278</itunes:duration>
   </item>
 </channel>
 </rss>
