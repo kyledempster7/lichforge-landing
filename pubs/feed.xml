@@ -39,6 +39,18 @@
     <itunes:duration>409</itunes:duration>
   </item>
   <item>
+    <title>Mongolia in Civilization VI: Genghis Khan, the Keshig and the Örtöö</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/mongolia-in-civilization-vi-genghis-khan-the-keshig-and-the-rt</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/mongolia-in-civilization-vi-genghis-khan-the-keshig-and-the-rt</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How Civilization VI: Rise and Fall turns a Mongol messaging route and the Khan&#39;s elite guard into a cavalry civilization.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/mongolia-in-civilization-vi-genghis-khan-the-keshig-and-the-rt/7ade4513f973/episode.mp3" length="6895234" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>430</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>348</itunes:duration>
-  </item>
-  <item>
-    <title>How Codex Works From Terminal to Cloud</title>
-    <link>https://lichforge.studio/pubs/codexscorner/how-codex-works-from-terminal-to-cloud</link>
-    <guid isPermaLink="false">lichforge-pubs:codexscorner/how-codex-works-from-terminal-to-cloud</guid>
-    <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
-    <description>A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/bc78e8905bd4/episode.mp3" length="6887591" type="audio/mpeg"/>
-    <itunes:author>Codex&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>286</itunes:duration>
   </item>
 </channel>
 </rss>
