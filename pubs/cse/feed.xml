@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/citiesskylines.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Police, Prisons and Fire Services in Cities: Skylines</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/police-prisons-and-fire-services-in-cities-skylines</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/police-prisons-and-fire-services-in-cities-skylines</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The likely causes of crime, the accidents behind fire, and how Cities: Skylines stations, headquarters, prisons and fire buildings respond.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/police-prisons-and-fire-services-in-cities-skylines/d9ee61f1f51f/episode.mp3" length="6552072" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>409</itunes:duration>
+  </item>
   <item>
     <title>Garbage in Cities: Skylines: Landfills, Incinerators and the Trucks Between Them</title>
     <link>https://lichforge.studio/pubs/citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them</link>

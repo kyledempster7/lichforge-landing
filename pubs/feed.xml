@@ -27,6 +27,18 @@
     <itunes:duration>417</itunes:duration>
   </item>
   <item>
+    <title>Police, Prisons and Fire Services in Cities: Skylines</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/police-prisons-and-fire-services-in-cities-skylines</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/police-prisons-and-fire-services-in-cities-skylines</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>The likely causes of crime, the accidents behind fire, and how Cities: Skylines stations, headquarters, prisons and fire buildings respond.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/police-prisons-and-fire-services-in-cities-skylines/d9ee61f1f51f/episode.mp3" length="6552072" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>409</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>286</itunes:duration>
-  </item>
-  <item>
-    <title>Mapping the Wasteland, Salvaging Junk, and Opening a Vault</title>
-    <link>https://lichforge.studio/pubs/tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault</guid>
-    <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
-    <description>An Obsidian map, a companion app update, and a vault adventure from Modiphius.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault/3abc1e1fc5d3/episode.mp3" length="6830540" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>284</itunes:duration>
   </item>
 </channel>
 </rss>
