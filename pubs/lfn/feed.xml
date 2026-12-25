@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/lichforgenature.jpg"/>
   <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>The Arctic Tern: How a 100-Gram Seabird Makes the Longest Migration</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Weighing around 100 grams, the Arctic tern flies from the Arctic to the Antarctic and back each year, living through two summers.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration/7baee4a8d6a4/episode.mp3" length="10217580" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>638</itunes:duration>
-  </item>
-  <item>
-    <title>The Axolotl: The Salamander That Never Grows Up</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/the-axolotl-the-salamander-that-never-grows-up</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-axolotl-the-salamander-that-never-grows-up</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A Mexican salamander keeps its baby gills for life, regrows lost limbs without scars, and lost much of its natural habitat to a growing city.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/the-axolotl-the-salamander-that-never-grows-up/46caf0093fa9/episode.mp3" length="6577553" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>411</itunes:duration>
-  </item>
-  <item>
-    <title>Monarch Butterflies&#39; Long Migration to Mexico and the Relay Back North</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>One long-lived generation flies up to 3,000 miles to Mexico&#39;s fir forests, a relay of shorter lives returns north, and how they find the way is still debated.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north/e34ea09f5654/episode.mp3" length="6665766" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>416</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
   <item>
     <title>A River Release and the Cost of Keeping Watch</title>
     <link>https://lichforge.studio/pubs/lichforgenature/a-river-release-and-the-cost-of-keeping-watch</link>

@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/wowexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>Drustvar in World of Warcraft: Witches, Wicker and a White Stag</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How an old war with the Drust, a family called Waycrest and one desperate plea shaped the westernmost region of Kul Tiras.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag/8c6295f88083/episode.mp3" length="6626053" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>414</itunes:duration>
-  </item>
-  <item>
-    <title>Silvermoon City: Seven Thousand Years, One Fall, Two Rebuilds</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a stolen vial, a shield called Ban&#39;dinoriel and one traitor shaped the long story of the blood elf capital.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds/57b7925af5ce/episode.mp3" length="6039654" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>377</itunes:duration>
-  </item>
-  <item>
-    <title>Highmountain: Tauren Tribes, Thunder Totem and Neltharion&#39;s Lair</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A guide from a hero&#39;s summit to a dragon&#39;s vault, and the stolen hammer that linked them.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair/2ef3dadc1587/episode.mp3" length="10347144" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>646</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
   <item>
     <title>Stormheim&#39;s Holy Land and the Fate of Its Warriors</title>
     <link>https://lichforge.studio/pubs/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</link>

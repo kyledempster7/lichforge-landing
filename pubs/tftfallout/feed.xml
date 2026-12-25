@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/tftfallout.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>Fallout&#39;s Divergence and the American 1950s That Never Ended</title>
-    <link>https://lichforge.studio/pubs/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Fallout&#39;s history split from ours, why its America kept the look of the 1950s, and what retrofuturism gives a game master.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended/9d3ab75e96cc/episode.mp3" length="7127210" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>445</itunes:duration>
-  </item>
-  <item>
-    <title>Vault-Tec: How Fallout&#39;s Shelter Company Turned Its Vaults Into Experiments</title>
-    <link>https://lichforge.studio/pubs/tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A defense contractor won the Vault contracts for 122 commissioned shelters and kept only 17 as controls. Every other Vault is a mystery for your table.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments/f1a3fc5f2c7f/episode.mp3" length="6634033" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>414</itunes:duration>
-  </item>
-  <item>
-    <title>Brahmin: The Two-Headed Cattle That Carry Fallout&#39;s Wasteland Economy</title>
-    <link>https://lichforge.studio/pubs/tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a mutated cow became caravan, dairy, fuel and industry across the Fallout series, and why it was very nearly a giant gopher.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy/9ef3fef54dc6/episode.mp3" length="6292136" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>393</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 16:00:00 +0000</lastBuildDate>
   <item>
     <title>Character Tools and a Harbor Full of Possibilities</title>
     <link>https://lichforge.studio/pubs/tftfallout/character-tools-and-a-harbor-full-of-possibilities</link>

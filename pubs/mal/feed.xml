@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/macautomationlab.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>How Time Machine Decides What Your Mac Keeps, and Why It Looks Like a Tunnel</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Hourly, daily and weekly backups, hard links and APFS snapshots, and the time-tunnel interface that ties them all together.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel/374b38a909e6/episode.mp3" length="6243217" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>390</itunes:duration>
-  </item>
-  <item>
-    <title>NeXTSTEP: How Steve Jobs&#39;s NeXT System Became the Core of macOS</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/nextstep-how-steve-jobss-next-system-became-the-core-of-macos</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/nextstep-how-steve-jobss-next-system-became-the-core-of-macos</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>It hosted the first web browser and the making of Doom, gave the Mac the Dock and Terminal, and still forms Darwin beneath macOS and iOS.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/nextstep-how-steve-jobss-next-system-became-the-core-of-macos/ee3d6462a1f6/episode.mp3" length="7043596" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>440</itunes:duration>
-  </item>
-  <item>
-    <title>The Finder: How the Mac&#39;s File Manager Went From Spatial Windows to Quick Look</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>From the Macintosh 128K&#39;s one-window-per-folder desktop to column view, Quick Look and a Trash that ejects disks.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look/e20fbc64a712/episode.mp3" length="6295882" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>393</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
   <item>
     <title>Mac Apps Revisit Music, Paid Upgrades, and Local AI Images</title>
     <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-revisit-music-paid-upgrades-and-local-ai-images</link>

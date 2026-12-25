@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/fableexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>Demon Doors: How Albion&#39;s Talking Gates Work and What They Want</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A guide to Fable&#39;s Old Kingdom doors, their challenges, their changing faces and their oddly theatrical personalities.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want/d59e425640bf/episode.mp3" length="9942143" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>621</itunes:duration>
-  </item>
-  <item>
-    <title>Balverines in Fable: The Balvorn Myth, the Bite and the Howl</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Where Fable&#39;s werewolf-like enemies come from, how their curse is said to spread, and how to survive their vanishing leap.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl/4d41c1ed9f8b/episode.mp3" length="6420416" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>401</itunes:duration>
-  </item>
-  <item>
-    <title>The Northern Wastes: The Frozen North of Fable: The Lost Chapters</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>From silent Cullis Gates and the Snowspire Oracle to the Necropolis, a lost town where many ghosts have not realised they are dead.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters/a6943dcefe7c/episode.mp3" length="6381550" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>398</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
     <title>Bloodstone at the Edge of Albion</title>
     <link>https://lichforge.studio/pubs/fableexplorer/bloodstone-at-the-edge-of-albion</link>

@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/stellarisexplorer.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>How Stellaris Space Combat Works: Shields, Evasion and Knowing When to Run</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why the bigger fleet does not always win, from damage layers and hit chances to force disparity and the rules of retreat.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run/c46d2321e5d1/episode.mp3" length="5850755" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>365</itunes:duration>
-  </item>
-  <item>
-    <title>Stellaris Archaeological Sites: How Chapters, Clues and Relics Work</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A field guide to finding sites, working through a dig, losing one to a rival, and what the ground can give back.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work/5bcf43cdca2c/episode.mp3" length="6562951" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>410</itunes:duration>
-  </item>
-  <item>
-    <title>Stellaris AI Personalities: Why Some Neighbours Court You and Others Want You Gone</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How ethics, traits and government give every AI empire a temperament, and how to read it before you send an envoy.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you/94e2e63d4f70/episode.mp3" length="6221075" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>388</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
   <item>
     <title>An Empire Dashboard, a Shadow Council and a Divided Senate</title>
     <link>https://lichforge.studio/pubs/stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate</link>

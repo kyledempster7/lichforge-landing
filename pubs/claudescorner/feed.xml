@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/claudescorner.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>SHRDLU: The Program That Talked About a World of Blocks</title>
-    <link>https://lichforge.studio/pubs/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Terry Winograd&#39;s MIT program held a typed conversation about simulated blocks, why it looked so capable, and why its approach did not scale.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks/32448f2dd995/episode.mp3" length="6436290" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>402</itunes:duration>
-  </item>
-  <item>
-    <title>The Dartmouth Workshop: The 1956 Summer That Named Artificial Intelligence</title>
-    <link>https://lichforge.studio/pubs/claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a summer study in New Hampshire gave artificial intelligence its name, its founding conjecture and its outsized ambitions.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence/e1e79489e49f/episode.mp3" length="6593044" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>412</itunes:duration>
-  </item>
-  <item>
-    <title>Theseus: Claude Shannon&#39;s Maze Mouse That Learned Its Way</title>
-    <link>https://lichforge.studio/pubs/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a mechanical mouse, a movable maze and a bed of relays became what appears to be the first learning device of its kind.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way/0670987959cf/episode.mp3" length="10604599" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>662</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 11:00:00 +0000</lastBuildDate>
   <item>
     <title>The Turing Test and the Question Behind AI Conversation</title>
     <link>https://lichforge.studio/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation</link>

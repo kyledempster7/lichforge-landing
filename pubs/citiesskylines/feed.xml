@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/citiesskylines.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>Police, Prisons and Fire Services in Cities: Skylines</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/police-prisons-and-fire-services-in-cities-skylines</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/police-prisons-and-fire-services-in-cities-skylines</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The likely causes of crime, the accidents behind fire, and how Cities: Skylines stations, headquarters, prisons and fire buildings respond.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/police-prisons-and-fire-services-in-cities-skylines/d9ee61f1f51f/episode.mp3" length="6552072" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>409</itunes:duration>
-  </item>
-  <item>
-    <title>Garbage in Cities: Skylines: Landfills, Incinerators and the Trucks Between Them</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How waste builds up, why a full landfill must be emptied, and how the incineration plant turns a city&#39;s trash into electricity.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them/faa080280f4e/episode.mp3" length="10146548" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>634</itunes:duration>
-  </item>
-  <item>
-    <title>Zoning and the RCI Meter: What Demand Really Means in Cities: Skylines</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The three bars track workers, commercial staff and unemployment. Here is how they connect to zoning, land value and building levels.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines/47f9e3ef4f97/episode.mp3" length="5959005" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>372</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
   <item>
     <title>How Trams Came to Cities: Skylines, and What They Cost to Run</title>
     <link>https://lichforge.studio/pubs/citiesskylines/how-trams-came-to-cities-skylines-and-what-they-cost-to-run</link>

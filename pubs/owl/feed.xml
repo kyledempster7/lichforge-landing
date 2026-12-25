@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/openweightllm.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>From GeForce 256 to Tensor Cores: How Graphics Chips Became AI Engines</title>
-    <link>https://lichforge.studio/pubs/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A chip designed to accelerate computer graphics turned out to suit neural networks, thanks to its parallel structure and a platform called CUDA.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/dc7e83025147/episode.mp3" length="11741879" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>733</itunes:duration>
-  </item>
-  <item>
-    <title>The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family</title>
-    <link>https://lichforge.studio/pubs/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/episode.mp3" length="7281008" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>455</itunes:duration>
-  </item>
-  <item>
-    <title>Knowledge Distillation: How a Big Model Teaches a Small One</title>
-    <link>https://lichforge.studio/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Teacher and student models, soft outputs and temperature, and why distilling a model is not the same as compressing it.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one/a42bbbfb44b5/episode.mp3" length="10738348" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>671</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 18:00:00 +0000</lastBuildDate>
   <item>
     <title>How Attention Changed the Shape of AI</title>
     <link>https://lichforge.studio/pubs/openweightllm/how-attention-changed-the-shape-of-ai</link>

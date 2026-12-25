@@ -13,55 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/terrariumexplorer.jpg"/>
   <itunes:category text="Science"><itunes:category text="Nature"/></itunes:category>
-<lastBuildDate>Sun, 27 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>The Wardian Case: How a Doctor&#39;s Sealed Bottle Became an Early Terrarium</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium</guid>
-    <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A fern that sprouted in a sealed moth jar led to a glass case that changed gardening, trade and empire.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium/ddbd67679e7c/episode.mp3" length="9458577" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>591</itunes:duration>
-  </item>
-  <item>
-    <title>Spikemosses: Selaginella&#39;s Peacock-Blue Leaves and the Resurrection Plant</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Meet the lycophyte genus with iridescent blue leaves in deep shade and a desert species that survives almost complete desiccation.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant/19d55093487e/episode.mp3" length="7213719" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>450</itunes:duration>
-  </item>
-  <item>
-    <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The glittering drops on a sundew are a working trap, and the plant moves to close it around its prey.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects/313087cb3673/episode.mp3" length="10631778" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>664</itunes:duration>
-  </item>
-  <item>
-    <title>Springtails: The Spring-Loaded Janitors Under Every Terrarium Leaf</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Six legs, a folded spring and an appetite for fungus: a guide to the tiny hexapods that help keep terrariums clean.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf/0a9b26e9c85b/episode.mp3" length="6655319" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>415</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
   <item>
     <title>Doors, Lids, and White Blobs</title>
     <link>https://lichforge.studio/pubs/terrariumexplorer/doors-lids-and-white-blobs</link>

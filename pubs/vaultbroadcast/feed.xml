@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/vaultbroadcast.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>The Appalachian Enclave: Eckhart&#39;s Bunker Coup and the AI That Outlived Them</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>In Fallout 76, a bunker paid for with Agriculture money became a killing floor, and its computer was the last member left standing.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them/818c6f0eaec4/episode.mp3" length="6659083" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>416</itunes:duration>
-  </item>
-  <item>
-    <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A real giant ground sloth, a cave in West Virginia, three large claws and a gentle wasteland creature with mushrooms in its fur.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth/4e40227ce1e2/episode.mp3" length="6210191" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>388</itunes:duration>
-  </item>
-  <item>
-    <title>Nuclear Winter: Fallout 76&#39;s Battle Royale and the Vault That Had No Overseer</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a short-lived battle royale mode put players inside Vault 51, where a supercomputer manufactured crises to pick a leader.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer/a33bb244276d/episode.mp3" length="5903832" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>368</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
   <item>
     <title>Big Shots, Packed Stashes and a Gold Axolotl</title>
     <link>https://lichforge.studio/pubs/vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl</link>

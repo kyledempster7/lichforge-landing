@@ -13,43 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/aitamers.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>Stanley: How a Driverless Touareg Won the 2005 DARPA Grand Challenge</title>
-    <link>https://lichforge.studio/pubs/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Five roof lidars, seven trunk computers and a rule to slow down when unsure carried Stanford&#39;s robot car 212 km across the desert.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge/cb36897bf619/episode.mp3" length="6687908" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>417</itunes:duration>
-  </item>
-  <item>
-    <title>RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</title>
-    <link>https://lichforge.studio/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Founded in 1996, RoboCup aims for autonomous humanoid robots to beat a World Cup champion by the middle of the 21st century.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams/5201822cd998/episode.mp3" length="11895262" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>743</itunes:duration>
-  </item>
-  <item>
-    <title>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules</title>
-    <link>https://lichforge.studio/pubs/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Early AI found one of its first real successes by writing down what experts know, then ran into the limits of doing that by hand.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/ea98125c5508/episode.mp3" length="6247794" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>390</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 15 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
     <title>What Makes an AI Agent an Agent?</title>
     <link>https://lichforge.studio/pubs/aitamers/what-makes-an-ai-agent-an-agent</link>

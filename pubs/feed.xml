@@ -13,967 +13,7 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/network.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sun, 27 Dec 2026 15:00:00 +0000</lastBuildDate>
-  <item>
-    <title>The Wardian Case: How a Doctor&#39;s Sealed Bottle Became an Early Terrarium</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium</guid>
-    <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A fern that sprouted in a sealed moth jar led to a glass case that changed gardening, trade and empire.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium/ddbd67679e7c/episode.mp3" length="9458577" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>591</itunes:duration>
-  </item>
-  <item>
-    <title>Stanley: How a Driverless Touareg Won the 2005 DARPA Grand Challenge</title>
-    <link>https://lichforge.studio/pubs/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Five roof lidars, seven trunk computers and a rule to slow down when unsure carried Stanford&#39;s robot car 212 km across the desert.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge/cb36897bf619/episode.mp3" length="6687908" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>417</itunes:duration>
-  </item>
-  <item>
-    <title>Police, Prisons and Fire Services in Cities: Skylines</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/police-prisons-and-fire-services-in-cities-skylines</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/police-prisons-and-fire-services-in-cities-skylines</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The likely causes of crime, the accidents behind fire, and how Cities: Skylines stations, headquarters, prisons and fire buildings respond.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/police-prisons-and-fire-services-in-cities-skylines/d9ee61f1f51f/episode.mp3" length="6552072" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>409</itunes:duration>
-  </item>
-  <item>
-    <title>Mongolia in Civilization VI: Genghis Khan, the Keshig and the Örtöö</title>
-    <link>https://lichforge.studio/pubs/civilizationexplorer/mongolia-in-civilization-vi-genghis-khan-the-keshig-and-the-rt</link>
-    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/mongolia-in-civilization-vi-genghis-khan-the-keshig-and-the-rt</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Civilization VI: Rise and Fall turns a Mongol messaging route and the Khan&#39;s elite guard into a cavalry civilization.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/mongolia-in-civilization-vi-genghis-khan-the-keshig-and-the-rt/7ade4513f973/episode.mp3" length="6895234" type="audio/mpeg"/>
-    <itunes:author>The Civilization Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>430</itunes:duration>
-  </item>
-  <item>
-    <title>SHRDLU: The Program That Talked About a World of Blocks</title>
-    <link>https://lichforge.studio/pubs/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Terry Winograd&#39;s MIT program held a typed conversation about simulated blocks, why it looked so capable, and why its approach did not scale.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks/32448f2dd995/episode.mp3" length="6436290" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>402</itunes:duration>
-  </item>
-  <item>
-    <title>Rubber Duck Debugging: Why Explaining Code to a Toy Helps Find Bugs</title>
-    <link>https://lichforge.studio/pubs/codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs</link>
-    <guid isPermaLink="false">lichforge-pubs:codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Where the rubber duck came from, why a silent listener exposes mistakes, and how code review and pair programming do the same with people.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs/c4472b77560d/episode.mp3" length="6497323" type="audio/mpeg"/>
-    <itunes:author>Codex&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>406</itunes:duration>
-  </item>
-  <item>
-    <title>Melody Murals, Instruments and Secret Songs in Core Keeper</title>
-    <link>https://lichforge.studio/pubs/corekeeper/melody-murals-instruments-and-secret-songs-in-core-keeper</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/melody-murals-instruments-and-secret-songs-in-core-keeper</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Core Keeper picks its soundtrack, why some doors open for a tune, and which melodies hide jokes from other games.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/melody-murals-instruments-and-secret-songs-in-core-keeper/f05436cad4fa/episode.mp3" length="6192214" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>386</itunes:duration>
-  </item>
-  <item>
-    <title>Viktor Vektor: The Heavyweight Boxer Who Became V&#39;s Ripperdoc</title>
-    <link>https://lichforge.studio/pubs/cyberpunkexplorer/viktor-vektor-the-heavyweight-boxer-who-became-vs-ripperdoc</link>
-    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/viktor-vektor-the-heavyweight-boxer-who-became-vs-ripperdoc</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A former Night City Devils boxer, a back-alley clinic behind Misty&#39;s, and a €$21,000 IOU he would rather not collect.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/viktor-vektor-the-heavyweight-boxer-who-became-vs-ripperdoc/a682fe764898/episode.mp3" length="5744159" type="audio/mpeg"/>
-    <itunes:author>Cyberpunk Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>358</itunes:duration>
-  </item>
-  <item>
-    <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
-    <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
-    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>An archangel&#39;s world of refuge, a secret claim on the Worldstone, a son struck down, and the statues that rose inside his Cathedral.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power/ab8ded3a46a9/episode.mp3" length="6656150" type="audio/mpeg"/>
-    <itunes:author>The Diablo Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>415</itunes:duration>
-  </item>
-  <item>
-    <title>What Is an Elder Scroll? The Prophetic Artifacts Behind the Series&#39; Name</title>
-    <link>https://lichforge.studio/pubs/elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name</link>
-    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Prophecies that harden into history, a reading that can cost your sight, and the moths and machines used to read them.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/what-is-an-elder-scroll-the-prophetic-artifacts-behind-the-series-name/9d8d9522e2d4/episode.mp3" length="6457630" type="audio/mpeg"/>
-    <itunes:author>Elder Scrolls Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>403</itunes:duration>
-  </item>
-  <item>
-    <title>Demon Doors: How Albion&#39;s Talking Gates Work and What They Want</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A guide to Fable&#39;s Old Kingdom doors, their challenges, their changing faces and their oddly theatrical personalities.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/demon-doors-how-albions-talking-gates-work-and-what-they-want/d59e425640bf/episode.mp3" length="9942143" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>621</itunes:duration>
-  </item>
-  <item>
-    <title>Alderney: How GTA IV Built Its Own Version of New Jersey</title>
-    <link>https://lichforge.studio/pubs/gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey</link>
-    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A guide to the state west of Liberty City: its real-world model, its scrapped origins, its invented founder and the crime groups that run it.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/alderney-how-gta-iv-built-its-own-version-of-new-jersey/e4199d2b83c0/episode.mp3" length="9039342" type="audio/mpeg"/>
-    <itunes:author>The GTA Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>564</itunes:duration>
-  </item>
-  <item>
-    <title>Jumping Spiders in Ant Costume, and Toxeus magnus, the Spider That Makes Milk</title>
-    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk</link>
-    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why many jumping spiders look and walk like ants, and how one ant mimic nurses its young with milk droplets for weeks.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/jumping-spiders-in-ant-costume-and-toxeus-magnus-the-spider-that-makes-milk/463982a33020/episode.mp3" length="6646136" type="audio/mpeg"/>
-    <itunes:author>Jumping Spider Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>415</itunes:duration>
-  </item>
-  <item>
-    <title>The Arctic Tern: How a 100-Gram Seabird Makes the Longest Migration</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Weighing around 100 grams, the Arctic tern flies from the Arctic to the Antarctic and back each year, living through two summers.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/the-arctic-tern-how-a-100-gram-seabird-makes-the-longest-migration/7baee4a8d6a4/episode.mp3" length="10217580" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>638</itunes:duration>
-  </item>
-  <item>
-    <title>How Time Machine Decides What Your Mac Keeps, and Why It Looks Like a Tunnel</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Hourly, daily and weekly backups, hard links and APFS snapshots, and the time-tunnel interface that ties them all together.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/how-time-machine-decides-what-your-mac-keeps-and-why-it-looks-like-a-tunnel/374b38a909e6/episode.mp3" length="6243217" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>390</itunes:duration>
-  </item>
-  <item>
-    <title>From GeForce 256 to Tensor Cores: How Graphics Chips Became AI Engines</title>
-    <link>https://lichforge.studio/pubs/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A chip designed to accelerate computer graphics turned out to suit neural networks, thanks to its parallel structure and a platform called CUDA.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/from-geforce-256-to-tensor-cores-how-graphics-chips-became-ai-engines/dc7e83025147/episode.mp3" length="11741879" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>733</itunes:duration>
-  </item>
-  <item>
-    <title>Tall Like His Mom: How Genetics Work in Paralives</title>
-    <link>https://lichforge.studio/pubs/paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives</link>
-    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Paralives runs colors and hair texture on dominant and recessive genes and faces on a parent coin flip, while personality is mostly player choice.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/tall-like-his-mom-how-genetics-work-in-paralives/2145984cb7b8/episode.mp3" length="6762712" type="audio/mpeg"/>
-    <itunes:author>Paralives Gazette</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>422</itunes:duration>
-  </item>
-  <item>
-    <title>The Flint Sit-Down Strike: 44 Days Inside General Motors Plants</title>
-    <link>https://lichforge.studio/pubs/proletarianreport/the-flint-sit-down-strike-44-days-inside-general-motors-plants</link>
-    <guid isPermaLink="false">lichforge-pubs:proletarianreport/the-flint-sit-down-strike-44-days-inside-general-motors-plants</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How autoworkers who occupied GM&#39;s Flint plants from December 1936 to February 1937 turned the young UAW into a major labor union.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/proletarianreport/the-flint-sit-down-strike-44-days-inside-general-motors-plants/dd8dd53580f5/episode.mp3" length="7030221" type="audio/mpeg"/>
-    <itunes:author>Proletarian Report</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>439</itunes:duration>
-  </item>
-  <item>
-    <title>The Alien Planet in Space Engineers: Toxic Haze, High Gravity and Sabiroids</title>
-    <link>https://lichforge.studio/pubs/spaceengineers/the-alien-planet-in-space-engineers-toxic-haze-high-gravity-and-sabiroids</link>
-    <guid isPermaLink="false">lichforge-pubs:spaceengineers/the-alien-planet-in-space-engineers-toxic-haze-high-gravity-and-sabiroids</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A tour of the most rugged terrestrial planet in Space Engineers, from its cyan sky and green haze to the six-legged natives in the sand.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/the-alien-planet-in-space-engineers-toxic-haze-high-gravity-and-sabiroids/67ea060b02ba/episode.mp3" length="5969459" type="audio/mpeg"/>
-    <itunes:author>Space Engineers Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>373</itunes:duration>
-  </item>
-  <item>
-    <title>How Stellaris Space Combat Works: Shields, Evasion and Knowing When to Run</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why the bigger fleet does not always win, from damage layers and hit chances to force disparity and the rules of retreat.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/how-stellaris-space-combat-works-shields-evasion-and-knowing-when-to-run/c46d2321e5d1/episode.mp3" length="5850755" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>365</itunes:duration>
-  </item>
-  <item>
-    <title>The Geoscape Dome, Sanity on Mars and the Overview Effect</title>
-    <link>https://lichforge.studio/pubs/survivingmarsexplorer/the-geoscape-dome-sanity-on-mars-and-the-overview-effect</link>
-    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/the-geoscape-dome-sanity-on-mars-and-the-overview-effect</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why Surviving Mars sells a dome that imitates Earth, and what astronauts report when they look back at their home planet.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/the-geoscape-dome-sanity-on-mars-and-the-overview-effect/fc5b669df1a3/episode.mp3" length="5872055" type="audio/mpeg"/>
-    <itunes:author>Surviving Mars Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>366</itunes:duration>
-  </item>
-  <item>
-    <title>Spikemosses: Selaginella&#39;s Peacock-Blue Leaves and the Resurrection Plant</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Meet the lycophyte genus with iridescent blue leaves in deep shade and a desert species that survives almost complete desiccation.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/spikemosses-selaginellas-peacock-blue-leaves-and-the-resurrection-plant/19d55093487e/episode.mp3" length="7213719" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>450</itunes:duration>
-  </item>
-  <item>
-    <title>Fallout&#39;s Divergence and the American 1950s That Never Ended</title>
-    <link>https://lichforge.studio/pubs/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Fallout&#39;s history split from ours, why its America kept the look of the 1950s, and what retrofuturism gives a game master.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/fallouts-divergence-and-the-american-1950s-that-never-ended/9d3ab75e96cc/episode.mp3" length="7127210" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>445</itunes:duration>
-  </item>
-  <item>
-    <title>The Appalachian Enclave: Eckhart&#39;s Bunker Coup and the AI That Outlived Them</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>In Fallout 76, a bunker paid for with Agriculture money became a killing floor, and its computer was the last member left standing.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-appalachian-enclave-eckharts-bunker-coup-and-the-ai-that-outlived-them/818c6f0eaec4/episode.mp3" length="6659083" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>416</itunes:duration>
-  </item>
-  <item>
-    <title>The Noonwraith, a Polish Folk Spirit Who Haunts the Witcher&#39;s Fields</title>
-    <link>https://lichforge.studio/pubs/witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields</link>
-    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a traditional Polish folk creature became one of the Witcher&#39;s eeriest monsters, and why a ring in the grass is best left alone.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/the-noonwraith-a-polish-folk-spirit-who-haunts-the-witchers-fields/2700b4f98cbb/episode.mp3" length="6164635" type="audio/mpeg"/>
-    <itunes:author>The Witcher Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>385</itunes:duration>
-  </item>
-  <item>
-    <title>Drustvar in World of Warcraft: Witches, Wicker and a White Stag</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How an old war with the Drust, a family called Waycrest and one desperate plea shaped the westernmost region of Kul Tiras.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/drustvar-in-world-of-warcraft-witches-wicker-and-a-white-stag/8c6295f88083/episode.mp3" length="6626053" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>414</itunes:duration>
-  </item>
-  <item>
-    <title>Moonglade: The Druids&#39; Fertile Vale With No Useful Herbs and a Spell to Reach It</title>
-    <link>https://lichforge.studio/pubs/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</link>
-    <guid isPermaLink="false">lichforge-pubs:wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it</guid>
-    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
-    <description>In World of Warcraft, a fertile vale behind the mountains offers almost nothing to gather, yet druids are taught a spell that carries them there.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/moonglade-the-druids-fertile-vale-with-no-useful-herbs-and-a-spell-to-reach-it/9a9a72dfe9dd/episode.mp3" length="6402047" type="audio/mpeg"/>
-    <itunes:author>WoW Forever Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>400</itunes:duration>
-  </item>
-  <item>
-    <title>RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</title>
-    <link>https://lichforge.studio/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Founded in 1996, RoboCup aims for autonomous humanoid robots to beat a World Cup champion by the middle of the 21st century.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams/5201822cd998/episode.mp3" length="11895262" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>743</itunes:duration>
-  </item>
-  <item>
-    <title>Garbage in Cities: Skylines: Landfills, Incinerators and the Trucks Between Them</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How waste builds up, why a full landfill must be emptied, and how the incineration plant turns a city&#39;s trash into electricity.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/garbage-in-cities-skylines-landfills-incinerators-and-the-trucks-between-them/faa080280f4e/episode.mp3" length="10146548" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>634</itunes:duration>
-  </item>
-  <item>
-    <title>The Colossus of Rhodes, in Civilization VI and in History</title>
-    <link>https://lichforge.studio/pubs/civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history</link>
-    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A statue cast from an invader&#39;s weapons, a short life, a refused rebuild and a famous pose that scholars say never happened.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/the-colossus-of-rhodes-in-civilization-vi-and-in-history/1ed8a087790e/episode.mp3" length="7143907" type="audio/mpeg"/>
-    <itunes:author>The Civilization Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>446</itunes:duration>
-  </item>
-  <item>
-    <title>The Dartmouth Workshop: The 1956 Summer That Named Artificial Intelligence</title>
-    <link>https://lichforge.studio/pubs/claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a summer study in New Hampshire gave artificial intelligence its name, its founding conjecture and its outsized ambitions.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence/e1e79489e49f/episode.mp3" length="6593044" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>412</itunes:duration>
-  </item>
-  <item>
-    <title>Parrot or Crow? How Often GitHub Copilot Recited Its Training Code</title>
-    <link>https://lichforge.studio/pubs/codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code</link>
-    <guid isPermaLink="false">lichforge-pubs:codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>GitHub studied an internal Copilot trial and found that 453,780 Python suggestions contained only 41 verbatim recitations.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code/03264a2efae6/episode.mp3" length="8197998" type="audio/mpeg"/>
-    <itunes:author>Codex&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>512</itunes:duration>
-  </item>
-  <item>
-    <title>Omoroth the Sea Titan: The Core Keeper Boss You Summon With a Fishing Rod</title>
-    <link>https://lichforge.studio/pubs/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The second of Core Keeper&#39;s six titans answers a cast into a whirlpool, then fights back with whirlwinds, dives, tentacles and a temper.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/omoroth-the-sea-titan-the-core-keeper-boss-you-summon-with-a-fishing-rod/95a4a1b0ad87/episode.mp3" length="6317617" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>394</itunes:duration>
-  </item>
-  <item>
-    <title>Goro Takemura: From the Slums of Chiba-11 to Saburo Arasaka&#39;s Bodyguard</title>
-    <link>https://lichforge.studio/pubs/cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard</link>
-    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A boy who washed his shirt in a polluted canal became Arasaka&#39;s most loyal shield, and the developers made sure we would care about him.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/goro-takemura-from-the-slums-of-chiba-11-to-saburo-arasakas-bodyguard/cae34b529dc1/episode.mp3" length="6130363" type="audio/mpeg"/>
-    <itunes:author>Cyberpunk Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>383</itunes:duration>
-  </item>
-  <item>
-    <title>Mephisto in Diablo II: The Lord of Hatred, the Zakarum and the Moat</title>
-    <link>https://lichforge.studio/pubs/diabloexplorer/mephisto-in-diablo-ii-the-lord-of-hatred-the-zakarum-and-the-moat</link>
-    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/mephisto-in-diablo-ii-the-lord-of-hatred-the-zakarum-and-the-moat</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a leaking soulstone turned a church, what waits in the Durance of Hate, and why a pool of blood can decide the Act III fight.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/mephisto-in-diablo-ii-the-lord-of-hatred-the-zakarum-and-the-moat/c6420858f362/episode.mp3" length="6622716" type="audio/mpeg"/>
-    <itunes:author>The Diablo Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>413</itunes:duration>
-  </item>
-  <item>
-    <title>Labyrinthian: Bromjunaar, the Ruined Dragon Cult Capital of Skyrim</title>
-    <link>https://lichforge.studio/pubs/elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</link>
-    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Once a grand temple to the dragons and the capital of Skyrim, Labyrinthian now holds masks, a mage&#39;s maze and the Staff of Magnus.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/labyrinthian-bromjunaar-the-ruined-dragon-cult-capital-of-skyrim/83aea73aed3d/episode.mp3" length="6141229" type="audio/mpeg"/>
-    <itunes:author>Elder Scrolls Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>383</itunes:duration>
-  </item>
-  <item>
-    <title>Balverines in Fable: The Balvorn Myth, the Bite and the Howl</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Where Fable&#39;s werewolf-like enemies come from, how their curse is said to spread, and how to survive their vanishing leap.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/balverines-in-fable-the-balvorn-myth-the-bite-and-the-howl/4d41c1ed9f8b/episode.mp3" length="6420416" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>401</itunes:duration>
-  </item>
-  <item>
-    <title>Fort Zancudo: Inside GTA V&#39;s Off-Limits Military Base</title>
-    <link>https://lichforge.studio/pubs/gtaexplorer/fort-zancudo-inside-gta-vs-off-limits-military-base</link>
-    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/fort-zancudo-inside-gta-vs-off-limits-military-base</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Where Blaine County&#39;s military base sits, how it guards its fences and its sky, and why players keep being sent in to steal from it.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/fort-zancudo-inside-gta-vs-off-limits-military-base/2887bad36fbf/episode.mp3" length="6138702" type="audio/mpeg"/>
-    <itunes:author>The GTA Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>383</itunes:duration>
-  </item>
-  <item>
-    <title>How the Bold Jumping Spider Hears Without Ears</title>
-    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</link>
-    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Experiments with Phidippus audax found freezing to an 80 Hz tone, brain responses past 3 metres and foreleg hairs that do an ear&#39;s job.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/how-the-bold-jumping-spider-hears-without-ears/810f87611f77/episode.mp3" length="10774705" type="audio/mpeg"/>
-    <itunes:author>Jumping Spider Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>673</itunes:duration>
-  </item>
-  <item>
-    <title>The Axolotl: The Salamander That Never Grows Up</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/the-axolotl-the-salamander-that-never-grows-up</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/the-axolotl-the-salamander-that-never-grows-up</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A Mexican salamander keeps its baby gills for life, regrows lost limbs without scars, and lost much of its natural habitat to a growing city.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/the-axolotl-the-salamander-that-never-grows-up/46caf0093fa9/episode.mp3" length="6577553" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>411</itunes:duration>
-  </item>
-  <item>
-    <title>NeXTSTEP: How Steve Jobs&#39;s NeXT System Became the Core of macOS</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/nextstep-how-steve-jobss-next-system-became-the-core-of-macos</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/nextstep-how-steve-jobss-next-system-became-the-core-of-macos</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>It hosted the first web browser and the making of Doom, gave the Mac the Dock and Terminal, and still forms Darwin beneath macOS and iOS.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/nextstep-how-steve-jobss-next-system-became-the-core-of-macos/ee3d6462a1f6/episode.mp3" length="7043596" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>440</itunes:duration>
-  </item>
-  <item>
-    <title>The Story of Llama: From Leaked Research Weights to Meta&#39;s Open-Weight Family</title>
-    <link>https://lichforge.studio/pubs/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How Meta&#39;s Llama went from a researchers-only release that leaked via an imageboard to Llama 2 with chat models, and why its licence is not open source.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/the-story-of-llama-from-leaked-research-weights-to-metas-open-weight-family/580bfb75a998/episode.mp3" length="7281008" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>455</itunes:duration>
-  </item>
-  <item>
-    <title>How a Para&#39;s Personality Works in Paralives: Vibes, Talents and Perks</title>
-    <link>https://lichforge.studio/pubs/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</link>
-    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A guide to the Vibe, Stats, Talents, Social perks and Lifestyles that shape every Para, and how they grow through play.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/how-a-paras-personality-works-in-paralives-vibes-talents-and-perks/77952a89ab1b/episode.mp3" length="9690118" type="audio/mpeg"/>
-    <itunes:author>Paralives Gazette</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>605</itunes:duration>
-  </item>
-  <item>
-    <title>Bread and Roses: How the 1912 Lawrence Textile Strike Was Won</title>
-    <link>https://lichforge.studio/pubs/proletarianreport/bread-and-roses-how-the-1912-lawrence-textile-strike-was-won</link>
-    <guid isPermaLink="false">lichforge-pubs:proletarianreport/bread-and-roses-how-the-1912-lawrence-textile-strike-was-won</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Immigrant mill workers from more than 51 nationalities held out through a brutal winter and won raises of up to 20 percent.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/proletarianreport/bread-and-roses-how-the-1912-lawrence-textile-strike-was-won/66851ca3e33b/episode.mp3" length="6575897" type="audio/mpeg"/>
-    <itunes:author>Proletarian Report</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>410</itunes:duration>
-  </item>
-  <item>
-    <title>Mars in Space Engineers: Thin Air, Red Rock and Olympus Mons</title>
-    <link>https://lichforge.studio/pubs/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</link>
-    <guid isPermaLink="false">lichforge-pubs:spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why the red planet&#39;s thin atmosphere, constant cold and rich ground make it a survival start unlike any other.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/mars-in-space-engineers-thin-air-red-rock-and-olympus-mons/291c687733e6/episode.mp3" length="6266195" type="audio/mpeg"/>
-    <itunes:author>Space Engineers Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>391</itunes:duration>
-  </item>
-  <item>
-    <title>Stellaris Archaeological Sites: How Chapters, Clues and Relics Work</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A field guide to finding sites, working through a dig, losing one to a rival, and what the ground can give back.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-archaeological-sites-how-chapters-clues-and-relics-work/5bcf43cdca2c/episode.mp3" length="6562951" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>410</itunes:duration>
-  </item>
-  <item>
-    <title>The Omega Telescope in Surviving Mars and the Real Wow! Signal</title>
-    <link>https://lichforge.studio/pubs/survivingmarsexplorer/the-omega-telescope-in-surviving-mars-and-the-real-wow-signal</link>
-    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/the-omega-telescope-in-surviving-mars-and-the-real-wow-signal</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a Martian wonder unlocks Breakthrough Technologies, and how real radio dishes have listened to the sky since a back yard build in 1937.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/the-omega-telescope-in-surviving-mars-and-the-real-wow-signal/36c5caf5e5b3/episode.mp3" length="6520315" type="audio/mpeg"/>
-    <itunes:author>Surviving Mars Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>407</itunes:duration>
-  </item>
-  <item>
-    <title>Sundews: How Drosera&#39;s Dewdrops Catch, Hold and Digest Insects</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The glittering drops on a sundew are a working trap, and the plant moves to close it around its prey.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/sundews-how-droseras-dewdrops-catch-hold-and-digest-insects/313087cb3673/episode.mp3" length="10631778" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>664</itunes:duration>
-  </item>
-  <item>
-    <title>Vault-Tec: How Fallout&#39;s Shelter Company Turned Its Vaults Into Experiments</title>
-    <link>https://lichforge.studio/pubs/tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A defense contractor won the Vault contracts for 122 commissioned shelters and kept only 17 as controls. Every other Vault is a mystery for your table.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/vault-tec-how-fallouts-shelter-company-turned-its-vaults-into-experiments/f1a3fc5f2c7f/episode.mp3" length="6634033" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>414</itunes:duration>
-  </item>
-  <item>
-    <title>Megalonyx in Fallout 76: Jefferson&#39;s Ground Sloth Becomes the Mega Sloth</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A real giant ground sloth, a cave in West Virginia, three large claws and a gentle wasteland creature with mushrooms in its fur.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/megalonyx-in-fallout-76-jeffersons-ground-sloth-becomes-the-mega-sloth/4e40227ce1e2/episode.mp3" length="6210191" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>388</itunes:duration>
-  </item>
-  <item>
-    <title>Mahakam: How The Witcher&#39;s Dwarven Mountain Kingdom Rules and Defends Itself</title>
-    <link>https://lichforge.studio/pubs/witcherexplorer/mahakam-how-the-witchers-dwarven-mountain-kingdom-rules-and-defends-itself</link>
-    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/mahakam-how-the-witchers-dwarven-mountain-kingdom-rules-and-defends-itself</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>An Elder elected for life, a threat to flood the mines, a deadly lake beneath the capital, and gates that open to everyone every twenty-five years for ale.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/mahakam-how-the-witchers-dwarven-mountain-kingdom-rules-and-defends-itself/a2237bdc9286/episode.mp3" length="6521998" type="audio/mpeg"/>
-    <itunes:author>The Witcher Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>407</itunes:duration>
-  </item>
-  <item>
-    <title>Silvermoon City: Seven Thousand Years, One Fall, Two Rebuilds</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a stolen vial, a shield called Ban&#39;dinoriel and one traitor shaped the long story of the blood elf capital.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/silvermoon-city-seven-thousand-years-one-fall-two-rebuilds/57b7925af5ce/episode.mp3" length="6039654" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>377</itunes:duration>
-  </item>
-  <item>
-    <title>The Wailing Caverns: Naralex and the Nightmare Under the Barrens</title>
-    <link>https://lichforge.studio/pubs/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</link>
-    <guid isPermaLink="false">lichforge-pubs:wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens</guid>
-    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How one druid&#39;s plan to green the Barrens left caves full of deviate beasts, the Druids of the Fang and a colossal albino murloc.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/the-wailing-caverns-naralex-and-the-nightmare-under-the-barrens/e01299a6cb96/episode.mp3" length="6206844" type="audio/mpeg"/>
-    <itunes:author>WoW Forever Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>387</itunes:duration>
-  </item>
-  <item>
-    <title>Expert Systems: How Dendral and MYCIN Turned Expertise Into Rules</title>
-    <link>https://lichforge.studio/pubs/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</link>
-    <guid isPermaLink="false">lichforge-pubs:aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Early AI found one of its first real successes by writing down what experts know, then ran into the limits of doing that by hand.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/expert-systems-how-dendral-and-mycin-turned-expertise-into-rules/ea98125c5508/episode.mp3" length="6247794" type="audio/mpeg"/>
-    <itunes:author>Ai_tamers</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>390</itunes:duration>
-  </item>
-  <item>
-    <title>Zoning and the RCI Meter: What Demand Really Means in Cities: Skylines</title>
-    <link>https://lichforge.studio/pubs/citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines</link>
-    <guid isPermaLink="false">lichforge-pubs:citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The three bars track workers, commercial staff and unemployment. Here is how they connect to zoning, land value and building levels.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/zoning-and-the-rci-meter-what-demand-really-means-in-cities-skylines/47f9e3ef4f97/episode.mp3" length="5959005" type="audio/mpeg"/>
-    <itunes:author>Cities Skylines Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>372</itunes:duration>
-  </item>
-  <item>
-    <title>Stonehenge in Civilization VI: The Wonder That Starts a Religion</title>
-    <link>https://lichforge.studio/pubs/civilizationexplorer/stonehenge-in-civilization-vi-the-wonder-that-starts-a-religion</link>
-    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/stonehenge-in-civilization-vi-the-wonder-that-starts-a-religion</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why one of Civ VI&#39;s very first wonders hands you a Great Prophet, and the real story of the stones that inspired it.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/stonehenge-in-civilization-vi-the-wonder-that-starts-a-religion/10ba28c00ad4/episode.mp3" length="10715375" type="audio/mpeg"/>
-    <itunes:author>The Civilization Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>669</itunes:duration>
-  </item>
-  <item>
-    <title>Theseus: Claude Shannon&#39;s Maze Mouse That Learned Its Way</title>
-    <link>https://lichforge.studio/pubs/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a mechanical mouse, a movable maze and a bed of relays became what appears to be the first learning device of its kind.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/theseus-claude-shannons-maze-mouse-that-learned-its-way/0670987959cf/episode.mp3" length="10604599" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>662</itunes:duration>
-  </item>
-  <item>
-    <title>The Codex: How the Book Beat the Scroll</title>
-    <link>https://lichforge.studio/pubs/codexscorner/the-codex-how-the-book-beat-the-scroll</link>
-    <guid isPermaLink="false">lichforge-pubs:codexscorner/the-codex-how-the-book-beat-the-scroll</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Where the word codex comes from, how folded and sewn pages overtook the scroll, and the reading tools that change made possible.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/the-codex-how-the-book-beat-the-scroll/eaa35107d8e7/episode.mp3" length="6211829" type="audio/mpeg"/>
-    <itunes:author>Codex&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>388</itunes:duration>
-  </item>
-  <item>
-    <title>The Clay Caves in Core Keeper: Tin, Torch-Hunting Larvae and Ghorm the Devourer</title>
-    <link>https://lichforge.studio/pubs/corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer</link>
-    <guid isPermaLink="false">lichforge-pubs:corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A field guide to the clay biome around the Undergrounds: what you mine there, what hunts you there, and the giant grub that circles through it.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/the-clay-caves-in-core-keeper-tin-torch-hunting-larvae-and-ghorm-the-devourer/8c889251cf55/episode.mp3" length="5538547" type="audio/mpeg"/>
-    <itunes:author>Core Keeper Antiquarians</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>346</itunes:duration>
-  </item>
-  <item>
-    <title>Arasaka&#39;s Origins in Cyberpunk 2077: From Wartime Manufacturer to Megacorp</title>
-    <link>https://lichforge.studio/pubs/cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp</link>
-    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a hidden family fortune, a vision in a cherry grove and a 1970 security division built the Arasaka Corporation.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/arasakas-origins-in-cyberpunk-2077-from-wartime-manufacturer-to-megacorp/4d391f7e37c8/episode.mp3" length="10476723" type="audio/mpeg"/>
-    <itunes:author>Cyberpunk Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>654</itunes:duration>
-  </item>
-  <item>
-    <title>The Arcane Sanctuary: Horazon&#39;s Floating Workshop in Diablo II</title>
-    <link>https://lichforge.studio/pubs/diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii</link>
-    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A mage&#39;s hideout that drifted into its own dimension, a maze of impossible stairs, and the first game&#39;s Sorcerer waiting at its heart.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/the-arcane-sanctuary-horazons-floating-workshop-in-diablo-ii/42aedb588f0e/episode.mp3" length="6053450" type="audio/mpeg"/>
-    <itunes:author>The Diablo Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>378</itunes:duration>
-  </item>
-  <item>
-    <title>Solstheim: A Field Guide to the Island Between Skyrim and Morrowind</title>
-    <link>https://lichforge.studio/pubs/elderscrollsexplorer/solstheim-a-field-guide-to-the-island-between-skyrim-and-morrowind</link>
-    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/solstheim-a-field-guide-to-the-island-between-skyrim-and-morrowind</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>From the Skaal and their All-Maker to the Red Year&#39;s ashstorms and a castle fashioned from a glacier, a tour of the Jewel of Absolutely Nothing.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/solstheim-a-field-guide-to-the-island-between-skyrim-and-morrowind/e766d60493b0/episode.mp3" length="6887287" type="audio/mpeg"/>
-    <itunes:author>Elder Scrolls Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>430</itunes:duration>
-  </item>
-  <item>
-    <title>The Northern Wastes: The Frozen North of Fable: The Lost Chapters</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>From silent Cullis Gates and the Snowspire Oracle to the Necropolis, a lost town where many ghosts have not realised they are dead.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/the-northern-wastes-the-frozen-north-of-fable-the-lost-chapters/a6943dcefe7c/episode.mp3" length="6381550" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>398</itunes:duration>
-  </item>
-  <item>
-    <title>Inside GTA&#39;s Epsilon Program: Cris Formage&#39;s Cult in GTA V and Online</title>
-    <link>https://lichforge.studio/pubs/gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online</link>
-    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>From a taxed headquarters in Rockford Hills to Michael&#39;s tract hunt and a robe earned by tipping 577 times in one session.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/inside-gtas-epsilon-program-cris-formages-cult-in-gta-v-and-online/c58e6f3a293c/episode.mp3" length="6053036" type="audio/mpeg"/>
-    <itunes:author>The GTA Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>378</itunes:duration>
-  </item>
-  <item>
-    <title>Meet the Salticidae: How Jumping Spiders Jump, Sleep and Reach Everest</title>
-    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/meet-the-salticidae-how-jumping-spiders-jump-sleep-and-reach-everest</link>
-    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/meet-the-salticidae-how-jumping-spiders-jump-sleep-and-reach-everest</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Hydraulic legs, a silk safety line, sleeping tents and a spider on Everest: an introduction to the largest spider family.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/meet-the-salticidae-how-jumping-spiders-jump-sleep-and-reach-everest/8ce1b0cd0cbf/episode.mp3" length="6591794" type="audio/mpeg"/>
-    <itunes:author>Jumping Spider Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>411</itunes:duration>
-  </item>
-  <item>
-    <title>Monarch Butterflies&#39; Long Migration to Mexico and the Relay Back North</title>
-    <link>https://lichforge.studio/pubs/lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north</link>
-    <guid isPermaLink="false">lichforge-pubs:lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>One long-lived generation flies up to 3,000 miles to Mexico&#39;s fir forests, a relay of shorter lives returns north, and how they find the way is still debated.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/monarch-butterflies-long-migration-to-mexico-and-the-relay-back-north/e34ea09f5654/episode.mp3" length="6665766" type="audio/mpeg"/>
-    <itunes:author>Lichforge Nature</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>416</itunes:duration>
-  </item>
-  <item>
-    <title>The Finder: How the Mac&#39;s File Manager Went From Spatial Windows to Quick Look</title>
-    <link>https://lichforge.studio/pubs/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</link>
-    <guid isPermaLink="false">lichforge-pubs:macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>From the Macintosh 128K&#39;s one-window-per-folder desktop to column view, Quick Look and a Trash that ejects disks.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/the-finder-how-the-macs-file-manager-went-from-spatial-windows-to-quick-look/e20fbc64a712/episode.mp3" length="6295882" type="audio/mpeg"/>
-    <itunes:author>Mac Automation Lab</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>393</itunes:duration>
-  </item>
-  <item>
-    <title>Knowledge Distillation: How a Big Model Teaches a Small One</title>
-    <link>https://lichforge.studio/pubs/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Teacher and student models, soft outputs and temperature, and why distilling a model is not the same as compressing it.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/knowledge-distillation-how-a-big-model-teaches-a-small-one/a42bbbfb44b5/episode.mp3" length="10738348" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>671</itunes:duration>
-  </item>
-  <item>
-    <title>How Emotions Stack, Weigh and Turn Into Wants in Paralives</title>
-    <link>https://lichforge.studio/pubs/paralivesgazette/how-emotions-stack-weigh-and-turn-into-wants-in-paralives</link>
-    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/how-emotions-stack-weigh-and-turn-into-wants-in-paralives</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Paras can feel several emotions at once, some heavier than others, and each one can become a goal before bedtime.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/how-emotions-stack-weigh-and-turn-into-wants-in-paralives/7390fa2ae8a6/episode.mp3" length="6100256" type="audio/mpeg"/>
-    <itunes:author>Paralives Gazette</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>381</itunes:duration>
-  </item>
-  <item>
-    <title>The Delano Grape Strike: How Filipino and Mexican Farmworkers Won a Contract</title>
-    <link>https://lichforge.studio/pubs/proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract</link>
-    <guid isPermaLink="false">lichforge-pubs:proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A strike started by Filipino grape pickers in 1965 drew in Mexican workers, lasted five years and ended in a contract with major growers.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/proletarianreport/the-delano-grape-strike-how-filipino-and-mexican-farmworkers-won-a-contract/bd8a0967bbd6/episode.mp3" length="6569225" type="audio/mpeg"/>
-    <itunes:author>Proletarian Report</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>410</itunes:duration>
-  </item>
-  <item>
-    <title>The Space Engineers Medical Room: Healing, Respawning and the Suit Booth</title>
-    <link>https://lichforge.studio/pubs/spaceengineers/the-space-engineers-medical-room-healing-respawning-and-the-suit-booth</link>
-    <guid isPermaLink="false">lichforge-pubs:spaceengineers/the-space-engineers-medical-room-healing-respawning-and-the-suit-booth</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How one large grid block recharges your suit, refills your gas, brings you back after death and, in Creative Mode, turns you into a wolf.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/the-space-engineers-medical-room-healing-respawning-and-the-suit-booth/0e9112e342e4/episode.mp3" length="5827350" type="audio/mpeg"/>
-    <itunes:author>Space Engineers Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>364</itunes:duration>
-  </item>
-  <item>
-    <title>Stellaris AI Personalities: Why Some Neighbours Court You and Others Want You Gone</title>
-    <link>https://lichforge.studio/pubs/stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you</link>
-    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How ethics, traits and government give every AI empire a temperament, and how to read it before you send an envoy.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/stellaris-ai-personalities-why-some-neighbours-court-you-and-others-want-you/94e2e63d4f70/episode.mp3" length="6221075" type="audio/mpeg"/>
-    <itunes:author>The Stellaris Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>388</itunes:duration>
-  </item>
-  <item>
-    <title>Concrete Without Water: Sulfur, Regolith and the Science Behind Surviving Mars</title>
-    <link>https://lichforge.studio/pubs/survivingmarsexplorer/concrete-without-water-sulfur-regolith-and-the-science-behind-surviving-mars</link>
-    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/concrete-without-water-sulfur-regolith-and-the-science-behind-surviving-mars</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Why the colony sim builds with heated, sulfur-rich regolith, and how that compares with the real sulfur concrete researchers suggest for Mars.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/concrete-without-water-sulfur-regolith-and-the-science-behind-surviving-mars/1d06fcdd6aa9/episode.mp3" length="11122897" type="audio/mpeg"/>
-    <itunes:author>Surviving Mars Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>695</itunes:duration>
-  </item>
-  <item>
-    <title>Springtails: The Spring-Loaded Janitors Under Every Terrarium Leaf</title>
-    <link>https://lichforge.studio/pubs/terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf</link>
-    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Six legs, a folded spring and an appetite for fungus: a guide to the tiny hexapods that help keep terrariums clean.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/springtails-the-spring-loaded-janitors-under-every-terrarium-leaf/0a9b26e9c85b/episode.mp3" length="6655319" type="audio/mpeg"/>
-    <itunes:author>The Terrarium Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>415</itunes:duration>
-  </item>
-  <item>
-    <title>Brahmin: The Two-Headed Cattle That Carry Fallout&#39;s Wasteland Economy</title>
-    <link>https://lichforge.studio/pubs/tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy</link>
-    <guid isPermaLink="false">lichforge-pubs:tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a mutated cow became caravan, dairy, fuel and industry across the Fallout series, and why it was very nearly a giant gopher.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/brahmin-the-two-headed-cattle-that-carry-fallouts-wasteland-economy/9ef3fef54dc6/episode.mp3" length="6292136" type="audio/mpeg"/>
-    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>393</itunes:duration>
-  </item>
-  <item>
-    <title>Nuclear Winter: Fallout 76&#39;s Battle Royale and the Vault That Had No Overseer</title>
-    <link>https://lichforge.studio/pubs/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</link>
-    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>How a short-lived battle royale mode put players inside Vault 51, where a supercomputer manufactured crises to pick a leader.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/nuclear-winter-fallout-76s-battle-royale-and-the-vault-that-had-no-overseer/a33bb244276d/episode.mp3" length="5903832" type="audio/mpeg"/>
-    <itunes:author>Vault Broadcast</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>368</itunes:duration>
-  </item>
-  <item>
-    <title>How Gwent Works: The Witcher 3&#39;s Card Game, Explained</title>
-    <link>https://lichforge.studio/pubs/witcherexplorer/how-gwent-works-the-witcher-3s-card-game-explained</link>
-    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/how-gwent-works-the-witcher-3s-card-game-explained</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>Coin tosses, ten-card hands, two points to protect and the case for losing the first round on purpose.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/how-gwent-works-the-witcher-3s-card-game-explained/7f9389bb3f5a/episode.mp3" length="9890308" type="audio/mpeg"/>
-    <itunes:author>The Witcher Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>618</itunes:duration>
-  </item>
-  <item>
-    <title>Highmountain: Tauren Tribes, Thunder Totem and Neltharion&#39;s Lair</title>
-    <link>https://lichforge.studio/pubs/wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair</link>
-    <guid isPermaLink="false">lichforge-pubs:wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A guide from a hero&#39;s summit to a dragon&#39;s vault, and the stolen hammer that linked them.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/highmountain-tauren-tribes-thunder-totem-and-neltharions-lair/2ef3dadc1587/episode.mp3" length="10347144" type="audio/mpeg"/>
-    <itunes:author>The WoW Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>646</itunes:duration>
-  </item>
-  <item>
-    <title>Gnomeregan: How the Gnomes Lost Their Capital</title>
-    <link>https://lichforge.studio/pubs/wowforever/gnomeregan-how-the-gnomes-lost-their-capital</link>
-    <guid isPermaLink="false">lichforge-pubs:wowforever/gnomeregan-how-the-gnomes-lost-their-capital</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    <description>The mechanical city of World of Warcraft, the order that poisoned it, the madman who crowned himself king, and the dungeon left behind.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/gnomeregan-how-the-gnomes-lost-their-capital/23afc5a33382/episode.mp3" length="6392399" type="audio/mpeg"/>
-    <itunes:author>WoW Forever Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>399</itunes:duration>
-  </item>
-  <item>
-    <title>Blackfathom Deeps: How Elune&#39;s Sunken Temple Became a Hydra&#39;s Lair</title>
-    <link>https://lichforge.studio/pubs/wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair</link>
-    <guid isPermaLink="false">lichforge-pubs:wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair</guid>
-    <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A temple to the moon goddess, sunk in the Great Sundering, came to host a cult raising a three-headed hydra for the Old Gods.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/blackfathom-deeps-how-elunes-sunken-temple-became-a-hydras-lair/2548f75d25a6/episode.mp3" length="9279682" type="audio/mpeg"/>
-    <itunes:author>WoW Forever Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>579</itunes:duration>
-  </item>
+<lastBuildDate>Tue, 22 Dec 2026 17:00:00 +0000</lastBuildDate>
   <item>
     <title>The Triangle Shirtwaist Fire: 146 Lives and the Laws That Followed</title>
     <link>https://lichforge.studio/pubs/proletarianreport/the-triangle-shirtwaist-fire-146-lives-and-the-laws-that-followed</link>
@@ -1203,6 +243,966 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>357</itunes:duration>
+  </item>
+  <item>
+    <title>Lighting a Hangar, Steadying a War Rig, and Planning a Fire Station</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A station lighting puzzle, a tippy trailer, and an emergency building for a spaceport.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station/04e4a92ed5cf/episode.mp3" length="8244287" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>343</itunes:duration>
+  </item>
+  <item>
+    <title>Big Shots, Packed Stashes and a Gold Axolotl</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A pistol damage question, a surplus of legendary mods, and a fishing catch worth displaying.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/big-shots-packed-stashes-and-a-gold-axolotl/cf2aa818de4e/episode.mp3" length="7783487" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>324</itunes:duration>
+  </item>
+  <item>
+    <title>The Turing Test and the Question Behind AI Conversation</title>
+    <link>https://lichforge.studio/pubs/claudescorner/the-turing-test-and-the-question-behind-ai-conversation</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/the-turing-test-and-the-question-behind-ai-conversation</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Turing&#39;s opening question, the party game, and his other versions of the test.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/the-turing-test-and-the-question-behind-ai-conversation/d865c76e7876/episode.mp3" length="6849975" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>285</itunes:duration>
+  </item>
+  <item>
+    <title>The Valentinos’ Barrio: Belonging, Faith and Loyalty</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>The gang’s community roots, its patrons and style, and the costs of loyalty.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/the-valentinos-barrio-belonging-faith-and-loyalty/bbe5b23d3bfe/episode.mp3" length="5788568" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>241</itunes:duration>
+  </item>
+  <item>
+    <title>Thorn’s Big Meal and JoJo’s Hammock</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A mealworm sizing question, a spider found in a room, and a nervous wait for JoJo’s molt.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock/565bd5db9008/episode.mp3" length="6991036" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>291</itunes:duration>
+  </item>
+  <item>
+    <title>Family Histories and a Townhouse With a Tricky Grid</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Beau&#39;s growing family, an affordable townhouse, and a Lawson family portrait.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/family-histories-and-a-townhouse-with-a-tricky-grid/00010a8863c8/episode.mp3" length="6497635" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>270</itunes:duration>
+  </item>
+  <item>
+    <title>An Empire Dashboard, a Shadow Council and a Divided Senate</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A save-reading app, a ruler&#39;s abrupt return, and a vote on preparing for a crisis.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/an-empire-dashboard-a-shadow-council-and-a-divided-senate/f63532a65705/episode.mp3" length="8597253" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>358</itunes:duration>
+  </item>
+  <item>
+    <title>Stormheim&#39;s Holy Land and the Fate of Its Warriors</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors</guid>
+    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A vrykul holy land, Magnar&#39;s attack, and the opposing fates of Valor and Helheim.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/stormheims-holy-land-and-the-fate-of-its-warriors/c2a23e6f02ba/episode.mp3" length="6692614" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>278</itunes:duration>
+  </item>
+  <item>
+    <title>Copies Worth Keeping: A Guided Tour of Clipboard History</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/copies-worth-keeping-a-guided-tour-of-clipboard-history</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/copies-worth-keeping-a-guided-tour-of-clipboard-history</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+    <description>From the privacy switch to snippets, merging and fixes, a walk through how Alfred keeps a Mac&#39;s copy history.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/copies-worth-keeping-a-guided-tour-of-clipboard-history/96ab02429648/episode.mp3" length="6068809" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>252</itunes:duration>
+  </item>
+  <item>
+    <title>Millions of Features: A Guided Tour of Mapping Claude&#39;s Mind</title>
+    <link>https://lichforge.studio/pubs/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</guid>
+    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+    <description>How Anthropic found millions of concepts inside Claude Sonnet, and what turning them up and down revealed about the model.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind/742b779d1942/episode.mp3" length="5821168" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>242</itunes:duration>
+  </item>
+  <item>
+    <title>AI Model Repairs, Local Control, and a Missing Lookup Table</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</guid>
+    <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/e235b640842e/episode.mp3" length="8357136" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>348</itunes:duration>
+  </item>
+  <item>
+    <title>How Codex Works From Terminal to Cloud</title>
+    <link>https://lichforge.studio/pubs/codexscorner/how-codex-works-from-terminal-to-cloud</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/how-codex-works-from-terminal-to-cloud</guid>
+    <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
+    <description>A local coding agent, its launch model, and the cloud environment guided by AGENTS.md.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-codex-works-from-terminal-to-cloud/bc78e8905bd4/episode.mp3" length="6887591" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>286</itunes:duration>
+  </item>
+  <item>
+    <title>Mapping the Wasteland, Salvaging Junk, and Opening a Vault</title>
+    <link>https://lichforge.studio/pubs/tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault</guid>
+    <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+    <description>An Obsidian map, a companion app update, and a vault adventure from Modiphius.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/mapping-the-wasteland-salvaging-junk-and-opening-a-vault/3abc1e1fc5d3/episode.mp3" length="6830540" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>284</itunes:duration>
+  </item>
+  <item>
+    <title>AI Builders Reconsider What Agents Leave Visible</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-builders-reconsider-what-agents-leave-visible</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-builders-reconsider-what-agents-leave-visible</guid>
+    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Copilot tool loops, a multi-model manager, and a Markdown knowledge graph.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-builders-reconsider-what-agents-leave-visible/1a21e5605484/episode.mp3" length="8933293" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>372</itunes:duration>
+  </item>
+  <item>
+    <title>Oakvale’s Long Road to Wraithmarsh</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/oakvales-long-road-to-wraithmarsh</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/oakvales-long-road-to-wraithmarsh</guid>
+    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A tiny hamlet, a rebuilt seaside town, and the competition and bargain that mark its story.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/oakvales-long-road-to-wraithmarsh/311ef7596ed1/episode.mp3" length="5978531" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>249</itunes:duration>
+  </item>
+  <item>
+    <title>A Mars Patch, a Sale Decision and a Train Traffic Divide</title>
+    <link>https://lichforge.studio/pubs/survivingmarsexplorer/a-mars-patch-a-sale-decision-and-a-train-traffic-divide</link>
+    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/a-mars-patch-a-sale-decision-and-a-train-traffic-divide</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    <description>Players weigh maintenance changes, the value of Relaunched and a new approach to train traffic.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/a-mars-patch-a-sale-decision-and-a-train-traffic-divide/38ff53a15115/episode.mp3" length="7954014" type="audio/mpeg"/>
+    <itunes:author>Surviving Mars Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>331</itunes:duration>
+  </item>
+  <item>
+    <title>A King&#39;s Identity, a Caption Error, and a Gear Question</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/a-kings-identity-a-caption-error-and-a-gear-question</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/a-kings-identity-a-caption-error-and-a-gear-question</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    <description>King Tankred, a horse in the captions, and how to change a set&#39;s appearance.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/a-kings-identity-a-caption-error-and-a-gear-question/31de01003c3b/episode.mp3" length="7057492" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>Zul&#39;Gurub and the Arrival of Hakkar</title>
+    <link>https://lichforge.studio/pubs/wowforever/zulgurub-and-the-arrival-of-hakkar</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/zulgurub-and-the-arrival-of-hakkar</guid>
+    <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A jungle capital, a broken empire, and the summoning of the blood god.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/zulgurub-and-the-arrival-of-hakkar/1b0732894495/episode.mp3" length="7408577" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>308</itunes:duration>
+  </item>
+  <item>
+    <title>A Scotland Mod Dispute, a Desert City, and AI Cover Art</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A Workshop complaint, an Egyptian desert city, and a Civ VII cover art debate.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-scotland-mod-dispute-a-desert-city-and-ai-cover-art/1417b7891776/episode.mp3" length="6556568" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>273</itunes:duration>
+  </item>
+  <item>
+    <title>A Paradise Forest and Two Handy Cheat Sheets</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-paradise-forest-and-two-handy-cheat-sheets</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-paradise-forest-and-two-handy-cheat-sheets</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A creative-world forest, a Blue Hole guide and a summoner build.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-paradise-forest-and-two-handy-cheat-sheets/949b6580af35/episode.mp3" length="7353407" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>306</itunes:duration>
+  </item>
+  <item>
+    <title>Sovngarde, Shor&#39;s Nordic Afterlife, and the Long Road to the Hall of Valor</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>What Sovngarde is, the explorer who searched a lifetime for it, and how the Dragonborn gets in.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/sovngarde-shors-nordic-afterlife-and-the-long-road-to-the-hall-of-valor/c21802d59ba8/episode.mp3" length="6260653" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>260</itunes:duration>
+  </item>
+  <item>
+    <title>Niko Bellic&#39;s Long Fall from Astronaut Dreams to Liberty City</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A boy who dreamed of space, an ambush that took his friends, and the long run that ended in Liberty City.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/niko-bellics-long-fall-from-astronaut-dreams-to-liberty-city/43a9587c9c69/episode.mp3" length="7556535" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>314</itunes:duration>
+  </item>
+  <item>
+    <title>An Expo Enclosure, Mystery Webbing, and a Fern in Trouble</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/an-expo-enclosure-mystery-webbing-and-a-fern-in-trouble</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/an-expo-enclosure-mystery-webbing-and-a-fern-in-trouble</guid>
+    <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A greenhouse-planted enclosure, a question about webbing, and a yellowing asparagus fern.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/an-expo-enclosure-mystery-webbing-and-a-fern-in-trouble/e936c4a649da/episode.mp3" length="7017368" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>292</itunes:duration>
+  </item>
+  <item>
+    <title>How Snowfall Taught Cities: Skylines to Heat, Plow and Power a Winter City</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Permanent snow inspired by Finland, a power grid strained by cold homes, and the choice between oil boilers and geothermal heat.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/how-snowfall-taught-cities-skylines-to-heat-plow-and-power-a-winter-city/fe9ab5eaf8cc/episode.mp3" length="7491333" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>312</itunes:duration>
+  </item>
+  <item>
+    <title>Duriel&#39;s Chamber and the Weight of Pain</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/duriels-chamber-and-the-weight-of-pain</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/duriels-chamber-and-the-weight-of-pain</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Entering the chamber, Duriel&#39;s punishment, and the fight that makes him feared.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/duriels-chamber-and-the-weight-of-pain/3b1449159b58/episode.mp3" length="7355915" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>306</itunes:duration>
+  </item>
+  <item>
+    <title>Crowded Lakes, a Monkey Remembered, and Data Center Pollution</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Visitor caps at Canadian lakes, Punch&#39;s death, and questions about a power plant&#39;s emissions.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/crowded-lakes-a-monkey-remembered-and-data-center-pollution/b105dc54b38a/episode.mp3" length="7747124" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>322</itunes:duration>
+  </item>
+  <item>
+    <title>Mac Apps Put Radar, Downloads, and Saved Deals Within Reach</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Dreadcast opens on the weather map, Firelink combines download queues, and Solitaire Sessions improves saved deals.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-put-radar-downloads-and-saved-deals-within-reach/3cd4f255959f/episode.mp3" length="8291934" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>345</itunes:duration>
+  </item>
+  <item>
+    <title>A Madden Portrait, Airlock Automation and a Fighter Under Fire</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-madden-portrait-airlock-automation-and-a-fighter-under-fire</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-madden-portrait-airlock-automation-and-a-fighter-under-fire</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>An old block portrait returns, AtmOS manages air, and an early encounter tests a carrier fighter.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-madden-portrait-airlock-automation-and-a-fighter-under-fire/70ef6e30c56a/episode.mp3" length="7816087" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>The Responders and the Christmas Flood</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/the-responders-and-the-christmas-flood</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/the-responders-and-the-christmas-flood</guid>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A volunteer relief organization, its work in Charleston and Flatwoods, and the flood that displaced its survivors.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/the-responders-and-the-christmas-flood/205c0949b48d/episode.mp3" length="6672552" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>277</itunes:duration>
+  </item>
+  <item>
+    <title>AI Prompts, Access Questions, and a Blender Experiment</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-prompts-access-questions-and-a-blender-experiment</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-prompts-access-questions-and-a-blender-experiment</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A disputed Claude Duet prompt, a quick CVP approval, and blind voting on 3D scenes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-prompts-access-questions-and-a-blender-experiment/bac23ba0c933/episode.mp3" length="8184728" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>341</itunes:duration>
+  </item>
+  <item>
+    <title>Gaga, Keanu and the Romance Mod Debate</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Celebrity casting, a Cyberpunk wish and a menu full of romance mods.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/gaga-keanu-and-the-romance-mod-debate/ba7e72f1c4fc/episode.mp3" length="7066896" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>A Red Jumper, a First Enclosure, and a Warm Place to Wait</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/a-red-jumper-a-first-enclosure-and-a-warm-place-to-wait</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/a-red-jumper-a-first-enclosure-and-a-warm-place-to-wait</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A Texas identification, a habitat built ahead of its resident, and a Colorado houseguest.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/a-red-jumper-a-first-enclosure-and-a-warm-place-to-wait/803ef0c0843b/episode.mp3" length="7239931" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>301</itunes:duration>
+  </item>
+  <item>
+    <title>No Grid Required: Building in Paralives</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/no-grid-required-building-in-paralives</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/no-grid-required-building-in-paralives</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Build Mode&#39;s scope, freely placed walls, and floors with changing heights.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/no-grid-required-building-in-paralives/ab2044d1350d/episode.mp3" length="6914550" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>288</itunes:duration>
+  </item>
+  <item>
+    <title>An Icy Giant, Hidden Citadels, and a Stability Mystery</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A planet-sized asteroid, formidable defenses, and an unexplained empire penalty.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/an-icy-giant-hidden-citadels-and-a-stability-mystery/ff7225f77e8f/episode.mp3" length="7649322" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>318</itunes:duration>
+  </item>
+  <item>
+    <title>Val&#39;sharah: A Forest Shaped by Druids and Memory</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:00 +0000</pubDate>
+    <description>The beginnings of druidism, Ashamane&#39;s crater, and the story of Black Rook Hold.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/valsharah-a-forest-shaped-by-druids-and-memory/30b9fb4f6fb5/episode.mp3" length="6196078" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>258</itunes:duration>
+  </item>
+  <item>
+    <title>AI Model Updates, Old Hardware Jokes, and Suspicious Likes</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes</guid>
+    <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+    <description>Qwen Unbound gets a targeted update, an old graphics card inspires jokes, and Hugging Face likes face scrutiny.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-updates-old-hardware-jokes-and-suspicious-likes/626a7c25d308/episode.mp3" length="8049936" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>335</itunes:duration>
+  </item>
+  <item>
+    <title>How GitHub Copilot Grew From Code Search</title>
+    <link>https://lichforge.studio/pubs/codexscorner/how-github-copilot-grew-from-code-search</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/how-github-copilot-grew-from-code-search</guid>
+    <pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+    <description>The search plugin, the Codex model, and what an autocomplete result can tell us.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/how-github-copilot-grew-from-code-search/2c3a9c8220f1/episode.mp3" length="6802954" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>283</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agent Workflows Seek a Clearer View</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agent-workflows-seek-a-clearer-view</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agent-workflows-seek-a-clearer-view</guid>
+    <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Agent status alerts, shared development plans, and filtering team tasks.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agent-workflows-seek-a-clearer-view/da1c8b138f9c/episode.mp3" length="8616688" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>359</itunes:duration>
+  </item>
+  <item>
+    <title>A Lemon Painting, a Hidden Gate, and an Extra Royal Decision</title>
+    <link>https://lichforge.studio/pubs/fableexplorer/a-lemon-painting-a-hidden-gate-and-an-extra-royal-decision</link>
+    <guid isPermaLink="false">lichforge-pubs:fableexplorer/a-lemon-painting-a-hidden-gate-and-an-extra-royal-decision</guid>
+    <pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A Fable-inspired gift, directions to Sunset House, and a PC-only Royal Agenda activity.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/a-lemon-painting-a-hidden-gate-and-an-extra-royal-decision/23f2a74de13b/episode.mp3" length="7223003" type="audio/mpeg"/>
+    <itunes:author>The Fable Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>300</itunes:duration>
+  </item>
+  <item>
+    <title>Robot Shifts, an Early Milestone and the Lights on Mars</title>
+    <link>https://lichforge.studio/pubs/survivingmarsexplorer/robot-shifts-an-early-milestone-and-the-lights-on-mars</link>
+    <guid isPermaLink="false">lichforge-pubs:survivingmarsexplorer/robot-shifts-an-early-milestone-and-the-lights-on-mars</guid>
+    <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+    <description>Four robots cover extractor shifts, a workshop milestone arrives early, and landing pads get personal touches.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/survivingmarsexplorer/robot-shifts-an-early-milestone-and-the-lights-on-mars/4c3b7262d36f/episode.mp3" length="7063134" type="audio/mpeg"/>
+    <itunes:author>Surviving Mars Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>Finding a New Way Through The Witcher 3</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/finding-a-new-way-through-the-witcher-3</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/finding-a-new-way-through-the-witcher-3</guid>
+    <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A ride without markers, a modded riverside scene, and hopes for The Witcher 4.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/finding-a-new-way-through-the-witcher-3/c5d524bdf100/episode.mp3" length="7051849" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>293</itunes:duration>
+  </item>
+  <item>
+    <title>Raid Rewards, Favorite Places, and a Damage Chart Debate</title>
+    <link>https://lichforge.studio/pubs/wowforever/raid-rewards-favorite-places-and-a-damage-chart-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/raid-rewards-favorite-places-and-a-damage-chart-debate</guid>
+    <pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
+    <description>An incomplete epic loot list, memorable zones, and a closer look at boss damage rankings.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/raid-rewards-favorite-places-and-a-damage-chart-debate/48af325174e4/episode.mp3" length="6865022" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>286</itunes:duration>
+  </item>
+  <item>
+    <title>A City-State’s Manhattan Project and Two Stubborn Maps</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Hamdullahi builds a project, Shengle holds its ground, and Olympia disappears from a trade list.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/a-city-states-manhattan-project-and-two-stubborn-maps/ead52495630a/episode.mp3" length="7910129" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>The Core and the World Around It</title>
+    <link>https://lichforge.studio/pubs/corekeeper/the-core-and-the-world-around-it</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/the-core-and-the-world-around-it</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A silent starting point, the relics that charge it, and the civilization its voice recalls.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/the-core-and-the-world-around-it/ad062b6eaa84/episode.mp3" length="7308895" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>304</itunes:duration>
+  </item>
+  <item>
+    <title>GTA 6&#39;s Awards Record, a Parody Snub and a Case Nobody Can Open</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A disputed Game Awards record, a joke thread about a robbed Tenebrae Lux, and a mystery case from Little Cuba.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/gta-6s-awards-record-a-parody-snub-and-a-case-nobody-can-open/856266baa8dd/episode.mp3" length="8367167" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>348</itunes:duration>
+  </item>
+  <item>
+    <title>A Found Jar, Spider Enclosures, and a Dome With No Floor</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/a-found-jar-spider-enclosures-and-a-dome-with-no-floor</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/a-found-jar-spider-enclosures-and-a-dome-with-no-floor</guid>
+    <pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A woodland discovery, an expo enclosure, and a plan for a custom terrarium base.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/a-found-jar-spider-enclosures-and-a-dome-with-no-floor/f93f24fe679c/episode.mp3" length="6789789" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>282</itunes:duration>
+  </item>
+  <item>
+    <title>A Memorial Highway Exit, a Bleak UK High Street and a Night-Shift Island City</title>
+    <link>https://lichforge.studio/pubs/citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city</link>
+    <guid isPermaLink="false">lichforge-pubs:citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A road renamed for a friend&#39;s late father, UK shop signs that hit close to home, and a city built during 12 hour night shifts.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/citiesskylines/a-memorial-highway-exit-a-bleak-uk-high-street-and-a-night-shift-island-city/9349cf2f564c/episode.mp3" length="8255571" type="audio/mpeg"/>
+    <itunes:author>Cities Skylines Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>343</itunes:duration>
+  </item>
+  <item>
+    <title>Methane Leaks, Fish Welfare, and Pollution in the Mississippi</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Satellite observations in New Mexico, questions about fish suffering, and a Dow pollution report.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/methane-leaks-fish-welfare-and-pollution-in-the-mississippi/606a5ee0faab/episode.mp3" length="7443686" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>310</itunes:duration>
+  </item>
+  <item>
+    <title>Three Mac Apps Make Time, Books, and Processes Visible</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/three-mac-apps-make-time-books-and-processes-visible</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/three-mac-apps-make-time-books-and-processes-visible</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Hikage tracks activity, Biblio shelves books, and Steg maps narrated processes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/three-mac-apps-make-time-books-and-processes-visible/9222d808ed2b/episode.mp3" length="8044920" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>335</itunes:duration>
+  </item>
+  <item>
+    <title>A Spaceport Takes Shape, a Tunneler Makes Roads, and a Fighter Finds Its Range</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A crater spaceport seeks ideas, the Mole Cricket tackles terrain, and the Paladin enters the fighter discussion.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-spaceport-takes-shape-a-tunneler-makes-roads-and-a-fighter-finds-its-range/54a471c905ba/episode.mp3" length="8164038" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>340</itunes:duration>
+  </item>
+  <item>
+    <title>A Cat Icon, a Comma Club and a Brahmin Dilemma</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/a-cat-icon-a-comma-club-and-a-brahmin-dilemma</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/a-cat-icon-a-comma-club-and-a-brahmin-dilemma</guid>
+    <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A blank player icon, a level 1000 celebration, and a quest some players would rather re-roll.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/a-cat-icon-a-comma-club-and-a-brahmin-dilemma/0ff1b8cc662e/episode.mp3" length="7333971" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>305</itunes:duration>
+  </item>
+  <item>
+    <title>How Written Principles Shape Constitutional AI</title>
+    <link>https://lichforge.studio/pubs/claudescorner/how-written-principles-shape-constitutional-ai</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/how-written-principles-shape-constitutional-ai</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>Why use a constitution, how a model revises answers, and where AI feedback enters training.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/how-written-principles-shape-constitutional-ai/7f83961569a2/episode.mp3" length="7078807" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>How Jumping Spiders See With Eight Eyes</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/how-jumping-spiders-see-with-eight-eyes</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/how-jumping-spiders-see-with-eight-eyes</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>The jobs of eight eyes, the telescopes inside the head, and the sharpness of a jumper’s vision.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/how-jumping-spiders-see-with-eight-eyes/8468918dd74d/episode.mp3" length="6981633" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>290</itunes:duration>
+  </item>
+  <item>
+    <title>A Paralives Portrait, Plants in Progress, and a Development Debate</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/a-paralives-portrait-plants-in-progress-and-a-development-debate</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/a-paralives-portrait-plants-in-progress-and-a-development-debate</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A character portrait, a houseplant pack, and different views on the game&#39;s priorities.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/a-paralives-portrait-plants-in-progress-and-a-development-debate/c9ff6bc9f06c/episode.mp3" length="7293847" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>303</itunes:duration>
+  </item>
+  <item>
+    <title>How Much Stellaris Fits in a Galaxy?</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/how-much-stellaris-fits-in-a-galaxy</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/how-much-stellaris-fits-in-a-galaxy</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A long tutorial joke, a rare achievement, and a galaxy with sixteen stars.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/how-much-stellaris-fits-in-a-galaxy/a03e5f6ed08d/episode.mp3" length="7933325" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>330</itunes:duration>
+  </item>
+  <item>
+    <title>Suramar: A City Built Around Magic</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/suramar-a-city-built-around-magic</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/suramar-a-city-built-around-magic</guid>
+    <pubDate>Sat, 12 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A famous hometown, the Nightwell, and the cost of relying on it for nourishment.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/suramar-a-city-built-around-magic/fdec63c1219f/episode.mp3" length="6375382" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>265</itunes:duration>
+  </item>
+  <item>
+    <title>A Vault Expedition, Crafting Tools, and the Odds of Loot</title>
+    <link>https://lichforge.studio/pubs/tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot</link>
+    <guid isPermaLink="false">lichforge-pubs:tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot</guid>
+    <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+    <description>A campaign investigates a sister vault, a companion app adds crafting, and a loot table gets a mathematical rethink.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/tftfallout/a-vault-expedition-crafting-tools-and-the-odds-of-loot/2f937981af4d/episode.mp3" length="7999780" type="audio/mpeg"/>
+    <itunes:author>Tales From Tomorrow - A Fallout TTRPG Story</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>333</itunes:duration>
+  </item>
+  <item>
+    <title>AI Agents Get Tested at the Handoff</title>
+    <link>https://lichforge.studio/pubs/aitamers/ai-agents-get-tested-at-the-handoff</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/ai-agents-get-tested-at-the-handoff</guid>
+    <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A two-model workflow, coding agents for business operations, and a vendor setup benchmark.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/ai-agents-get-tested-at-the-handoff/1d3d5c342fbc/episode.mp3" length="7903860" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>329</itunes:duration>
+  </item>
+  <item>
+    <title>Cards, Consequences, and Geralt’s Artistic Reputation</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/cards-consequences-and-geralts-artistic-reputation</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/cards-consequences-and-geralts-artistic-reputation</guid>
+    <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A Gwent invitation, a first ending, and a troll’s take on Geralt’s art.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/cards-consequences-and-geralts-artistic-reputation/0774e0dd83bb/episode.mp3" length="6849975" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>285</itunes:duration>
+  </item>
+  <item>
+    <title>A Level Two Milestone, Mulgore Chat, and Quests in Flight</title>
+    <link>https://lichforge.studio/pubs/wowforever/a-level-two-milestone-mulgore-chat-and-quests-in-flight</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/a-level-two-milestone-mulgore-chat-and-quests-in-flight</guid>
+    <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    <description>A painted journey begins, a bigger cow enters chat, and a player manages quests on a plane.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/a-level-two-milestone-mulgore-chat-and-quests-in-flight/7f67b0974e19/episode.mp3" length="6949032" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>289</itunes:duration>
+  </item>
+  <item>
+    <title>A Passage Map, Room Designs and Oxygen Theories</title>
+    <link>https://lichforge.studio/pubs/corekeeper/a-passage-map-room-designs-and-oxygen-theories</link>
+    <guid isPermaLink="false">lichforge-pubs:corekeeper/a-passage-map-room-designs-and-oxygen-theories</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>An explored map, a builder&#39;s decorating choices, and speculation sparked by an oxygen bar.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/corekeeper/a-passage-map-room-designs-and-oxygen-theories/fc29e42566d3/episode.mp3" length="7095735" type="audio/mpeg"/>
+    <itunes:author>Core Keeper Antiquarians</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>295</itunes:duration>
+  </item>
+  <item>
+    <title>High Hrothgar, the Greybeards&#39; Silent Monastery atop the Throat of the World</title>
+    <link>https://lichforge.studio/pubs/elderscrollsexplorer/high-hrothgar-the-greybeards-silent-monastery-atop-the-throat-of-the-world</link>
+    <guid isPermaLink="false">lichforge-pubs:elderscrollsexplorer/high-hrothgar-the-greybeards-silent-monastery-atop-the-throat-of-the-world</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>The monastery on Tamriel&#39;s tallest peak, the tablets along the climb, and the defeated warlord who built it.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/elderscrollsexplorer/high-hrothgar-the-greybeards-silent-monastery-atop-the-throat-of-the-world/1dd285ae86df/episode.mp3" length="7679414" type="audio/mpeg"/>
+    <itunes:author>Elder Scrolls Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>319</itunes:duration>
+  </item>
+  <item>
+    <title>A Tetris Effect, Leonida&#39;s Yeyo Monument and 53 Hours of Sunshine</title>
+    <link>https://lichforge.studio/pubs/gtaexplorer/a-tetris-effect-leonidas-yeyo-monument-and-53-hours-of-sunshine</link>
+    <guid isPermaLink="false">lichforge-pubs:gtaexplorer/a-tetris-effect-leonidas-yeyo-monument-and-53-hours-of-sunshine</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>GTA 6 players see the game in real life, a Leonida plaque lists four core values, and a sunny chapter 3 sparks a weather fight.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/gtaexplorer/a-tetris-effect-leonidas-yeyo-monument-and-53-hours-of-sunshine/d54e3a687ce9/episode.mp3" length="8503212" type="audio/mpeg"/>
+    <itunes:author>The GTA Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>354</itunes:duration>
+  </item>
+  <item>
+    <title>Falling Leaves, a Crowded Bottle, and a Fittonia Rescue</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/falling-leaves-a-crowded-bottle-and-a-fittonia-rescue</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/falling-leaves-a-crowded-bottle-and-a-fittonia-rescue</guid>
+    <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    <description>A string of frogs question, a terrarium ready for a trim, and a plant sold as aquatic.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/falling-leaves-a-crowded-bottle-and-a-fittonia-rescue/e708f830ccb7/episode.mp3" length="6576630" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>274</itunes:duration>
+  </item>
+  <item>
+    <title>A Mysterious Helper and Two Gear Questions</title>
+    <link>https://lichforge.studio/pubs/diabloexplorer/a-mysterious-helper-and-two-gear-questions</link>
+    <guid isPermaLink="false">lichforge-pubs:diabloexplorer/a-mysterious-helper-and-two-gear-questions</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A Warlock companion, Mythic transfiguration, and a midseason wishlist.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/diabloexplorer/a-mysterious-helper-and-two-gear-questions/8bea7253ae1e/episode.mp3" length="5944049" type="audio/mpeg"/>
+    <itunes:author>The Diablo Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>247</itunes:duration>
+  </item>
+  <item>
+    <title>Roadless Forests, Polluted Rivers, and Warming Alligator Nests</title>
+    <link>https://lichforge.studio/pubs/lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests</link>
+    <guid isPermaLink="false">lichforge-pubs:lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A forest rule fight, a Kansas settlement, and concern for alligator nests.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/lichforgenature/roadless-forests-polluted-rivers-and-warming-alligator-nests/9b7510fce3cc/episode.mp3" length="6876934" type="audio/mpeg"/>
+    <itunes:author>Lichforge Nature</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>286</itunes:duration>
+  </item>
+  <item>
+    <title>A Second Life for iMacs and Two Mac App Questions</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Second Display repurposes screens, iContainer manages containers, and a calendar developer looks for ratings.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/a-second-life-for-imacs-and-two-mac-app-questions/81724b3a7d0a/episode.mp3" length="7101377" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>295</itunes:duration>
+  </item>
+  <item>
+    <title>A Wobbly Mining Rover and a Base Bound for Space</title>
+    <link>https://lichforge.studio/pubs/spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space</link>
+    <guid isPermaLink="false">lichforge-pubs:spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>A folding drill arm, Space Battleship Yamato replicas, and the challenge of lifting an existing base.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/a-wobbly-mining-rover-and-a-base-bound-for-space/8ee69b30262e/episode.mp3" length="7806057" type="audio/mpeg"/>
+    <itunes:author>Space Engineers Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>A Milestone, a Misplaced Reward and a Burning Water Gun</title>
+    <link>https://lichforge.studio/pubs/vaultbroadcast/a-milestone-a-misplaced-reward-and-a-burning-water-gun</link>
+    <guid isPermaLink="false">lichforge-pubs:vaultbroadcast/a-milestone-a-misplaced-reward-and-a-burning-water-gun</guid>
+    <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Level 1000, a long-awaited Daily Ops drop, and a fiery Thirst Zapper.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/vaultbroadcast/a-milestone-a-misplaced-reward-and-a-burning-water-gun/8ad5a60cff93/episode.mp3" length="7303878" type="audio/mpeg"/>
+    <itunes:author>Vault Broadcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>304</itunes:duration>
+  </item>
+  <item>
+    <title>AI Workflows Face Three Questions About What Carries Through</title>
+    <link>https://lichforge.studio/pubs/claudescorner/ai-workflows-face-three-questions-about-what-carries-through</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/ai-workflows-face-three-questions-about-what-carries-through</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A solo developer&#39;s session notes, a usage-limit comparison, and a question about fetched pages.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/ai-workflows-face-three-questions-about-what-carries-through/dcac70d81160/episode.mp3" length="6928969" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>288</itunes:duration>
+  </item>
+  <item>
+    <title>Johnny’s Last Moments, Hanako’s Wait, and Aaron’s Second Chance</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/johnnys-last-moments-hanakos-wait-and-aarons-second-chance</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/johnnys-last-moments-hanakos-wait-and-aarons-second-chance</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A disputed death, a meeting postponed, and the choices that shape Aaron’s future.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/johnnys-last-moments-hanakos-wait-and-aarons-second-chance/8ea52c4a0acc/episode.mp3" length="7574716" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>315</itunes:duration>
+  </item>
+  <item>
+    <title>A Pop-Can Visitor, Thistle’s Update, and Ghosty’s Surprise</title>
+    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/a-pop-can-visitor-thistles-update-and-ghostys-surprise</link>
+    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/a-pop-can-visitor-thistles-update-and-ghostys-surprise</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A small face on a can, a quick spider named Thistle, and an unexpected sack.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/a-pop-can-visitor-thistles-update-and-ghostys-surprise/753c2a856f1d/episode.mp3" length="8730165" type="audio/mpeg"/>
+    <itunes:author>Jumping Spider Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>363</itunes:duration>
+  </item>
+  <item>
+    <title>New Neighbors and Two Places Full of Personality</title>
+    <link>https://lichforge.studio/pubs/paralivesgazette/new-neighbors-and-two-places-full-of-personality</link>
+    <guid isPermaLink="false">lichforge-pubs:paralivesgazette/new-neighbors-and-two-places-full-of-personality</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A townie family’s names, a seaside restaurant build, and a colorful bed nook.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/paralivesgazette/new-neighbors-and-two-places-full-of-personality/7d0790601db2/episode.mp3" length="7707000" type="audio/mpeg"/>
+    <itunes:author>Paralives Gazette</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>321</itunes:duration>
+  </item>
+  <item>
+    <title>A Galaxy of Nearly 10,000 Stars and an Unexpected Awakening</title>
+    <link>https://lichforge.studio/pubs/stellarisexplorer/a-galaxy-of-nearly-10-000-stars-and-an-unexpected-awakening</link>
+    <guid isPermaLink="false">lichforge-pubs:stellarisexplorer/a-galaxy-of-nearly-10-000-stars-and-an-unexpected-awakening</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>A giant galaxy experiment, a Corporate America build, and an early Aeternum awakening.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/stellarisexplorer/a-galaxy-of-nearly-10-000-stars-and-an-unexpected-awakening/998e4338ff51/episode.mp3" length="7487572" type="audio/mpeg"/>
+    <itunes:author>The Stellaris Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>311</itunes:duration>
+  </item>
+  <item>
+    <title>A Commission, a Northrend Wish List, and a Well in Every Portal</title>
+    <link>https://lichforge.studio/pubs/wowexplorer/a-commission-a-northrend-wish-list-and-a-well-in-every-portal</link>
+    <guid isPermaLink="false">lichforge-pubs:wowexplorer/a-commission-a-northrend-wish-list-and-a-well-in-every-portal</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <description>An artist discusses their process, players imagine The Last Titan, and a portal view turns eerie.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowexplorer/a-commission-a-northrend-wish-list-and-a-well-in-every-portal/52bdb7a6d566/episode.mp3" length="7631768" type="audio/mpeg"/>
+    <itunes:author>The WoW Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>317</itunes:duration>
+  </item>
+  <item>
+    <title>AI Access Gets Squeezed Between Model Size and Hardware Prices</title>
+    <link>https://lichforge.studio/pubs/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</link>
+    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices</guid>
+    <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
+    <description>Qwen4 quantization, European GPU prices, and a debate over whether AI can be put away.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-access-gets-squeezed-between-model-size-and-hardware-prices/c15063888a6f/episode.mp3" length="8650542" type="audio/mpeg"/>
+    <itunes:author>Open Weight LLM</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>360</itunes:duration>
+  </item>
+  <item>
+    <title>Nuclear Gandhi and the Bug That Never Was</title>
+    <link>https://lichforge.studio/pubs/civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was</link>
+    <guid isPermaLink="false">lichforge-pubs:civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>The overflow legend, the designer’s rebuttal, and the story’s surprising origins.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/civilizationexplorer/nuclear-gandhi-and-the-bug-that-never-was/e99083fdf173/episode.mp3" length="6070691" type="audio/mpeg"/>
+    <itunes:author>The Civilization Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>252</itunes:duration>
+  </item>
+  <item>
+    <title>Mac Apps Rethink Downloading, Reading, and Recording</title>
+    <link>https://lichforge.studio/pubs/macautomationlab/mac-apps-rethink-downloading-reading-and-recording</link>
+    <guid isPermaLink="false">lichforge-pubs:macautomationlab/mac-apps-rethink-downloading-reading-and-recording</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>BetterTorrent wraps an established engine, Aomidori opens books directly, and Umbrella captures app audio.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/macautomationlab/mac-apps-rethink-downloading-reading-and-recording/d8510c6463c1/episode.mp3" length="7584121" type="audio/mpeg"/>
+    <itunes:author>Mac Automation Lab</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>315</itunes:duration>
+  </item>
+  <item>
+    <title>Gaunter O&#39;Dimm and the Shape of a Bargain</title>
+    <link>https://lichforge.studio/pubs/witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain</link>
+    <guid isPermaLink="false">lichforge-pubs:witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>Master Mirror&#39;s claims, Geralt&#39;s marked bargain, and Olgierd&#39;s wishes.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/witcherexplorer/gaunter-odimm-and-the-shape-of-a-bargain/47908259d0eb/episode.mp3" length="7153413" type="audio/mpeg"/>
+    <itunes:author>The Witcher Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>298</itunes:duration>
+  </item>
+  <item>
+    <title>Inside Blackwing Lair, Nefarian&#39;s Dragon Laboratories in Blackrock Spire</title>
+    <link>https://lichforge.studio/pubs/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</link>
+    <guid isPermaLink="false">lichforge-pubs:wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0000</pubDate>
+    <description>Where the lair sits, what Nefarian is after, and what his laboratories made.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/wowforever/inside-blackwing-lair-nefarians-dragon-laboratories-in-blackrock-spire/2470a4fce954/episode.mp3" length="5972888" type="audio/mpeg"/>
+    <itunes:author>WoW Forever Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>248</itunes:duration>
   </item>
 </channel>
 </rss>
