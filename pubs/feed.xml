@@ -51,6 +51,18 @@
     <itunes:duration>430</itunes:duration>
   </item>
   <item>
+    <title>SHRDLU: The Program That Talked About a World of Blocks</title>
+    <link>https://lichforge.studio/pubs/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How Terry Winograd&#39;s MIT program held a typed conversation about simulated blocks, why it looked so capable, and why its approach did not scale.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks/32448f2dd995/episode.mp3" length="6436290" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>402</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>242</itunes:duration>
-  </item>
-  <item>
-    <title>AI Model Repairs, Local Control, and a Missing Lookup Table</title>
-    <link>https://lichforge.studio/pubs/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</link>
-    <guid isPermaLink="false">lichforge-pubs:openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table</guid>
-    <pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-    <description>Qwen Unbound gets a feedback-driven update, local users debate control, and a table-free model faces scrutiny.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/openweightllm/ai-model-repairs-local-control-and-a-missing-lookup-table/e235b640842e/episode.mp3" length="8357136" type="audio/mpeg"/>
-    <itunes:author>Open Weight LLM</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>348</itunes:duration>
   </item>
 </channel>
 </rss>

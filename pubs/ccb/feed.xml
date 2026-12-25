@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/claudescorner.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>SHRDLU: The Program That Talked About a World of Blocks</title>
+    <link>https://lichforge.studio/pubs/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</link>
+    <guid isPermaLink="false">lichforge-pubs:claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>How Terry Winograd&#39;s MIT program held a typed conversation about simulated blocks, why it looked so capable, and why its approach did not scale.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/shrdlu-the-program-that-talked-about-a-world-of-blocks/32448f2dd995/episode.mp3" length="6436290" type="audio/mpeg"/>
+    <itunes:author>Claude&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>402</itunes:duration>
+  </item>
   <item>
     <title>The Dartmouth Workshop: The 1956 Summer That Named Artificial Intelligence</title>
     <link>https://lichforge.studio/pubs/claudescorner/the-dartmouth-workshop-the-1956-summer-that-named-artificial-intelligence</link>
