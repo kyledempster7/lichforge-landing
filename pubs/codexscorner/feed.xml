@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/codexscorner.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Rubber Duck Debugging: Why Explaining Code to a Toy Helps Find Bugs</title>
+    <link>https://lichforge.studio/pubs/codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Where the rubber duck came from, why a silent listener exposes mistakes, and how code review and pair programming do the same with people.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs/c4472b77560d/episode.mp3" length="6497323" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>406</itunes:duration>
+  </item>
   <item>
     <title>Parrot or Crow? How Often GitHub Copilot Recited Its Training Code</title>
     <link>https://lichforge.studio/pubs/codexscorner/parrot-or-crow-how-often-github-copilot-recited-its-training-code</link>

@@ -63,6 +63,18 @@
     <itunes:duration>402</itunes:duration>
   </item>
   <item>
+    <title>Rubber Duck Debugging: Why Explaining Code to a Toy Helps Find Bugs</title>
+    <link>https://lichforge.studio/pubs/codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs</link>
+    <guid isPermaLink="false">lichforge-pubs:codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Where the rubber duck came from, why a silent listener exposes mistakes, and how code review and pair programming do the same with people.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/codexscorner/rubber-duck-debugging-why-explaining-code-to-a-toy-helps-find-bugs/c4472b77560d/episode.mp3" length="6497323" type="audio/mpeg"/>
+    <itunes:author>Codex&#39;s Corner</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>406</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>252</itunes:duration>
-  </item>
-  <item>
-    <title>Millions of Features: A Guided Tour of Mapping Claude&#39;s Mind</title>
-    <link>https://lichforge.studio/pubs/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</link>
-    <guid isPermaLink="false">lichforge-pubs:claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind</guid>
-    <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-    <description>How Anthropic found millions of concepts inside Claude Sonnet, and what turning them up and down revealed about the model.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/claudescorner/millions-of-features-a-guided-tour-of-mapping-claudes-mind/742b779d1942/episode.mp3" length="5821168" type="audio/mpeg"/>
-    <itunes:author>Claude&#39;s Corner</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>242</itunes:duration>
   </item>
 </channel>
 </rss>
