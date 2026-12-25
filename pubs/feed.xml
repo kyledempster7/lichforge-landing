@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/network.jpg"/>
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
-<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The Wardian Case: How a Doctor&#39;s Sealed Bottle Became an Early Terrarium</title>
+    <link>https://lichforge.studio/pubs/terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium</link>
+    <guid isPermaLink="false">lichforge-pubs:terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium</guid>
+    <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A fern that sprouted in a sealed moth jar led to a glass case that changed gardening, trade and empire.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/terrariumexplorer/the-wardian-case-how-a-doctors-sealed-bottle-became-an-early-terrarium/ddbd67679e7c/episode.mp3" length="9458577" type="audio/mpeg"/>
+    <itunes:author>The Terrarium Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>591</itunes:duration>
+  </item>
   <item>
     <title>Stanley: How a Driverless Touareg Won the 2005 DARPA Grand Challenge</title>
     <link>https://lichforge.studio/pubs/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</link>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>357</itunes:duration>
-  </item>
-  <item>
-    <title>Lighting a Hangar, Steadying a War Rig, and Planning a Fire Station</title>
-    <link>https://lichforge.studio/pubs/spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station</link>
-    <guid isPermaLink="false">lichforge-pubs:spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station</guid>
-    <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    <description>A station lighting puzzle, a tippy trailer, and an emergency building for a spaceport.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/spaceengineers/lighting-a-hangar-steadying-a-war-rig-and-planning-a-fire-station/04e4a92ed5cf/episode.mp3" length="8244287" type="audio/mpeg"/>
-    <itunes:author>Space Engineers Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>343</itunes:duration>
   </item>
 </channel>
 </rss>
