@@ -87,6 +87,18 @@
     <itunes:duration>386</itunes:duration>
   </item>
   <item>
+    <title>Viktor Vektor: The Heavyweight Boxer Who Became V&#39;s Ripperdoc</title>
+    <link>https://lichforge.studio/pubs/cyberpunkexplorer/viktor-vektor-the-heavyweight-boxer-who-became-vs-ripperdoc</link>
+    <guid isPermaLink="false">lichforge-pubs:cyberpunkexplorer/viktor-vektor-the-heavyweight-boxer-who-became-vs-ripperdoc</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>A former Night City Devils boxer, a back-alley clinic behind Misty&#39;s, and a €$21,000 IOU he would rather not collect.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/cyberpunkexplorer/viktor-vektor-the-heavyweight-boxer-who-became-vs-ripperdoc/a682fe764898/episode.mp3" length="5744159" type="audio/mpeg"/>
+    <itunes:author>Cyberpunk Explorer</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>358</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>241</itunes:duration>
-  </item>
-  <item>
-    <title>Thorn’s Big Meal and JoJo’s Hammock</title>
-    <link>https://lichforge.studio/pubs/jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock</link>
-    <guid isPermaLink="false">lichforge-pubs:jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock</guid>
-    <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-    <description>A mealworm sizing question, a spider found in a room, and a nervous wait for JoJo’s molt.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/jumpingspiderexplorer/thorns-big-meal-and-jojos-hammock/565bd5db9008/episode.mp3" length="6991036" type="audio/mpeg"/>
-    <itunes:author>Jumping Spider Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>291</itunes:duration>
   </item>
 </channel>
 </rss>
