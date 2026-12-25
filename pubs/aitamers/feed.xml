@@ -13,7 +13,19 @@
   <itunes:type>episodic</itunes:type>
   <itunes:image href="https://lichforge.studio/pubs/static/covers/aitamers.jpg"/>
   <itunes:category text="Technology"></itunes:category>
-<lastBuildDate>Fri, 25 Dec 2026 15:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Stanley: How a Driverless Touareg Won the 2005 DARPA Grand Challenge</title>
+    <link>https://lichforge.studio/pubs/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Five roof lidars, seven trunk computers and a rule to slow down when unsure carried Stanford&#39;s robot car 212 km across the desert.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge/cb36897bf619/episode.mp3" length="6687908" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>417</itunes:duration>
+  </item>
   <item>
     <title>RoboCup: Why Researchers Chose Soccer as a Challenge for Robot Teams</title>
     <link>https://lichforge.studio/pubs/aitamers/robocup-why-researchers-chose-soccer-as-a-challenge-for-robot-teams</link>

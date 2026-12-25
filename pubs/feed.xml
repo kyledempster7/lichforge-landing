@@ -15,6 +15,18 @@
   <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
 <lastBuildDate>Sat, 26 Dec 2026 15:00:00 +0000</lastBuildDate>
   <item>
+    <title>Stanley: How a Driverless Touareg Won the 2005 DARPA Grand Challenge</title>
+    <link>https://lichforge.studio/pubs/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</link>
+    <guid isPermaLink="false">lichforge-pubs:aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge</guid>
+    <pubDate>Sat, 26 Dec 2026 15:00:00 +0000</pubDate>
+    <description>Five roof lidars, seven trunk computers and a rule to slow down when unsure carried Stanford&#39;s robot car 212 km across the desert.</description>
+    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/aitamers/stanley-how-a-driverless-touareg-won-the-2005-darpa-grand-challenge/cb36897bf619/episode.mp3" length="6687908" type="audio/mpeg"/>
+    <itunes:author>Ai_tamers</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>417</itunes:duration>
+  </item>
+  <item>
     <title>Inarius, the Rogue Angel Who Shaped Sanctuary and Kept Its Power</title>
     <link>https://lichforge.studio/pubs/diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</link>
     <guid isPermaLink="false">lichforge-pubs:diabloexplorer/inarius-the-rogue-angel-who-shaped-sanctuary-and-kept-its-power</guid>
@@ -1191,18 +1203,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:duration>372</itunes:duration>
-  </item>
-  <item>
-    <title>Oakvale’s Long Road to Wraithmarsh</title>
-    <link>https://lichforge.studio/pubs/fableexplorer/oakvales-long-road-to-wraithmarsh</link>
-    <guid isPermaLink="false">lichforge-pubs:fableexplorer/oakvales-long-road-to-wraithmarsh</guid>
-    <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
-    <description>A tiny hamlet, a rebuilt seaside town, and the competition and bargain that mark its story.</description>
-    <enclosure url="https://pubs.srv1117892.hstgr.cloud/pubs/media/fableexplorer/oakvales-long-road-to-wraithmarsh/311ef7596ed1/episode.mp3" length="5978531" type="audio/mpeg"/>
-    <itunes:author>The Fable Explorer</itunes:author>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:duration>249</itunes:duration>
   </item>
 </channel>
 </rss>
