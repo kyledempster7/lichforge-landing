@@ -44,9 +44,10 @@ SUSPENDED = {"039523b82bd5fe44963d1a1a",
 # new file.
 LIVE = {"styles.css", "particles.js", "CNAME", "index.html"}
 # Kyle 2026-12-19 ~00:28 ET: "update `/guide` (preserving the `3125ee8` private-name scrub) with the verbatim 9-Rule
-# Lichforge Charter below." CHARTER is his charter text, byte for byte.
+# Lichforge Charter below." CHARTER is his charter text, byte for byte, with the promotion words of Rules 2 and 6 changed
+# to his 2026-12-26 rule: "7 days if they've chatted, 14 days if quiet, nobody offline 14+ days."
 CHARTER = ROOT / "scripts" / "fixtures" / "CHARTER-VERBATIM.txt"
-CHARTER_SHA256 = "0d642a1100ae53776cd58f269decb32f54b94bda3a1b44cb292fdc859a522fe2"
+CHARTER_SHA256 = "20b4d5a9535f296508fae93be8c17d427a7fbf41df61c707a33a27a73984b00a"
 CHARTER_OPEN = '<section id="charter" class="charter" aria-labelledby="charter-title">'
 # Kyle 2026-12-19 ~01:09 ET: "/guide = Charter-Only Public Guild Guide (remove Studio ops dump)". The page shows only
 # the charter, with a viewport meta tag and no em dash in its title and heading.
@@ -233,11 +234,15 @@ class Guild(unittest.TestCase):
         for anchor in ("#groups", "#promotions", "#add-ons"):
             self.assertIn(f'href="{anchor}"', self.text)
 
-    def test_promotions_are_charter_rule_two_and_promise_no_day_count(self):
-        # Kyle 2026-12-19 ~01:09 ET: replace the "7, 14 and 28 days" promotion promise so it matches Charter Rule 2.
-        self.assertTrue(RULE_2_BODY.startswith("Promotion to Member requires genuine, visible participation"))
+    def test_promotions_are_charter_rule_two_and_promise_only_its_day_counts(self):
+        # Kyle 2026-12-26: "7 days if they've chatted, 14 days if quiet, nobody offline 14+ days." Rule 2 says it, once.
+        self.assertTrue(RULE_2_BODY.startswith("Initiates become Members after 7 days in the guild if they have spoken in "
+                                               "guild chat, or after 14 days if they are quiet. Nobody who has been offline "
+                                               "for 14 days or more is promoted"))
         self.assertEqual(Visible(self.text).text.count(RULE_2_BODY), 1)
-        self.assertEqual(re.findall(r"\b\d+\s*(?:days?|weeks?)\b", self.text, re.I), [])  # text, meta and alt
+        self.assertEqual(re.findall(r"\b\d+\s*(?:days?|weeks?)\b", self.text, re.I), ["7 days", "14 days", "14 days"])
+        for old in ("time served", "Silent members", "required for promotion"):
+            self.assertNotIn(old, self.words + CHARTER.read_text(encoding="utf-8"))
         self.assertNotIn("toward the wait", self.words)
         for fact in ("Initiate", "Member", "Veteran", "Officer", "Friday", "7 PM ET"):
             with self.subTest(fact=fact):
