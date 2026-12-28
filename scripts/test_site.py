@@ -57,6 +57,9 @@ GUIDE_DISCORD = f'<p class="sub">Guild Discord: <a href="{GUILD}" target="_blank
 # Kyle 2026-12-19 ~01:09 ET: /guild's promotions must match Charter Rule 2. Its body is taken from the charter file.
 RULE_2 = next(line.strip() for line in CHARTER.read_text(encoding="utf-8").splitlines() if line.startswith("2. "))
 RULE_2_BODY = RULE_2.split(". ", 2)[2]  # the words after "2. Respect the ranks. "
+# Kyle 2026-12-27: "Fix the website so it shows all six guild ranks." The names and the order are the game's own.
+SIX_RANKS = ("      <p>Lichforge has six ranks, from the top: Guild Master, Officer, Ambassador, Veteran, Member and Initiate. "
+             "Everyone starts as an Initiate.</p>")
 SCRUB = "3125ee8"  # guide.html: the daily recap job described without naming its two characters
 NOV23 = "efcd156"  # "Lichforge landing page (built from 3cfaf55)", 2026-11-23 16:38 ET: the one Nov 23 commit
 DASHES = re.compile(r"[–—]|&[mn]dash;|&#(8211|8212|x201[34]);", re.I)
@@ -247,6 +250,10 @@ class Guild(unittest.TestCase):
         for fact in ("Initiate", "Member", "Veteran", "Officer", "Friday", "7 PM ET"):
             with self.subTest(fact=fact):
                 self.assertIn(fact, self.words)
+
+    def test_promotions_name_all_six_ranks(self):
+        self.assertEqual(self.text.splitlines().count(SIX_RANKS), 1)
+        self.assertNotIn("five default WoW ranks", self.words)
 
     def test_the_friday_list_keeps_a_gap_under_rule_two(self):
         # The rank table used to space the Friday list from the words above it. With the table gone, a list right
@@ -504,11 +511,12 @@ class ExistingPages(unittest.TestCase):
         raid = [line for line in base if ", with no endgame raiding" in line]
         wait = [line for line in base if "counts toward the wait" in line]
         logo = [line for line in base if 'alt="Lichforge Studio home"' in line]
+        five = [line for line in base if "five default WoW ranks" in line]
         footer = [line for line in base if line.strip().startswith("<footer>")]
-        self.assertEqual((len(raid), len(table), len(wait), len(logo), len(footer)), (1, 12, 1, 1, 1))
-        self.assertEqual(removed, logo + raid + table + wait + footer)
+        self.assertEqual((len(raid), len(table), len(wait), len(logo), len(five), len(footer)), (1, 12, 1, 1, 1, 1))
+        self.assertEqual(removed, logo + raid + five + table + wait + footer)
         self.assertEqual(added, [logo[0].replace("Lichforge Studio home", "Lichforge home"),
-                                 raid[0].replace(", with no endgame raiding", ""), f"      <p>{RULE_2_BODY}</p>",
+                                 raid[0].replace(", with no endgame raiding", ""), SIX_RANKS, f"      <p>{RULE_2_BODY}</p>",
                                  "    <footer>LICHFORGE</footer>"])
         self.assertEqual(grew, len(added) - len(removed))
 
